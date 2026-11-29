@@ -1,26 +1,15 @@
 {
-  "updated": "2026-11-27T17:19:31Z",
+  "updated": "2026-11-29T17:17:17Z",
   "packages": [
     {
       "id": "wayfair-bookcase",
-      "title": "Gift bookcase",
+      "title": "Wayfair bookcase (gift)",
       "carrier": "Wayfair",
       "tracking": "",
       "status": "in_transit",
-      "statusText": "No tracking yet; estimated by Sun Nov 29",
+      "statusText": "Ordered, Wayfair est. by Sun Nov 29",
       "location": "",
       "eta": "2026-11-29",
-      "url": ""
-    },
-    {
-      "id": "return-nivea",
-      "title": "Nivea Men deodorant x2 (return)",
-      "carrier": "Amazon",
-      "tracking": "",
-      "status": "return",
-      "statusText": "Return started",
-      "location": "",
-      "eta": "",
       "url": ""
     },
     {
@@ -33,17 +22,6 @@
       "location": "Reception",
       "eta": "",
       "url": "https://track.amazon.com/tracking/TBA336623822436"
-    },
-    {
-      "id": "ups-bulb",
-      "title": "Plant light bulb",
-      "carrier": "UPS",
-      "tracking": "1Z0135F20394590599",
-      "status": "delivered",
-      "statusText": "Delivered Nov 21, left at residence",
-      "location": "San Francisco, CA",
-      "eta": "",
-      "url": "https://www.ups.com/track?loc=en_US&tracknum=1Z0135F20394590599&requester=ST/"
     },
     {
       "id": "amz-plantspray",
