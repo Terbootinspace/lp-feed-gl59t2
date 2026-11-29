@@ -1,16 +1,38 @@
 {
-  "updated": "2026-11-29T18:08:37Z",
+  "updated": "2026-11-29T19:15:36Z",
   "packages": [
     {
       "id": "wayfair-bookcase",
-      "title": "Wayfair bookcase (gift)",
+      "title": "Wayfair bookcase (gift) — Box 1 of 3",
       "carrier": "FedEx",
       "tracking": "543423798853",
-      "status": "in_transit",
-      "statusText": "Box 1 est. Sun Nov 29, 10:20 AM–2:20 PM (boxes 2 & 3 label created)",
-      "location": "",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery today, 1:35 PM–3:35 PM",
+      "location": "Fairfield, CA",
       "eta": "2026-11-29",
       "url": "https://www.fedex.com/fedextrack/?trknbr=543423798853"
+    },
+    {
+      "id": "wayfair-bookcase-2",
+      "title": "Wayfair bookcase (gift) — Box 2 of 3",
+      "carrier": "FedEx",
+      "tracking": "543423798864",
+      "status": "in_transit",
+      "statusText": "On the way, est. Tue Dec 1",
+      "location": "",
+      "eta": "2026-12-01",
+      "url": "https://www.fedex.com/fedextrack/?trknbr=543423798864"
+    },
+    {
+      "id": "wayfair-bookcase-3",
+      "title": "Wayfair bookcase (gift) — Box 3 of 3",
+      "carrier": "FedEx",
+      "tracking": "543423798875",
+      "status": "in_transit",
+      "statusText": "On the way, est. Tue Dec 1",
+      "location": "",
+      "eta": "2026-12-01",
+      "url": "https://www.fedex.com/fedextrack/?trknbr=543423798875"
     },
     {
       "id": "mejuri-gift",
