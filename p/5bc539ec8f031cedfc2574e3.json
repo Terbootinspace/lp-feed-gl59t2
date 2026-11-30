@@ -1,25 +1,14 @@
 {
-  "updated": "2026-11-29T19:15:36Z",
+  "updated": "2026-11-30T02:19:18Z",
   "packages": [
-    {
-      "id": "wayfair-bookcase",
-      "title": "Wayfair bookcase (gift) — Box 1 of 3",
-      "carrier": "FedEx",
-      "tracking": "543423798853",
-      "status": "out_for_delivery",
-      "statusText": "Out for delivery today, 1:35 PM–3:35 PM",
-      "location": "Fairfield, CA",
-      "eta": "2026-11-29",
-      "url": "https://www.fedex.com/fedextrack/?trknbr=543423798853"
-    },
     {
       "id": "wayfair-bookcase-2",
       "title": "Wayfair bookcase (gift) — Box 2 of 3",
       "carrier": "FedEx",
       "tracking": "543423798864",
       "status": "in_transit",
-      "statusText": "On the way, est. Tue Dec 1",
-      "location": "",
+      "statusText": "On the way, est. Tue Dec 1, 11:10 AM–3:10 PM",
+      "location": "City of Industry, CA",
       "eta": "2026-12-01",
       "url": "https://www.fedex.com/fedextrack/?trknbr=543423798864"
     },
@@ -29,10 +18,21 @@
       "carrier": "FedEx",
       "tracking": "543423798875",
       "status": "in_transit",
-      "statusText": "On the way, est. Tue Dec 1",
-      "location": "",
+      "statusText": "On the way, est. Tue Dec 1, 11:10 AM–3:10 PM",
+      "location": "City of Industry, CA",
       "eta": "2026-12-01",
       "url": "https://www.fedex.com/fedextrack/?trknbr=543423798875"
+    },
+    {
+      "id": "wayfair-bookcase",
+      "title": "Wayfair bookcase (gift) — Box 1 of 3",
+      "carrier": "FedEx",
+      "tracking": "543423798853",
+      "status": "delivered",
+      "statusText": "Delivered Nov 29 12:28 PM, front door",
+      "location": "Concord, CA",
+      "eta": "",
+      "url": "https://www.fedex.com/fedextrack/?trknbr=543423798853"
     },
     {
       "id": "mejuri-gift",
