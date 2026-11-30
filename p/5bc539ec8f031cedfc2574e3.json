@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T02:19:18Z",
+  "updated": "2026-11-30T20:48:02Z",
   "packages": [
     {
       "id": "wayfair-bookcase-2",
@@ -24,17 +24,6 @@
       "url": "https://www.fedex.com/fedextrack/?trknbr=543423798875"
     },
     {
-      "id": "wayfair-bookcase",
-      "title": "Wayfair bookcase (gift) — Box 1 of 3",
-      "carrier": "FedEx",
-      "tracking": "543423798853",
-      "status": "delivered",
-      "statusText": "Delivered Nov 29 12:28 PM, front door",
-      "location": "Concord, CA",
-      "eta": "",
-      "url": "https://www.fedex.com/fedextrack/?trknbr=543423798853"
-    },
-    {
       "id": "mejuri-gift",
       "title": "Mejuri gift",
       "carrier": "Amazon Shipping",
@@ -44,17 +33,6 @@
       "location": "Reception",
       "eta": "",
       "url": "https://track.amazon.com/tracking/TBA336623822436"
-    },
-    {
-      "id": "amz-plantspray",
-      "title": "Houseplant insect control",
-      "carrier": "Amazon",
-      "tracking": "TBA336743805879",
-      "status": "delivered",
-      "statusText": "Delivered Nov 23, front door/porch",
-      "location": "Front door",
-      "eta": "",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=111-6098755-8941064&shipmentId=NtcQR4rcS&packageIndex=0"
     }
   ]
 }
