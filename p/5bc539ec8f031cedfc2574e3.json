@@ -39,8 +39,8 @@
       "title": "Peter Thomas Roth Mega-Rich Shampoo",
       "carrier": "Amazon",
       "tracking": "",
-      "status": "ordered",
-      "statusText": "Ordered Nov 30, arriving Dec 8–14",
+      "status": "in_transit",
+      "statusText": "Ordered, not shipped yet. Arriving Dec 8–14",
       "location": "",
       "eta": "2026-12-08",
       "url": "https://www.amazon.com/gp/your-account/order-details?orderID=106-0131415-3795443"
