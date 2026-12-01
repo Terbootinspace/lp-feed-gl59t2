@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T02:24:14Z",
+  "updated": "2026-12-01T13:41:58Z",
   "packages": [
     {
       "id": "wayfair-bookcase-2",
@@ -88,6 +88,17 @@
       "location": "",
       "eta": "2026-12-02",
       "url": "https://www.amazon.com/gp/your-account/order-details?orderID=111-8351938-9814644"
+    },
+    {
+      "id": "jetech-replacement",
+      "title": "JETech warranty replacement (1776-SP)",
+      "carrier": "USPS",
+      "tracking": "9400150106151488280164",
+      "status": "in_transit",
+      "statusText": "Shipped Dec 1, no delivery date yet",
+      "location": "",
+      "eta": "",
+      "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
     }
   ]
 }
