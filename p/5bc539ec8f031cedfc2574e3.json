@@ -6,8 +6,8 @@
       "title": "Wayfair bookcase (gift) — Box 2 of 3",
       "carrier": "FedEx",
       "tracking": "543423798864",
-      "status": "in_transit",
-      "statusText": "On the way, est. Tue Dec 1, 11:10 AM–3:10 PM",
+      "status": "delivered",
+      "statusText": "Delivered Tue Dec 1",
       "location": "City of Industry, CA",
       "eta": "2026-12-01",
       "url": "https://www.fedex.com/fedextrack/?trknbr=543423798864"
@@ -17,8 +17,8 @@
       "title": "Wayfair bookcase (gift) — Box 3 of 3",
       "carrier": "FedEx",
       "tracking": "543423798875",
-      "status": "in_transit",
-      "statusText": "On the way, est. Tue Dec 1, 11:10 AM–3:10 PM",
+      "status": "delivered",
+      "statusText": "Delivered Tue Dec 1",
       "location": "City of Industry, CA",
       "eta": "2026-12-01",
       "url": "https://www.fedex.com/fedextrack/?trknbr=543423798875"
