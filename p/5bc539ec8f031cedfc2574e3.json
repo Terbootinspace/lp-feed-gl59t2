@@ -55,6 +55,17 @@
       "location": "",
       "eta": "2026-12-03",
       "url": "https://www.amazon.com/gp/css/order-history"
+    },
+    {
+      "id": "amz-vacbird-dhm",
+      "title": "Vacbird vacuum bags + DHM Detox",
+      "carrier": "Amazon",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "Ordered, not shipped yet. Arriving Thu Dec 3",
+      "location": "",
+      "eta": "2026-12-03",
+      "url": "https://www.amazon.com/gp/your-account/order-details?orderID=114-8863558-4830645"
     }
   ]
 }
