@@ -77,6 +77,17 @@
       "location": "",
       "eta": "2026-12-08",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjkwjsqllvuup&orderId=111-7275219-7533865"
+    },
+    {
+      "id": "amz-steamer",
+      "title": "SAYFINE vegetable steamer basket",
+      "carrier": "Amazon",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "Ordered, not shipped yet. Arriving Wed Dec 2",
+      "location": "",
+      "eta": "2026-12-02",
+      "url": "https://www.amazon.com/gp/css/order-history"
     }
   ]
 }
