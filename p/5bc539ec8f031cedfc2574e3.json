@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T00:35:41Z",
+  "updated": "2026-12-01T02:24:14Z",
   "packages": [
     {
       "id": "wayfair-bookcase-2",
@@ -66,6 +66,50 @@
       "location": "",
       "eta": "2026-12-03",
       "url": "https://www.amazon.com/gp/your-account/order-details?orderID=114-8863558-4830645"
+    },
+    {
+      "id": "amz-3078209",
+      "title": "Charmin + Crest toothpaste",
+      "carrier": "Amazon",
+      "tracking": "111-3078209-7865807",
+      "status": "in_transit",
+      "statusText": "Arriving Thu Dec 3",
+      "location": "",
+      "eta": "2026-12-03",
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=111-3078209-7865807"
+    },
+    {
+      "id": "amz-7275219",
+      "title": "Peter Thomas Roth shampoo",
+      "carrier": "Amazon",
+      "tracking": "111-7275219-7533865",
+      "status": "in_transit",
+      "statusText": "Arriving Dec 8-14",
+      "location": "",
+      "eta": "",
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=111-7275219-7533865"
+    },
+    {
+      "id": "amz-3794268",
+      "title": "Calphalon balloon whisk",
+      "carrier": "Amazon",
+      "tracking": "112-3794268-9725035",
+      "status": "in_transit",
+      "statusText": "Arriving Thu Dec 3",
+      "location": "",
+      "eta": "2026-12-03",
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=112-3794268-9725035"
+    },
+    {
+      "id": "amz-8863558",
+      "title": "DHM Detox + Vacbird bags",
+      "carrier": "Amazon",
+      "tracking": "114-8863558-4830645",
+      "status": "in_transit",
+      "statusText": "Arriving Thu Dec 3",
+      "location": "",
+      "eta": "2026-12-03",
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-8863558-4830645"
     }
   ]
 }
