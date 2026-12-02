@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T17:22:56Z",
+  "updated": "2026-12-02T02:14:05Z",
   "packages": [
     {
       "id": "wayfair-bookcase-2",
@@ -40,9 +40,9 @@
       "carrier": "Amazon",
       "tracking": "",
       "status": "in_transit",
-      "statusText": "Ordered, not shipped yet. Arriving Thu Dec 3",
+      "statusText": "Charmin arriving Wed Dec 2; Crest Thu Dec 3",
       "location": "",
-      "eta": "2026-12-03",
+      "eta": "2026-12-02",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjlsmstrstsqp&orderId=111-3078209-7865807"
     },
     {
@@ -95,7 +95,7 @@
       "carrier": "USPS",
       "tracking": "9400150106151488280164",
       "status": "in_transit",
-      "statusText": "Label created, no delivery date yet",
+      "statusText": "Departed Post Office, Elgin IL (Dec 1 6:21 PM), no delivery date yet",
       "location": "Elgin, IL",
       "eta": "",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
