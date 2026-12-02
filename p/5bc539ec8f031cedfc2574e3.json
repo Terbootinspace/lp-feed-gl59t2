@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:57:10Z",
+  "updated": "2026-12-02T18:09:29Z",
   "packages": [
     {
       "id": "wayfair-bookcase-2",
@@ -27,10 +27,10 @@
       "id": "amz-crest-charmin",
       "title": "Crest toothpaste + Charmin",
       "carrier": "Amazon",
-      "tracking": "",
+      "tracking": "TBA337088866193",
       "status": "in_transit",
-      "statusText": "Arriving today",
-      "location": "",
+      "statusText": "Arriving today. Processed at San Francisco facility at 1:19 AM PT",
+      "location": "San Francisco, US",
       "eta": "2026-12-02",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjlsmstrstsqp&orderId=111-3078209-7865807"
     },
@@ -38,10 +38,10 @@
       "id": "amz-3794268",
       "title": "Calphalon balloon whisk",
       "carrier": "Amazon",
-      "tracking": "",
+      "tracking": "TBA337088866193",
       "status": "in_transit",
-      "statusText": "Arriving today",
-      "location": "",
+      "statusText": "Arriving today. Processed at San Francisco facility at 1:19 AM PT",
+      "location": "San Francisco, US",
       "eta": "2026-12-02",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqiswjqlilorop&orderId=112-3794268-9725035"
     },
@@ -49,12 +49,12 @@
       "id": "amz-vacbird-dhm",
       "title": "Vacbird vacuum bags + DHM Detox",
       "carrier": "Amazon",
-      "tracking": "",
+      "tracking": "TBA337088866193",
       "status": "in_transit",
-      "statusText": "Arriving today",
-      "location": "",
+      "statusText": "Arriving today. Processed at San Francisco facility at 1:19 AM PT",
+      "location": "San Francisco, US",
       "eta": "2026-12-02",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-8863558-4830645"
+      "url": "https://www.amazon.com/gp/your-account/order-details?orderID=114-8863558-4830645"
     },
     {
       "id": "amz-ptr-shampoo",
@@ -71,10 +71,10 @@
       "id": "amz-steamer",
       "title": "SAYFINE vegetable steamer basket",
       "carrier": "Amazon",
-      "tracking": "",
+      "tracking": "TBA337088866193",
       "status": "in_transit",
-      "statusText": "Arriving today",
-      "location": "",
+      "statusText": "Arriving today. Processed at San Francisco facility at 1:19 AM PT",
+      "location": "San Francisco, US",
       "eta": "2026-12-02",
       "url": "https://www.amazon.com/gp/your-account/order-details?orderID=111-8351938-9814644"
     },
