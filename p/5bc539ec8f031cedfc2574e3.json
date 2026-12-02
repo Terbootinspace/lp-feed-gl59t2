@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:14:05Z",
+  "updated": "2026-12-02T16:57:10Z",
   "packages": [
     {
       "id": "wayfair-bookcase-2",
@@ -24,23 +24,12 @@
       "url": "https://www.fedex.com/fedextrack/?trknbr=543423798875"
     },
     {
-      "id": "mejuri-gift",
-      "title": "Mejuri gift",
-      "carrier": "Amazon Shipping",
-      "tracking": "TBA336623822436",
-      "status": "delivered",
-      "statusText": "Delivered Nov 24 1:38 PM, left with receptionist",
-      "location": "Reception",
-      "eta": "",
-      "url": "https://track.amazon.com/tracking/TBA336623822436"
-    },
-    {
       "id": "amz-crest-charmin",
       "title": "Crest toothpaste + Charmin",
       "carrier": "Amazon",
       "tracking": "",
       "status": "in_transit",
-      "statusText": "Charmin arriving Wed Dec 2; Crest Thu Dec 3",
+      "statusText": "Arriving today",
       "location": "",
       "eta": "2026-12-02",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjlsmstrstsqp&orderId=111-3078209-7865807"
@@ -51,9 +40,9 @@
       "carrier": "Amazon",
       "tracking": "",
       "status": "in_transit",
-      "statusText": "Ordered, not shipped yet. Arriving Thu Dec 3",
+      "statusText": "Arriving today",
       "location": "",
-      "eta": "2026-12-03",
+      "eta": "2026-12-02",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqiswjqlilorop&orderId=112-3794268-9725035"
     },
     {
@@ -62,7 +51,7 @@
       "carrier": "Amazon",
       "tracking": "",
       "status": "in_transit",
-      "statusText": "Vacbird bags arriving Wed Dec 2; DHM Detox Thu Dec 3",
+      "statusText": "Arriving today",
       "location": "",
       "eta": "2026-12-02",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-8863558-4830645"
@@ -84,7 +73,7 @@
       "carrier": "Amazon",
       "tracking": "",
       "status": "in_transit",
-      "statusText": "Ordered, not shipped yet. Arriving Wed Dec 2",
+      "statusText": "Arriving today",
       "location": "",
       "eta": "2026-12-02",
       "url": "https://www.amazon.com/gp/your-account/order-details?orderID=111-8351938-9814644"
@@ -95,9 +84,9 @@
       "carrier": "USPS",
       "tracking": "9400150106151488280164",
       "status": "in_transit",
-      "statusText": "Departed Post Office, Elgin IL (Dec 1 6:21 PM), no delivery date yet",
+      "statusText": "In transit, expected Mon Dec 7 by 9 PM",
       "location": "Elgin, IL",
-      "eta": "",
+      "eta": "2026-12-07",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
     }
   ]
