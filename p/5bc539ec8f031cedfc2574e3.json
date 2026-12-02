@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-02T20:34:55Z",
+  "updated": "2026-12-02T21:09:40.908Z",
   "packages": [
     {
       "id": "amz-crest-charmin",
       "title": "Crest toothpaste + Charmin",
       "carrier": "Amazon",
       "tracking": "TBA337088866193",
-      "status": "in_transit",
-      "statusText": "Arriving today. Processed at San Francisco facility at 1:19 AM PT",
+      "status": "out_for_delivery",
+      "statusText": "Arriving today. Out for delivery in San Francisco as of 12:24 PM PT",
       "location": "San Francisco, US",
       "eta": "2026-12-02",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjlsmstrstsqp&orderId=111-3078209-7865807"
@@ -17,8 +17,8 @@
       "title": "Calphalon balloon whisk",
       "carrier": "Amazon",
       "tracking": "TBA337088866193",
-      "status": "in_transit",
-      "statusText": "Arriving today. Processed at San Francisco facility at 1:19 AM PT",
+      "status": "out_for_delivery",
+      "statusText": "Arriving today. Out for delivery in San Francisco as of 12:24 PM PT",
       "location": "San Francisco, US",
       "eta": "2026-12-02",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqiswjqlilorop&orderId=112-3794268-9725035"
@@ -28,8 +28,8 @@
       "title": "DHM Detox",
       "carrier": "Amazon",
       "tracking": "TBA337088866193",
-      "status": "in_transit",
-      "statusText": "Arriving today. Processed at San Francisco facility at 1:19 AM PT",
+      "status": "out_for_delivery",
+      "statusText": "Arriving today. Out for delivery in San Francisco as of 12:24 PM PT",
       "location": "San Francisco, US",
       "eta": "2026-12-02",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-8863558-4830645&_encoding=UTF8&shipmentId=Nsvpn1KFm&packageIndex=0&noPtRedirect=1"
@@ -39,9 +39,9 @@
       "title": "Vacbird vacuum bags",
       "carrier": "Amazon",
       "tracking": "TBA337057829720",
-      "status": "in_transit",
-      "statusText": "Arriving today. Left an Amazon facility in Wilmington, OH at 8:12 AM PT",
-      "location": "Wilmington, OH US",
+      "status": "out_for_delivery",
+      "statusText": "Arriving today. Out for delivery in San Francisco as of 12:24 PM PT",
+      "location": "San Francisco, US",
       "eta": "2026-12-02",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-8863558-4830645&_encoding=UTF8&shipmentId=NfkQPB3tm&packageIndex=0&noPtRedirect=1"
     },
@@ -50,8 +50,8 @@
       "title": "SAYFINE vegetable steamer basket",
       "carrier": "Amazon",
       "tracking": "TBA337088866193",
-      "status": "in_transit",
-      "statusText": "Arriving today. Processed at San Francisco facility at 1:19 AM PT",
+      "status": "out_for_delivery",
+      "statusText": "Arriving today. Out for delivery in San Francisco as of 12:24 PM PT",
       "location": "San Francisco, US",
       "eta": "2026-12-02",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=111-8351938-9814644&_encoding=UTF8&shipmentId=NhvwnjKFm&packageIndex=0&noPtRedirect=1"
