@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T20:14:09.641Z",
+  "updated": "2026-12-02T20:34:55Z",
   "packages": [
     {
       "id": "amz-crest-charmin",
@@ -110,6 +110,17 @@
       "location": "City of Industry, CA",
       "eta": "2026-12-01",
       "url": "https://www.fedex.com/fedextrack/?trknbr=543423798875"
+    },
+    {
+      "id": "amz-anchovy",
+      "title": "Roland anchovy paste",
+      "carrier": "Amazon",
+      "tracking": "111-5789941-5693032",
+      "status": "in_transit",
+      "statusText": "Ordered Dec 2, arriving Fri Dec 4",
+      "location": "",
+      "eta": "2026-12-04",
+      "url": "https://www.amazon.com/your-orders/order-details?orderID=111-5789941-5693032"
     }
   ]
 }
