@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-02T23:08:27.457Z",
+  "updated": "2026-12-02T23:11:04Z",
   "packages": [
-    {
-      "id": "dd-costco-1202",
-      "title": "Costco groceries (DoorDash)",
-      "carrier": "DoorDash",
-      "tracking": "",
-      "status": "in_transit",
-      "statusText": "Scheduled delivery today 3:28–4:28 PM PT",
-      "location": "Costco, Concord, CA",
-      "eta": "2026-12-02",
-      "url": "https://www.doordash.com/orders"
-    },
     {
       "id": "amz-crest-charmin",
       "title": "Crest toothpaste + Charmin",
