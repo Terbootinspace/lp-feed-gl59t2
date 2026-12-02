@@ -1,28 +1,6 @@
 {
-  "updated": "2026-12-02T19:14:13Z",
+  "updated": "2026-12-02T20:05:33.133Z",
   "packages": [
-    {
-      "id": "wayfair-bookcase-2",
-      "title": "Wayfair bookcase (gift) — Box 2 of 3",
-      "carrier": "FedEx",
-      "tracking": "543423798864",
-      "status": "delivered",
-      "statusText": "Delivered Tue Dec 1",
-      "location": "City of Industry, CA",
-      "eta": "2026-12-01",
-      "url": "https://www.fedex.com/fedextrack/?trknbr=543423798864"
-    },
-    {
-      "id": "wayfair-bookcase-3",
-      "title": "Wayfair bookcase (gift) — Box 3 of 3",
-      "carrier": "FedEx",
-      "tracking": "543423798875",
-      "status": "delivered",
-      "statusText": "Delivered Tue Dec 1",
-      "location": "City of Industry, CA",
-      "eta": "2026-12-01",
-      "url": "https://www.fedex.com/fedextrack/?trknbr=543423798875"
-    },
     {
       "id": "amz-crest-charmin",
       "title": "Crest toothpaste + Charmin",
@@ -68,17 +46,6 @@
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-8863558-4830645&_encoding=UTF8&shipmentId=NfkQPB3tm&packageIndex=0&noPtRedirect=1"
     },
     {
-      "id": "amz-ptr-shampoo",
-      "title": "Peter Thomas Roth Mega-Rich Shampoo",
-      "carrier": "Amazon",
-      "tracking": "",
-      "status": "in_transit",
-      "statusText": "Ordered, not shipped yet. Arriving Dec 8–14",
-      "location": "",
-      "eta": "2026-12-08",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjkwjsqllvuup&orderId=111-7275219-7533865"
-    },
-    {
       "id": "amz-steamer",
       "title": "SAYFINE vegetable steamer basket",
       "carrier": "Amazon",
@@ -95,10 +62,54 @@
       "carrier": "USPS",
       "tracking": "9400150106151488280164",
       "status": "in_transit",
-      "statusText": "In transit, expected Mon Dec 7 by 9 PM",
-      "location": "Elgin, IL",
+      "statusText": "Arrived Chicago IL Dist. Ctr. Dec 2, 1:46 PM CT. Expected Mon Dec 7 by 9 PM. USPS: western flooding may delay final delivery.",
+      "location": "Chicago, IL",
       "eta": "2026-12-07",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
+    },
+    {
+      "id": "amz-ptr-shampoo",
+      "title": "Peter Thomas Roth Mega-Rich Shampoo",
+      "carrier": "Amazon",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "Ordered, not shipped yet. Arriving Dec 8–14",
+      "location": "",
+      "eta": "2026-12-08",
+      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjkwjsqllvuup&orderId=111-7275219-7533865"
+    },
+    {
+      "id": "wayfair-bookcase",
+      "title": "Wayfair bookcase (gift) — Box 1 of 3",
+      "carrier": "FedEx",
+      "tracking": "543423798853",
+      "status": "delivered",
+      "statusText": "Delivered Nov 29 12:28 PM, front door",
+      "location": "Concord, CA",
+      "eta": "2026-11-29",
+      "url": "https://www.fedex.com/fedextrack/?trknbr=543423798853"
+    },
+    {
+      "id": "wayfair-bookcase-2",
+      "title": "Wayfair bookcase (gift) — Box 2 of 3",
+      "carrier": "FedEx",
+      "tracking": "543423798864",
+      "status": "delivered",
+      "statusText": "Delivered Tue Dec 1",
+      "location": "City of Industry, CA",
+      "eta": "2026-12-01",
+      "url": "https://www.fedex.com/fedextrack/?trknbr=543423798864"
+    },
+    {
+      "id": "wayfair-bookcase-3",
+      "title": "Wayfair bookcase (gift) — Box 3 of 3",
+      "carrier": "FedEx",
+      "tracking": "543423798875",
+      "status": "delivered",
+      "statusText": "Delivered Tue Dec 1",
+      "location": "City of Industry, CA",
+      "eta": "2026-12-01",
+      "url": "https://www.fedex.com/fedextrack/?trknbr=543423798875"
     }
   ]
 }
