@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T04:27:55Z",
+  "updated": "2026-12-03T14:09:38.297Z",
   "packages": [
     {
       "id": "amz-anchovy",
@@ -7,7 +7,7 @@
       "carrier": "Amazon",
       "tracking": "111-5789941-5693032",
       "status": "in_transit",
-      "statusText": "Arriving Friday, Dec 4",
+      "statusText": "Arriving tomorrow",
       "location": "",
       "eta": "2026-12-04",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqlqphpkkkursp&orderId=111-5789941-5693032"
@@ -18,7 +18,7 @@
       "carrier": "USPS",
       "tracking": "9400150106151488280164",
       "status": "in_transit",
-      "statusText": "Departed Chicago IL Dist. Ctr. Dec 2, 5:08 PM. Expected Mon Dec 7 by 9 PM. USPS: western flooding may delay final delivery.",
+      "statusText": "In transit, arriving on time as of Dec 2, 10:45 PM (zone not shown). Expected Mon Dec 7 by 9 PM. USPS: western flooding may delay final delivery.",
       "location": "Chicago, IL",
       "eta": "2026-12-07",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
@@ -33,6 +33,17 @@
       "location": "",
       "eta": "2026-12-08",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjkwjsqllvuup&orderId=111-7275219-7533865"
+    },
+    {
+      "id": "jlcpcb-shade-pcb",
+      "title": "Shade controller PCBs (JLCPCB, x5)",
+      "carrier": "JLCPCB",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "Being made (PCB + assembly); ships Global Standard Direct Line, 8–10 business days after",
+      "location": "JLCPCB",
+      "eta": "",
+      "url": ""
     },
     {
       "id": "amz-crest-charmin",
@@ -121,17 +132,6 @@
       "location": "Concord, CA",
       "eta": "2026-11-29",
       "url": "https://www.fedex.com/fedextrack/?trknbr=543423798853"
-    },
-    {
-      "id": "jlcpcb-shade-pcb",
-      "title": "Shade controller PCBs (JLCPCB, x5)",
-      "carrier": "JLCPCB",
-      "tracking": "",
-      "status": "in_transit",
-      "statusText": "Being made (PCB + assembly); ships Global Standard Direct Line, 8–10 business days after",
-      "location": "JLCPCB",
-      "eta": "",
-      "url": ""
     }
   ]
 }
