@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-02T23:11:04Z",
+  "updated": "2026-12-03T02:12:46Z",
   "packages": [
+    {
+      "id": "amz-anchovy",
+      "title": "Roland anchovy paste",
+      "carrier": "Amazon",
+      "tracking": "111-5789941-5693032",
+      "status": "in_transit",
+      "statusText": "Arriving Friday, Dec 4",
+      "location": "",
+      "eta": "2026-12-04",
+      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqlqphpkkkursp&orderId=111-5789941-5693032"
+    },
+    {
+      "id": "jetech-replacement",
+      "title": "JETech warranty replacement (1776-SP)",
+      "carrier": "USPS",
+      "tracking": "9400150106151488280164",
+      "status": "in_transit",
+      "statusText": "Departed Chicago IL Dist. Ctr. Dec 2, 5:08 PM. Expected Mon Dec 7 by 9 PM. USPS: western flooding may delay final delivery.",
+      "location": "Chicago, IL",
+      "eta": "2026-12-07",
+      "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
+    },
+    {
+      "id": "amz-ptr-shampoo",
+      "title": "Peter Thomas Roth Mega-Rich Shampoo",
+      "carrier": "Amazon",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "Ordered, not shipped yet. Arriving Dec 8–14",
+      "location": "",
+      "eta": "2026-12-08",
+      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjkwjsqllvuup&orderId=111-7275219-7533865"
+    },
     {
       "id": "amz-crest-charmin",
       "title": "Crest toothpaste + Charmin",
@@ -57,39 +90,6 @@
       "url": "https://www.amazon.com/progress-tracker/package?orderId=111-8351938-9814644&_encoding=UTF8&shipmentId=NhvwnjKFm&packageIndex=0&noPtRedirect=1"
     },
     {
-      "id": "jetech-replacement",
-      "title": "JETech warranty replacement (1776-SP)",
-      "carrier": "USPS",
-      "tracking": "9400150106151488280164",
-      "status": "in_transit",
-      "statusText": "Arrived Chicago IL Dist. Ctr. Dec 2, 1:46 PM CT. Expected Mon Dec 7 by 9 PM. USPS: western flooding may delay final delivery.",
-      "location": "Chicago, IL",
-      "eta": "2026-12-07",
-      "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
-    },
-    {
-      "id": "amz-ptr-shampoo",
-      "title": "Peter Thomas Roth Mega-Rich Shampoo",
-      "carrier": "Amazon",
-      "tracking": "",
-      "status": "in_transit",
-      "statusText": "Ordered, not shipped yet. Arriving Dec 8–14",
-      "location": "",
-      "eta": "2026-12-08",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjkwjsqllvuup&orderId=111-7275219-7533865"
-    },
-    {
-      "id": "wayfair-bookcase",
-      "title": "Wayfair bookcase (gift) — Box 1 of 3",
-      "carrier": "FedEx",
-      "tracking": "543423798853",
-      "status": "delivered",
-      "statusText": "Delivered Nov 29 12:28 PM, front door",
-      "location": "Concord, CA",
-      "eta": "2026-11-29",
-      "url": "https://www.fedex.com/fedextrack/?trknbr=543423798853"
-    },
-    {
       "id": "wayfair-bookcase-2",
       "title": "Wayfair bookcase (gift) — Box 2 of 3",
       "carrier": "FedEx",
@@ -112,15 +112,15 @@
       "url": "https://www.fedex.com/fedextrack/?trknbr=543423798875"
     },
     {
-      "id": "amz-anchovy",
-      "title": "Roland anchovy paste",
-      "carrier": "Amazon",
-      "tracking": "111-5789941-5693032",
-      "status": "in_transit",
-      "statusText": "Ordered Dec 2, arriving Fri Dec 4",
-      "location": "",
-      "eta": "2026-12-04",
-      "url": "https://www.amazon.com/your-orders/order-details?orderID=111-5789941-5693032"
+      "id": "wayfair-bookcase",
+      "title": "Wayfair bookcase (gift) — Box 1 of 3",
+      "carrier": "FedEx",
+      "tracking": "543423798853",
+      "status": "delivered",
+      "statusText": "Delivered Nov 29 12:28 PM, front door",
+      "location": "Concord, CA",
+      "eta": "2026-11-29",
+      "url": "https://www.fedex.com/fedextrack/?trknbr=543423798853"
     }
   ]
 }
