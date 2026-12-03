@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T02:12:46Z",
+  "updated": "2026-12-03T04:27:55Z",
   "packages": [
     {
       "id": "amz-anchovy",
@@ -121,6 +121,17 @@
       "location": "Concord, CA",
       "eta": "2026-11-29",
       "url": "https://www.fedex.com/fedextrack/?trknbr=543423798853"
+    },
+    {
+      "id": "jlcpcb-shade-pcb",
+      "title": "Shade controller PCBs (JLCPCB, x5)",
+      "carrier": "JLCPCB",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "Being made (PCB + assembly); ships Global Standard Direct Line, 8–10 business days after",
+      "location": "JLCPCB",
+      "eta": "",
+      "url": ""
     }
   ]
 }
