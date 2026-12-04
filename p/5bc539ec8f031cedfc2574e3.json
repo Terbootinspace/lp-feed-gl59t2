@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-03T14:09:38.297Z",
+  "updated": "2026-12-04T02:03:22.885Z",
   "packages": [
     {
       "id": "amz-anchovy",
       "title": "Roland anchovy paste",
       "carrier": "Amazon",
-      "tracking": "111-5789941-5693032",
+      "tracking": "TBA337169891585",
       "status": "in_transit",
-      "statusText": "Arriving tomorrow",
+      "statusText": "Arriving tomorrow. Shipped with Amazon, left the shipper facility.",
       "location": "",
       "eta": "2026-12-04",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqlqphpkkkursp&orderId=111-5789941-5693032"
@@ -18,7 +18,7 @@
       "carrier": "USPS",
       "tracking": "9400150106151488280164",
       "status": "in_transit",
-      "statusText": "In transit, arriving on time as of Dec 2, 10:45 PM (zone not shown). Expected Mon Dec 7 by 9 PM. USPS: western flooding may delay final delivery.",
+      "statusText": "In transit, arriving on time as of Dec 3, 6:30 PM (zone not shown). Expected Mon Dec 7 by 9 PM. USPS: western flooding may delay final delivery.",
       "location": "Chicago, IL",
       "eta": "2026-12-07",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
