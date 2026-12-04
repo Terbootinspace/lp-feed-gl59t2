@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:13:01.000Z",
+  "updated": "2026-12-04T22:05:21.000Z",
   "packages": [
     {
       "id": "usps-underwear",
@@ -17,9 +17,9 @@
       "title": "Roland anchovy paste",
       "carrier": "Amazon",
       "tracking": "TBA337169891585",
-      "status": "out_for_delivery",
-      "statusText": "Out for delivery, arriving today (Amazon, as of 1:12 PM).",
-      "location": "",
+      "status": "delivered",
+      "statusText": "Delivered Dec 4 (by 2:05 PM). Handed to receptionist/front desk.",
+      "location": "Front desk",
       "eta": "2026-12-04",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqlqphpkkkursp&orderId=111-5789941-5693032"
     },
