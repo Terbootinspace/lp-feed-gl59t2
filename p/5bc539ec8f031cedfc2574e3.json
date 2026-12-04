@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:29:18.566Z",
+  "updated": "2026-12-04T20:09:30.119Z",
   "packages": [
     {
       "id": "usps-underwear",
@@ -7,8 +7,8 @@
       "carrier": "USPS",
       "tracking": "9261290400236679927413",
       "status": "in_transit",
-      "statusText": "Label created Dec 4 in Avenel, NJ. USPS awaiting item, no delivery date yet.",
-      "location": "",
+      "statusText": "Label created Dec 4, 11:49 AM in Avenel, NJ 07001 (zone not shown). USPS awaiting item, no delivery date yet.",
+      "location": "Avenel, NJ",
       "eta": "",
       "url": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9261290400236679927413"
     },
