@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-04T14:12:40.964Z",
+  "updated": "2026-12-04T18:29:18.566Z",
   "packages": [
+    {
+      "id": "usps-underwear",
+      "title": "Underwear",
+      "carrier": "USPS",
+      "tracking": "9261290400236679927413",
+      "status": "in_transit",
+      "statusText": "Tracking number added. USPS and public lookups did not return a current status (USPS page blocked).",
+      "location": "",
+      "eta": "",
+      "url": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9261290400236679927413"
+    },
     {
       "id": "amz-anchovy",
       "title": "Roland anchovy paste",
