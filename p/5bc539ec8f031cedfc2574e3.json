@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T02:09:00.922Z",
+  "updated": "2026-12-05T14:04:51.413Z",
   "packages": [
     {
       "id": "usps-underwear",
@@ -7,7 +7,7 @@
       "carrier": "USPS",
       "tracking": "9261290400236679927413",
       "status": "in_transit",
-      "statusText": "Arrived shipping partner facility (DHL eCommerce) Dec 4, 7:09 PM in Avenel, NJ 07001 (zone not shown). USPS awaiting item, no delivery date yet.",
+      "statusText": "Departed shipping partner facility (DHL eCommerce) Dec 4, 8:45 PM in Avenel, NJ 07001 (zone not shown). USPS awaiting item, no delivery date yet.",
       "location": "Avenel, NJ",
       "eta": "",
       "url": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9261290400236679927413"
@@ -18,7 +18,7 @@
       "carrier": "USPS",
       "tracking": "9400150106151488280164",
       "status": "in_transit",
-      "statusText": "In transit, arriving on time as of Dec 4, 3:15 PM (zone not shown). Arrived at USPS facility, San Francisco CA Distribution Center, Dec 4, 2:00 PM. Expected Mon Dec 7 by 9 PM.",
+      "statusText": "Departed USPS facility, San Francisco CA Distribution Center, Dec 5, 3:37 AM (zone not shown). In transit to destination. Expected Mon Dec 7 by 9 PM.",
       "location": "San Francisco, CA",
       "eta": "2026-12-07",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
