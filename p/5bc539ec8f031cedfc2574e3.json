@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:05:21.000Z",
+  "updated": "2026-12-05T02:09:00.922Z",
   "packages": [
     {
       "id": "usps-underwear",
@@ -7,21 +7,10 @@
       "carrier": "USPS",
       "tracking": "9261290400236679927413",
       "status": "in_transit",
-      "statusText": "Label created Dec 4, 11:49 AM in Avenel, NJ 07001 (zone not shown). USPS awaiting item, no delivery date yet.",
+      "statusText": "Arrived shipping partner facility (DHL eCommerce) Dec 4, 7:09 PM in Avenel, NJ 07001 (zone not shown). USPS awaiting item, no delivery date yet.",
       "location": "Avenel, NJ",
       "eta": "",
       "url": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9261290400236679927413"
-    },
-    {
-      "id": "amz-anchovy",
-      "title": "Roland anchovy paste",
-      "carrier": "Amazon",
-      "tracking": "TBA337169891585",
-      "status": "delivered",
-      "statusText": "Delivered Dec 4 (by 2:05 PM). Handed to receptionist/front desk.",
-      "location": "Front desk",
-      "eta": "2026-12-04",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqlqphpkkkursp&orderId=111-5789941-5693032"
     },
     {
       "id": "jetech-replacement",
@@ -29,8 +18,8 @@
       "carrier": "USPS",
       "tracking": "9400150106151488280164",
       "status": "in_transit",
-      "statusText": "In transit, arriving on time as of Dec 3, 6:30 PM (zone not shown). Expected Mon Dec 7 by 9 PM.",
-      "location": "",
+      "statusText": "In transit, arriving on time as of Dec 4, 3:15 PM (zone not shown). Arrived at USPS facility, San Francisco CA Distribution Center, Dec 4, 2:00 PM. Expected Mon Dec 7 by 9 PM.",
+      "location": "San Francisco, CA",
       "eta": "2026-12-07",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
     },
@@ -55,6 +44,17 @@
       "location": "JLCPCB",
       "eta": "",
       "url": ""
+    },
+    {
+      "id": "amz-anchovy",
+      "title": "Roland anchovy paste",
+      "carrier": "Amazon",
+      "tracking": "TBA337169891585",
+      "status": "delivered",
+      "statusText": "Delivered Dec 4 (by 2:05 PM). Handed to receptionist/front desk.",
+      "location": "Front desk",
+      "eta": "2026-12-04",
+      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqlqphpkkkursp&orderId=111-5789941-5693032"
     },
     {
       "id": "amz-crest-charmin",
