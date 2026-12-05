@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:32:48Z",
+  "updated": "2026-12-05T20:11:12.760Z",
   "packages": [
     {
       "id": "usps-underwear",
@@ -44,6 +44,17 @@
       "location": "JLCPCB",
       "eta": "",
       "url": ""
+    },
+    {
+      "id": "ali-antenna",
+      "title": "Antenna (AliExpress)",
+      "carrier": "USPS",
+      "tracking": "9214490411383604664126",
+      "status": "in_transit",
+      "statusText": "USPS Awaiting Item. Shipping label created Dec 5, 3:34 AM in Carson, CA 90745 (zone not shown). No delivery date yet.",
+      "location": "Carson, CA",
+      "eta": "",
+      "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9214490411383604664126"
     },
     {
       "id": "amz-anchovy",
@@ -143,17 +154,6 @@
       "location": "Concord, CA",
       "eta": "2026-11-29",
       "url": "https://www.fedex.com/fedextrack/?trknbr=543423798853"
-    },
-    {
-      "id": "ali-antenna",
-      "title": "Antenna (AliExpress)",
-      "carrier": "USPS",
-      "tracking": "9214490411383604664126",
-      "status": "in_transit",
-      "statusText": "Tracking added Dec 5; awaiting first USPS check",
-      "location": "",
-      "eta": "",
-      "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9214490411383604664126"
     }
   ]
 }
