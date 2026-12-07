@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:11:12.760Z",
+  "updated": "2026-12-07T14:08:31.268Z",
   "packages": [
     {
       "id": "usps-underwear",
@@ -143,17 +143,6 @@
       "location": "City of Industry, CA",
       "eta": "2026-12-01",
       "url": "https://www.fedex.com/fedextrack/?trknbr=543423798875"
-    },
-    {
-      "id": "wayfair-bookcase",
-      "title": "Wayfair bookcase (gift) — Box 1 of 3",
-      "carrier": "FedEx",
-      "tracking": "543423798853",
-      "status": "delivered",
-      "statusText": "Delivered Nov 29 12:28 PM, front door",
-      "location": "Concord, CA",
-      "eta": "2026-11-29",
-      "url": "https://www.fedex.com/fedextrack/?trknbr=543423798853"
     }
   ]
 }
