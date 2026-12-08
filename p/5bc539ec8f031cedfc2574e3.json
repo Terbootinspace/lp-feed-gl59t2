@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:12:22.000Z",
+  "updated": "2026-12-08T22:10:19.000Z",
   "packages": [
     {
       "id": "jetech-replacement",
@@ -11,17 +11,6 @@
       "location": "San Francisco, CA 94109 · Dec 8, 7:16 AM",
       "eta": "2026-12-08",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
-    },
-    {
-      "id": "amz-ptr-shampoo",
-      "title": "Peter Thomas Roth Mega-Rich Shampoo",
-      "carrier": "Amazon",
-      "tracking": "TBA337350279711",
-      "status": "out_for_delivery",
-      "statusText": "Out for delivery, arriving today",
-      "location": "San Francisco · Dec 8, 12:18 PM",
-      "eta": "2026-12-08",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjkwjsqllvuup&orderId=111-7275219-7533865"
     },
     {
       "id": "usps-underwear",
@@ -55,6 +44,17 @@
       "location": "Carson, CA",
       "eta": "",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9214490411383604664126"
+    },
+    {
+      "id": "amz-ptr-shampoo",
+      "title": "Peter Thomas Roth Mega-Rich Shampoo",
+      "carrier": "Amazon",
+      "tracking": "TBA337350279711",
+      "status": "delivered",
+      "statusText": "Delivered Dec 8, 1:24 PM, handed to reception",
+      "location": "San Francisco · Dec 8, 1:24 PM",
+      "eta": "2026-12-08",
+      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjkwjsqllvuup&orderId=111-7275219-7533865"
     },
     {
       "id": "amz-anchovy",
