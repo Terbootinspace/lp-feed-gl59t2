@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:16:49.000Z",
+  "updated": "2026-12-08T21:12:22.000Z",
   "packages": [
     {
       "id": "jetech-replacement",
@@ -13,6 +13,17 @@
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
     },
     {
+      "id": "amz-ptr-shampoo",
+      "title": "Peter Thomas Roth Mega-Rich Shampoo",
+      "carrier": "Amazon",
+      "tracking": "TBA337350279711",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery, arriving today",
+      "location": "San Francisco · Dec 8, 12:18 PM",
+      "eta": "2026-12-08",
+      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjkwjsqllvuup&orderId=111-7275219-7533865"
+    },
+    {
       "id": "usps-underwear",
       "title": "Underwear",
       "carrier": "USPS",
@@ -22,17 +33,6 @@
       "location": "Union City, CA",
       "eta": "",
       "url": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9261290400236679927413"
-    },
-    {
-      "id": "amz-ptr-shampoo",
-      "title": "Peter Thomas Roth Mega-Rich Shampoo",
-      "carrier": "Amazon",
-      "tracking": "TBA337350279711",
-      "status": "in_transit",
-      "statusText": "Shipped with Amazon, package being processed at carrier facility. Arriving today (Dec 8).",
-      "location": "",
-      "eta": "2026-12-08",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjkwjsqllvuup&orderId=111-7275219-7533865"
     },
     {
       "id": "jlcpcb-shade-pcb",
