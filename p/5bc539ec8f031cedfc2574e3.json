@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:21:21.000Z",
+  "updated": "2026-12-08T18:09:18.000Z",
   "packages": [
     {
       "id": "usps-underwear",
@@ -17,10 +17,10 @@
       "title": "JETech warranty replacement (1776-SP)",
       "carrier": "USPS",
       "tracking": "9400150106151488280164",
-      "status": "in_transit",
-      "statusText": "Arrived at USPS facility, San Francisco, CA 94109, Dec 8, 4:40 AM (zone not shown). On the Way, in transit to destination. Not out for delivery. No delivery date shown.",
-      "location": "San Francisco, CA",
-      "eta": "",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery, expected by 6:30 PM today",
+      "location": "San Francisco, CA 94109 · Dec 8, 7:16 AM",
+      "eta": "2026-12-08",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
     },
     {
