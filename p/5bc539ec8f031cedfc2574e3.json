@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:07:59.000Z",
+  "updated": "2026-12-08T04:11:35.000Z",
   "packages": [
     {
       "id": "usps-underwear",
@@ -18,7 +18,7 @@
       "carrier": "USPS",
       "tracking": "9400150106151488280164",
       "status": "in_transit",
-      "statusText": "Arrived at USPS facility, Burlingame, CA 94010, Dec 7, 10:34 AM PT. In transit to destination. Expected Mon Dec 7 by 9 PM.",
+      "statusText": "Arrived at USPS facility, Burlingame, CA 94010, Dec 7, 10:34 AM PT. Not out for delivery yet. USPS still says expected Mon Dec 7 (no time window).",
       "location": "Burlingame, CA",
       "eta": "2026-12-07",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
