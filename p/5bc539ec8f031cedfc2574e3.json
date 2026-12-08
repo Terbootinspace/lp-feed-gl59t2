@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-08T22:10:19.000Z",
+  "updated": "2026-12-08T23:12:14.000Z",
   "packages": [
-    {
-      "id": "jetech-replacement",
-      "title": "JETech warranty replacement (1776-SP)",
-      "carrier": "USPS",
-      "tracking": "9400150106151488280164",
-      "status": "out_for_delivery",
-      "statusText": "Out for delivery, expected by 6:30 PM today",
-      "location": "San Francisco, CA 94109 · Dec 8, 7:16 AM",
-      "eta": "2026-12-08",
-      "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
-    },
     {
       "id": "usps-underwear",
       "title": "Underwear",
@@ -44,6 +33,17 @@
       "location": "Carson, CA",
       "eta": "",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9214490411383604664126"
+    },
+    {
+      "id": "jetech-replacement",
+      "title": "JETech warranty replacement (1776-SP)",
+      "carrier": "USPS",
+      "tracking": "9400150106151488280164",
+      "status": "delivered",
+      "statusText": "Delivered Dec 8, 2:36 PM, front desk/reception/mail room",
+      "location": "San Francisco, CA 94109 · Dec 8, 2:36 PM",
+      "eta": "2026-12-08",
+      "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
     },
     {
       "id": "amz-ptr-shampoo",
