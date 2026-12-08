@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-08T18:09:18.000Z",
+  "updated": "2026-12-08T20:16:49.000Z",
   "packages": [
-    {
-      "id": "usps-underwear",
-      "title": "Underwear",
-      "carrier": "USPS",
-      "tracking": "9261290400236679927413",
-      "status": "in_transit",
-      "statusText": "Arrived shipping partner facility (DHL eCommerce), Union City, CA 94587, Dec 7, 9:28 PM (zone not shown). USPS awaiting item, no delivery date yet.",
-      "location": "Union City, CA",
-      "eta": "",
-      "url": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9261290400236679927413"
-    },
     {
       "id": "jetech-replacement",
       "title": "JETech warranty replacement (1776-SP)",
@@ -22,6 +11,17 @@
       "location": "San Francisco, CA 94109 · Dec 8, 7:16 AM",
       "eta": "2026-12-08",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
+    },
+    {
+      "id": "usps-underwear",
+      "title": "Underwear",
+      "carrier": "USPS",
+      "tracking": "9261290400236679927413",
+      "status": "in_transit",
+      "statusText": "Arrived shipping partner facility (DHL eCommerce), Union City, CA 94587, Dec 7, 9:28 PM (zone not shown). USPS awaiting item, no delivery date yet.",
+      "location": "Union City, CA",
+      "eta": "",
+      "url": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9261290400236679927413"
     },
     {
       "id": "amz-ptr-shampoo",
