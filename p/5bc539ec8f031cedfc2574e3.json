@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:11:35.000Z",
+  "updated": "2026-12-08T14:21:21.000Z",
   "packages": [
     {
       "id": "usps-underwear",
@@ -7,8 +7,8 @@
       "carrier": "USPS",
       "tracking": "9261290400236679927413",
       "status": "in_transit",
-      "statusText": "Departed shipping partner facility (DHL eCommerce) Dec 4, 8:45 PM in Avenel, NJ 07001 (zone not shown). USPS awaiting item, no delivery date yet.",
-      "location": "Avenel, NJ",
+      "statusText": "Arrived shipping partner facility (DHL eCommerce), Union City, CA 94587, Dec 7, 9:28 PM (zone not shown). USPS awaiting item, no delivery date yet.",
+      "location": "Union City, CA",
       "eta": "",
       "url": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9261290400236679927413"
     },
@@ -18,18 +18,18 @@
       "carrier": "USPS",
       "tracking": "9400150106151488280164",
       "status": "in_transit",
-      "statusText": "Arrived at USPS facility, Burlingame, CA 94010, Dec 7, 10:34 AM PT. Not out for delivery yet. USPS still says expected Mon Dec 7 (no time window).",
-      "location": "Burlingame, CA",
-      "eta": "2026-12-07",
+      "statusText": "Arrived at USPS facility, San Francisco, CA 94109, Dec 8, 4:40 AM (zone not shown). On the Way, in transit to destination. Not out for delivery. No delivery date shown.",
+      "location": "San Francisco, CA",
+      "eta": "",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
     },
     {
       "id": "amz-ptr-shampoo",
       "title": "Peter Thomas Roth Mega-Rich Shampoo",
       "carrier": "Amazon",
-      "tracking": "",
+      "tracking": "TBA337350279711",
       "status": "in_transit",
-      "statusText": "Ordered, not shipped yet. Arriving Dec 8–14",
+      "statusText": "Shipped with Amazon, package being processed at carrier facility. Arriving today (Dec 8).",
       "location": "",
       "eta": "2026-12-08",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjkwjsqllvuup&orderId=111-7275219-7533865"
