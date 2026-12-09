@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-09T14:11:37.000Z",
+  "updated": "2026-12-09T18:12:39.000Z",
   "packages": [
     {
       "id": "usps-underwear",
       "title": "Underwear",
       "carrier": "USPS",
       "tracking": "9261290400236679927413",
-      "status": "in_transit",
-      "statusText": "Preparing for Delivery. Arrived at Post Office, San Francisco, CA 94109, Dec 9, 4:40 AM. Expected delivery Wednesday, Dec 9 by 6:30 PM.",
-      "location": "San Francisco, CA",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery, expected by 6:30 PM today",
+      "location": "San Francisco, CA 94109 · Dec 9, 6:10 AM",
       "eta": "2026-12-09",
       "url": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9261290400236679927413"
     },
