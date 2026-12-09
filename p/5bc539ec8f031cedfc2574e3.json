@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T02:11:03.000Z",
+  "updated": "2026-12-09T14:11:37.000Z",
   "packages": [
     {
       "id": "usps-underwear",
@@ -7,8 +7,8 @@
       "carrier": "USPS",
       "tracking": "9261290400236679927413",
       "status": "in_transit",
-      "statusText": "On the Way. Departed USPS facility, Burlingame, CA 94010, Dec 8, 1:34 PM. Expected delivery Wednesday, Dec 9 by 9:00 PM.",
-      "location": "Burlingame, CA",
+      "statusText": "Preparing for Delivery. Arrived at Post Office, San Francisco, CA 94109, Dec 9, 4:40 AM. Expected delivery Wednesday, Dec 9 by 6:30 PM.",
+      "location": "San Francisco, CA",
       "eta": "2026-12-09",
       "url": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9261290400236679927413"
     },
@@ -121,28 +121,6 @@
       "location": "San Francisco, US",
       "eta": "2026-12-02",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=111-8351938-9814644&_encoding=UTF8&shipmentId=NhvwnjKFm&packageIndex=0&noPtRedirect=1"
-    },
-    {
-      "id": "wayfair-bookcase-2",
-      "title": "Wayfair bookcase (gift) — Box 2 of 3",
-      "carrier": "FedEx",
-      "tracking": "543423798864",
-      "status": "delivered",
-      "statusText": "Delivered Tue Dec 1",
-      "location": "City of Industry, CA",
-      "eta": "2026-12-01",
-      "url": "https://www.fedex.com/fedextrack/?trknbr=543423798864"
-    },
-    {
-      "id": "wayfair-bookcase-3",
-      "title": "Wayfair bookcase (gift) — Box 3 of 3",
-      "carrier": "FedEx",
-      "tracking": "543423798875",
-      "status": "delivered",
-      "statusText": "Delivered Tue Dec 1",
-      "location": "City of Industry, CA",
-      "eta": "2026-12-01",
-      "url": "https://www.fedex.com/fedextrack/?trknbr=543423798875"
     }
   ]
 }
