@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-09T18:12:39.000Z",
+  "updated": "2026-12-10T00:13:17.000Z",
   "packages": [
-    {
-      "id": "usps-underwear",
-      "title": "Underwear",
-      "carrier": "USPS",
-      "tracking": "9261290400236679927413",
-      "status": "out_for_delivery",
-      "statusText": "Out for delivery, expected by 6:30 PM today",
-      "location": "San Francisco, CA 94109 · Dec 9, 6:10 AM",
-      "eta": "2026-12-09",
-      "url": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9261290400236679927413"
-    },
     {
       "id": "jlcpcb-shade-pcb",
       "title": "Shade controller PCBs (JLCPCB, x5)",
@@ -33,6 +22,17 @@
       "location": "Carson, CA",
       "eta": "",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9214490411383604664126"
+    },
+    {
+      "id": "usps-underwear",
+      "title": "Underwear",
+      "carrier": "USPS",
+      "tracking": "9261290400236679927413",
+      "status": "delivered",
+      "statusText": "Delivered Dec 9, 3:47 PM, in/at mailbox",
+      "location": "San Francisco, CA 94109 · Dec 9, 3:47 PM",
+      "eta": "2026-12-09",
+      "url": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9261290400236679927413"
     },
     {
       "id": "jetech-replacement",
