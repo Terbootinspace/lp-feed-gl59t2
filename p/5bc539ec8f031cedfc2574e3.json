@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T00:13:17.000Z",
+  "updated": "2026-12-10T14:09:16.000Z",
   "packages": [
     {
       "id": "jlcpcb-shade-pcb",
@@ -66,61 +66,6 @@
       "location": "Front desk",
       "eta": "2026-12-04",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqlqphpkkkursp&orderId=111-5789941-5693032"
-    },
-    {
-      "id": "amz-crest-charmin",
-      "title": "Crest toothpaste + Charmin",
-      "carrier": "Amazon",
-      "tracking": "TBA337088866193",
-      "status": "delivered",
-      "statusText": "Delivered Dec 2 1:32 PM PT, handed to reception",
-      "location": "San Francisco, US",
-      "eta": "2026-12-02",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjlsmstrstsqp&orderId=111-3078209-7865807"
-    },
-    {
-      "id": "amz-3794268",
-      "title": "Calphalon balloon whisk",
-      "carrier": "Amazon",
-      "tracking": "TBA337088866193",
-      "status": "delivered",
-      "statusText": "Delivered Dec 2 1:32 PM PT, handed to reception",
-      "location": "San Francisco, US",
-      "eta": "2026-12-02",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqiswjqlilorop&orderId=112-3794268-9725035"
-    },
-    {
-      "id": "amz-vacbird-dhm",
-      "title": "DHM Detox",
-      "carrier": "Amazon",
-      "tracking": "TBA337088866193",
-      "status": "delivered",
-      "statusText": "Delivered Dec 2 1:32 PM PT, handed to reception",
-      "location": "San Francisco, US",
-      "eta": "2026-12-02",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-8863558-4830645&_encoding=UTF8&shipmentId=Nsvpn1KFm&packageIndex=0&noPtRedirect=1"
-    },
-    {
-      "id": "amz-vacbird-bags",
-      "title": "Vacbird vacuum bags",
-      "carrier": "Amazon",
-      "tracking": "TBA337057829720",
-      "status": "delivered",
-      "statusText": "Delivered Dec 2 1:32 PM PT, handed to reception",
-      "location": "San Francisco, US",
-      "eta": "2026-12-02",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-8863558-4830645&_encoding=UTF8&shipmentId=NfkQPB3tm&packageIndex=0&noPtRedirect=1"
-    },
-    {
-      "id": "amz-steamer",
-      "title": "SAYFINE vegetable steamer basket",
-      "carrier": "Amazon",
-      "tracking": "TBA337088866193",
-      "status": "delivered",
-      "statusText": "Delivered Dec 2 1:32 PM PT, handed to reception",
-      "location": "San Francisco, US",
-      "eta": "2026-12-02",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=111-8351938-9814644&_encoding=UTF8&shipmentId=NhvwnjKFm&packageIndex=0&noPtRedirect=1"
     }
   ]
 }
