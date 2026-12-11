@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-10T14:09:16.000Z",
+  "updated": "2026-12-11T02:09:46.000Z",
   "packages": [
+    {
+      "id": "amz-mighty-patch",
+      "title": "Mighty Patch (Hero Cosmetics)",
+      "carrier": "Amazon",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "Ordered Dec 10. Arriving Saturday. Not shipped yet.",
+      "location": "",
+      "eta": "2026-12-12",
+      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrknujspirqqmp&orderId=114-4713565-2097867"
+    },
+    {
+      "id": "ali-antenna",
+      "title": "Antenna (AliExpress)",
+      "carrier": "USPS",
+      "tracking": "9214490411383604664126",
+      "status": "in_transit",
+      "statusText": "On the Way. Arrived at USPS facility, Los Angeles CA Distribution Center, Dec 10, 1:44 PM. Expected delivery Monday, Dec 14 by 9:00 PM.",
+      "location": "Los Angeles, CA",
+      "eta": "2026-12-14",
+      "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9214490411383604664126"
+    },
     {
       "id": "jlcpcb-shade-pcb",
       "title": "Shade controller PCBs (JLCPCB, x5)",
@@ -11,17 +33,6 @@
       "location": "JLCPCB",
       "eta": "",
       "url": ""
-    },
-    {
-      "id": "ali-antenna",
-      "title": "Antenna (AliExpress)",
-      "carrier": "USPS",
-      "tracking": "9214490411383604664126",
-      "status": "in_transit",
-      "statusText": "USPS Awaiting Item. Shipping label created Dec 5, 3:34 AM in Carson, CA 90745 (zone not shown). No delivery date yet.",
-      "location": "Carson, CA",
-      "eta": "",
-      "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9214490411383604664126"
     },
     {
       "id": "usps-underwear",
