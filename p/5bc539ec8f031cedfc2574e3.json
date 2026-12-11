@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-11T14:05:47.000Z",
+  "updated": "2026-12-11T20:05:11.000Z",
   "packages": [
     {
       "id": "amz-mighty-patch",
       "title": "Mighty Patch (Hero Cosmetics)",
       "carrier": "Amazon",
-      "tracking": "",
+      "tracking": "TBA337510787129",
       "status": "in_transit",
-      "statusText": "Ordered Dec 10. Arriving tomorrow (Saturday). Not shipped yet.",
+      "statusText": "Shipped with Amazon, tracking TBA337510787129. Arriving tomorrow (Saturday). 4 orders in this package.",
       "location": "",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrknujspirqqmp&orderId=114-4713565-2097867"
@@ -16,9 +16,9 @@
       "id": "amz-lemige-filters",
       "title": "Lemige V12 vacuum filters",
       "carrier": "Amazon",
-      "tracking": "",
+      "tracking": "TBA337510787129",
       "status": "in_transit",
-      "statusText": "Ordered Dec 10. Arriving tomorrow (Saturday). Not shipped yet.",
+      "statusText": "Shipped with Amazon, tracking TBA337510787129. Arriving tomorrow (Saturday). 4 orders in this package.",
       "location": "",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkosqnrrmsuup&orderId=114-2453887-5308251"
@@ -27,9 +27,9 @@
       "id": "amz-brightech-lamp",
       "title": "Brightech floor lamp",
       "carrier": "Amazon",
-      "tracking": "",
+      "tracking": "TBA337510787129",
       "status": "in_transit",
-      "statusText": "Ordered Dec 10. Arriving tomorrow (Saturday). Not shipped yet.",
+      "statusText": "Shipped with Amazon, tracking TBA337510787129. Arriving tomorrow (Saturday). 4 orders in this package.",
       "location": "",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkoxprrorovsp&orderId=112-8219991-6949020"
@@ -38,9 +38,9 @@
       "id": "amz-aqara-bulb",
       "title": "Aqara smart bulb",
       "carrier": "Amazon",
-      "tracking": "",
+      "tracking": "TBA337510787129",
       "status": "in_transit",
-      "statusText": "Ordered Dec 10. Arriving tomorrow (Saturday). Not shipped yet.",
+      "statusText": "Shipped with Amazon, tracking TBA337510787129. Arriving tomorrow (Saturday). 4 orders in this package.",
       "location": "",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkoxptrklvpop&orderId=114-4704093-5845052"
@@ -62,7 +62,7 @@
       "carrier": "USPS",
       "tracking": "9214490411383604664126",
       "status": "in_transit",
-      "statusText": "On the Way. Departed USPS facility, Los Angeles CA Distribution Center, Dec 11, 5:34 AM. Expected delivery Monday, Dec 14 by 9:00 PM.",
+      "statusText": "On the Way. Departed USPS facility, Los Angeles CA Distribution Center, Dec 11, 6:27 AM. Expected delivery Monday, Dec 14 by 9:00 PM.",
       "location": "Los Angeles, CA",
       "eta": "2026-12-14",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9214490411383604664126"
