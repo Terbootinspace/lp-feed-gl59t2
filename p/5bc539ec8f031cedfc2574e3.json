@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:20:34.000Z",
+  "updated": "2026-12-12T02:08:53.000Z",
   "packages": [
     {
       "id": "fedex-body-pillow",
@@ -7,7 +7,7 @@
       "carrier": "FedEx",
       "tracking": "386585831188",
       "status": "in_transit",
-      "statusText": "New. On the way. Arrived at FedEx location, Cincinnati, OH, Dec 11, 10:37 AM PT. FedEx Home Delivery, estimated delivery Fri, Dec 18, 10:50 AM–2:50 PM.",
+      "statusText": "On the way. Left FedEx origin facility, Cincinnati, OH, Dec 11, 4:20 PM PT. FedEx Home Delivery, estimated delivery Fri, Dec 18, 10:50 AM–2:50 PM.",
       "location": "Cincinnati, OH",
       "eta": "2026-12-18",
       "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
@@ -84,8 +84,8 @@
       "carrier": "USPS",
       "tracking": "9214490411383604664126",
       "status": "in_transit",
-      "statusText": "On the Way. Departed USPS facility, Los Angeles CA Distribution Center, Dec 11, 6:27 AM. Expected delivery Monday, Dec 14 by 9:00 PM.",
-      "location": "Los Angeles, CA",
+      "statusText": "On the Way. Arrived at USPS facility, San Francisco CA Distribution Center, Dec 11, 3:41 PM. In transit to the destination. Expected delivery Monday, Dec 14 by 9:00 PM.",
+      "location": "San Francisco, CA",
       "eta": "2026-12-14",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9214490411383604664126"
     },
