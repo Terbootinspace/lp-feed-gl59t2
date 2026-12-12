@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T14:04:39.000Z",
+  "updated": "2026-12-12T18:08:55.000Z",
   "packages": [
     {
       "id": "fedex-body-pillow",
@@ -18,8 +18,8 @@
       "carrier": "Amazon",
       "tracking": "TBA337527854754",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon, tracking TBA337527854754. Arriving today. Package left an Amazon facility.",
-      "location": "",
+      "statusText": "Arriving today. Package being processed at carrier facility, San Francisco, US (Dec 12, 7:50 AM PT).",
+      "location": "San Francisco, US",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-5269298-9638616&shipmentId=NqtjVhym8&packageIndex=0"
     },
@@ -29,8 +29,8 @@
       "carrier": "Amazon",
       "tracking": "TBA337510787129",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon, tracking TBA337510787129. Arriving today. Package left an Amazon facility. 4 orders in this package.",
-      "location": "",
+      "statusText": "Arriving today. Package being processed at carrier facility, San Francisco, US (Dec 12, 7:23 AM PT). 4 orders in this package.",
+      "location": "San Francisco, US",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrknujspirqqmp&orderId=114-4713565-2097867"
     },
@@ -40,8 +40,8 @@
       "carrier": "Amazon",
       "tracking": "TBA337510787129",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon, tracking TBA337510787129. Arriving today. Package left an Amazon facility. 4 orders in this package.",
-      "location": "",
+      "statusText": "Arriving today. Package being processed at carrier facility, San Francisco, US (Dec 12, 7:23 AM PT). 4 orders in this package.",
+      "location": "San Francisco, US",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkosqnrrmsuup&orderId=114-2453887-5308251"
     },
@@ -51,8 +51,8 @@
       "carrier": "Amazon",
       "tracking": "TBA337510787129",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon, tracking TBA337510787129. Arriving today. Package left an Amazon facility. 4 orders in this package.",
-      "location": "",
+      "statusText": "Arriving today. Package being processed at carrier facility, San Francisco, US (Dec 12, 7:23 AM PT). 4 orders in this package.",
+      "location": "San Francisco, US",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkoxprrorovsp&orderId=112-8219991-6949020"
     },
@@ -62,8 +62,8 @@
       "carrier": "Amazon",
       "tracking": "TBA337510787129",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon, tracking TBA337510787129. Arriving today. Package left an Amazon facility. 4 orders in this package.",
-      "location": "",
+      "statusText": "Arriving today. Package being processed at carrier facility, San Francisco, US (Dec 12, 7:23 AM PT). 4 orders in this package.",
+      "location": "San Francisco, US",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkoxptrklvpop&orderId=114-4704093-5845052"
     },
