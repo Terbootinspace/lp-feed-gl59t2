@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-11T20:05:11.000Z",
+  "updated": "2026-12-12T00:20:34.000Z",
   "packages": [
+    {
+      "id": "fedex-body-pillow",
+      "title": "Body pillow",
+      "carrier": "FedEx",
+      "tracking": "386585831188",
+      "status": "in_transit",
+      "statusText": "New. On the way. Arrived at FedEx location, Cincinnati, OH, Dec 11, 10:37 AM PT. FedEx Home Delivery, estimated delivery Fri, Dec 18, 10:50 AM–2:50 PM.",
+      "location": "Cincinnati, OH",
+      "eta": "2026-12-18",
+      "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
+    },
+    {
+      "id": "amz-osram-h11",
+      "title": "OSRAM H11 headlight bulbs (2-pack)",
+      "carrier": "Amazon",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "New. Ordered Dec 11. Arriving tomorrow (Saturday).",
+      "location": "",
+      "eta": "2026-12-12",
+      "url": "https://www.amazon.com/gp/your-account/order-details?orderID=114-5269298-9638616"
+    },
     {
       "id": "amz-mighty-patch",
       "title": "Mighty Patch (Hero Cosmetics)",
