@@ -1,25 +1,14 @@
 {
-  "updated": "2026-12-12T18:08:55.000Z",
+  "updated": "2026-12-12T20:08:51.000Z",
   "packages": [
-    {
-      "id": "fedex-body-pillow",
-      "title": "Body pillow",
-      "carrier": "FedEx",
-      "tracking": "386585831188",
-      "status": "in_transit",
-      "statusText": "On the way. Arrived at FedEx location, Independence, KY, Dec 11, 8:03 PM PT. FedEx Home Delivery, estimated delivery Fri, Dec 18, 10:50 AM–2:50 PM.",
-      "location": "Independence, KY",
-      "eta": "2026-12-18",
-      "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
-    },
     {
       "id": "amz-osram-h11",
       "title": "OSRAM H11 headlight bulbs (2-pack)",
       "carrier": "Amazon",
       "tracking": "TBA337527854754",
-      "status": "in_transit",
-      "statusText": "Arriving today. Package being processed at carrier facility, San Francisco, US (Dec 12, 7:50 AM PT).",
-      "location": "San Francisco, US",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery. Package is out for delivery, San Francisco, CA (Dec 12, 11:58 AM PT).",
+      "location": "San Francisco, CA",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-5269298-9638616&shipmentId=NqtjVhym8&packageIndex=0"
     },
@@ -28,9 +17,9 @@
       "title": "Mighty Patch (Hero Cosmetics)",
       "carrier": "Amazon",
       "tracking": "TBA337510787129",
-      "status": "in_transit",
-      "statusText": "Arriving today. Package being processed at carrier facility, San Francisco, US (Dec 12, 7:23 AM PT). 4 orders in this package.",
-      "location": "San Francisco, US",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery. Package is out for delivery, San Francisco, CA (Dec 12, 11:58 AM PT). 4 orders in this package.",
+      "location": "San Francisco, CA",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrknujspirqqmp&orderId=114-4713565-2097867"
     },
@@ -39,9 +28,9 @@
       "title": "Lemige V12 vacuum filters",
       "carrier": "Amazon",
       "tracking": "TBA337510787129",
-      "status": "in_transit",
-      "statusText": "Arriving today. Package being processed at carrier facility, San Francisco, US (Dec 12, 7:23 AM PT). 4 orders in this package.",
-      "location": "San Francisco, US",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery. Package is out for delivery, San Francisco, CA (Dec 12, 11:58 AM PT). 4 orders in this package.",
+      "location": "San Francisco, CA",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkosqnrrmsuup&orderId=114-2453887-5308251"
     },
@@ -50,9 +39,9 @@
       "title": "Brightech floor lamp",
       "carrier": "Amazon",
       "tracking": "TBA337510787129",
-      "status": "in_transit",
-      "statusText": "Arriving today. Package being processed at carrier facility, San Francisco, US (Dec 12, 7:23 AM PT). 4 orders in this package.",
-      "location": "San Francisco, US",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery. Package is out for delivery, San Francisco, CA (Dec 12, 11:58 AM PT). 4 orders in this package.",
+      "location": "San Francisco, CA",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkoxprrorovsp&orderId=112-8219991-6949020"
     },
@@ -61,11 +50,22 @@
       "title": "Aqara smart bulb",
       "carrier": "Amazon",
       "tracking": "TBA337510787129",
-      "status": "in_transit",
-      "statusText": "Arriving today. Package being processed at carrier facility, San Francisco, US (Dec 12, 7:23 AM PT). 4 orders in this package.",
-      "location": "San Francisco, US",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery. Package is out for delivery, San Francisco, CA (Dec 12, 11:58 AM PT). 4 orders in this package.",
+      "location": "San Francisco, CA",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkoxptrklvpop&orderId=114-4704093-5845052"
+    },
+    {
+      "id": "fedex-body-pillow",
+      "title": "Body pillow",
+      "carrier": "FedEx",
+      "tracking": "386585831188",
+      "status": "in_transit",
+      "statusText": "On the way. Departed FedEx location, Independence, KY, Dec 12, 9:28 AM local scan time (6:28 AM PT). FedEx Home Delivery, estimated delivery Fri, Dec 18, 10:50 AM–2:50 PM.",
+      "location": "Independence, KY",
+      "eta": "2026-12-18",
+      "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
     },
     {
       "id": "amz-okeeffes",
@@ -79,17 +79,6 @@
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkowinnplssup&orderId=114-4469133-8535433"
     },
     {
-      "id": "ali-antenna",
-      "title": "Antenna (AliExpress)",
-      "carrier": "USPS",
-      "tracking": "9214490411383604664126",
-      "status": "in_transit",
-      "statusText": "On the Way. Arrived at USPS facility, Burlingame, CA 94010, Dec 11, 6:43 PM. Expected delivery Monday, Dec 14 by 9:00 PM.",
-      "location": "Burlingame, CA",
-      "eta": "2026-12-14",
-      "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9214490411383604664126"
-    },
-    {
       "id": "jlcpcb-shade-pcb",
       "title": "Shade controller PCBs (JLCPCB, x5)",
       "carrier": "USPS",
@@ -99,6 +88,17 @@
       "location": "US (arrived via intl flight)",
       "eta": "",
       "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
+    },
+    {
+      "id": "ali-antenna",
+      "title": "Antenna (AliExpress)",
+      "carrier": "USPS",
+      "tracking": "9214490411383604664126",
+      "status": "delivered",
+      "statusText": "Delivered Dec 12, 11:37 AM, in/at mailbox",
+      "location": "San Francisco, CA 94109 · Dec 12, 11:37 AM",
+      "eta": "2026-12-12",
+      "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9214490411383604664126"
     },
     {
       "id": "usps-underwear",
