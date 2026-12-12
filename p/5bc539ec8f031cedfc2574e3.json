@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T02:08:53.000Z",
+  "updated": "2026-12-12T05:53:53.000Z",
   "packages": [
     {
       "id": "fedex-body-pillow",
@@ -92,13 +92,13 @@
     {
       "id": "jlcpcb-shade-pcb",
       "title": "Shade controller PCBs (JLCPCB, x5)",
-      "carrier": "JLCPCB",
-      "tracking": "",
+      "carrier": "USPS",
+      "tracking": "YT2634000709497887",
       "status": "in_transit",
-      "statusText": "Being made (PCB + assembly); ships Global Standard Direct Line, 8–10 business days after",
-      "location": "JLCPCB",
+      "statusText": "International flight arrived in US (Dec 10, 7:04 AM). YunExpress YT2634000709497887 → USPS 9214490427704400787566. No ETA posted yet.",
+      "location": "US (arrived via intl flight)",
       "eta": "",
-      "url": ""
+      "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
     },
     {
       "id": "usps-underwear",
