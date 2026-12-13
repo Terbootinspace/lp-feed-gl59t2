@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:07:28.649Z",
+  "updated": "2026-12-13T18:10:16.000Z",
   "packages": [
     {
       "id": "amz-osram-h11",
@@ -73,9 +73,9 @@
       "carrier": "Amazon",
       "tracking": "",
       "status": "in_transit",
-      "statusText": "Ordered Dec 10. Arriving today (Sunday). Not shipped yet.",
+      "statusText": "Ordered Dec 10. Now arriving tomorrow (Mon Dec 14); previously expected Dec 13. Not shipped yet.",
       "location": "",
-      "eta": "2026-12-13",
+      "eta": "2026-12-14",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkowinnplssup&orderId=114-4469133-8535433"
     },
     {
