@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:10:16.000Z",
+  "updated": "2026-12-13T20:11:27.408Z",
   "packages": [
     {
       "id": "amz-osram-h11",
@@ -62,8 +62,8 @@
       "carrier": "FedEx",
       "tracking": "386585831188",
       "status": "in_transit",
-      "statusText": "On the way. Latest scan: On the way, Countryside, IL, Dec 12, 11:19 PM local scan time. FedEx Home Delivery, estimated delivery Fri, Dec 18, 10:50 AM–2:50 PM.",
-      "location": "Countryside, IL",
+      "statusText": "On the way. Latest scan: On the way, Kansas City, KS, Dec 13, 11:24 AM local scan time. FedEx Home Delivery, estimated delivery Fri, Dec 18, 10:50 AM–2:50 PM.",
+      "location": "Kansas City, KS",
       "eta": "2026-12-18",
       "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
     },
@@ -71,9 +71,9 @@
       "id": "amz-okeeffes",
       "title": "O'Keeffe's Working Hands",
       "carrier": "Amazon",
-      "tracking": "",
+      "tracking": "TBA337594989302",
       "status": "in_transit",
-      "statusText": "Ordered Dec 10. Now arriving tomorrow (Mon Dec 14); previously expected Dec 13. Not shipped yet.",
+      "statusText": "Shipped with Amazon, tracking TBA337594989302. Now arriving tomorrow (Mon Dec 14); previously expected Dec 13.",
       "location": "",
       "eta": "2026-12-14",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkowinnplssup&orderId=114-4469133-8535433"
