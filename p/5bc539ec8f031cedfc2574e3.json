@@ -7,8 +7,8 @@
       "carrier": "Amazon",
       "tracking": "TBA337594989302",
       "status": "out_for_delivery",
-      "statusText": "Out for delivery. Now arriving today (Mon Dec 14); previously expected Dec 13. Delivery facilitated by Amazon, tracking TBA337594989302.",
-      "location": "",
+      "statusText": "Out for delivery today (Mon Dec 14) since 12:02 PM, San Francisco. No delivery window shown. Delivery facilitated by Amazon, tracking TBA337594989302.",
+      "location": "San Francisco, US",
       "eta": "2026-12-14",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkowinnplssup&orderId=114-4469133-8535433"
     },
