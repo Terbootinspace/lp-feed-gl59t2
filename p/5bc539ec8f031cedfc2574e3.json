@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T04:48:38.000Z",
+  "updated": "2026-12-14T14:12:01.298Z",
   "packages": [
     {
       "id": "amz-kosker-ps5-battery",
@@ -7,10 +7,10 @@
       "carrier": "Amazon",
       "tracking": "",
       "status": "in_transit",
-      "statusText": "New. Ordered Dec 13, not shipped yet. Estimated delivery Tue, Dec 15.",
+      "statusText": "Ordered, not shipped yet. Arriving tomorrow (Tue Dec 15).",
       "location": "",
       "eta": "2026-12-15",
-      "url": "https://www.amazon.com/gp/your-account/order-details?orderID=106-2119164-5275426"
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-3253619-9673034&shipmentId=Nfpfb4y1g&packageIndex=0&noPtRedirect=1"
     },
     {
       "id": "amz-osram-h11",
@@ -73,8 +73,8 @@
       "carrier": "FedEx",
       "tracking": "386585831188",
       "status": "in_transit",
-      "statusText": "On the way. Latest scan: On the way, Kansas City, KS, Dec 13, 11:24 AM local scan time. FedEx Home Delivery, estimated delivery Fri, Dec 18, 10:50 AM–2:50 PM.",
-      "location": "Kansas City, KS",
+      "statusText": "On the way. Latest scan: In Transit, Texico, NM, Dec 13, 10:42 PM local scan time. FedEx Home Delivery, estimated delivery Fri, Dec 18.",
+      "location": "Texico, NM",
       "eta": "2026-12-18",
       "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
     },
@@ -84,7 +84,7 @@
       "carrier": "Amazon",
       "tracking": "TBA337594989302",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon, tracking TBA337594989302. Now arriving tomorrow (Mon Dec 14); previously expected Dec 13.",
+      "statusText": "Now arriving today (Mon Dec 14); previously expected Dec 13. Shipped: package being processed at carrier facility. Shipped with Amazon, tracking TBA337594989302.",
       "location": "",
       "eta": "2026-12-14",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkowinnplssup&orderId=114-4469133-8535433"
