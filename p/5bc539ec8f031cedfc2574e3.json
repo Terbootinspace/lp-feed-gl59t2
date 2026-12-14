@@ -6,9 +6,9 @@
       "title": "O'Keeffe's Working Hands",
       "carrier": "Amazon",
       "tracking": "TBA337594989302",
-      "status": "out_for_delivery",
-      "statusText": "Out for delivery today since 12:02 PM, San Francisco (checked 2:10 PM). No delivery window shown. Delivery facilitated by Amazon, tracking TBA337594989302.",
-      "location": "San Francisco, US",
+      "status": "delivered",
+      "statusText": "Delivered today (Mon Dec 14) at 2:35 PM, left in the mail room. Delivery facilitated by Amazon, tracking TBA337594989302.",
+      "location": "Mail room",
       "eta": "2026-12-14",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkowinnplssup&orderId=114-4469133-8535433"
     },
