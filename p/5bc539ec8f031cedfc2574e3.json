@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-14T14:12:01.298Z",
+  "updated": "2026-12-14T20:12:06.906Z",
   "packages": [
+    {
+      "id": "amz-okeeffes",
+      "title": "O'Keeffe's Working Hands",
+      "carrier": "Amazon",
+      "tracking": "TBA337594989302",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery. Now arriving today (Mon Dec 14); previously expected Dec 13. Delivery facilitated by Amazon, tracking TBA337594989302.",
+      "location": "",
+      "eta": "2026-12-14",
+      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkowinnplssup&orderId=114-4469133-8535433"
+    },
     {
       "id": "amz-kosker-ps5-battery",
       "title": "Kosker PS5 controller battery kit (2-pack)",
@@ -11,6 +22,28 @@
       "location": "",
       "eta": "2026-12-15",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-3253619-9673034&shipmentId=Nfpfb4y1g&packageIndex=0&noPtRedirect=1"
+    },
+    {
+      "id": "fedex-body-pillow",
+      "title": "Body pillow",
+      "carrier": "FedEx",
+      "tracking": "386585831188",
+      "status": "in_transit",
+      "statusText": "On the way. Latest scan: In Transit, Flagstaff, AZ, Dec 14, 10:45 local scan time. FedEx Home Delivery, estimated delivery Fri, Dec 18.",
+      "location": "Flagstaff, AZ",
+      "eta": "2026-12-18",
+      "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
+    },
+    {
+      "id": "jlcpcb-shade-pcb",
+      "title": "Shade controller PCBs (JLCPCB, x5)",
+      "carrier": "USPS",
+      "tracking": "YT2634000709497887",
+      "status": "in_transit",
+      "statusText": "YunExpress: clearance processing completed - Import (Dec 11, 12:56 local). Arrived at destination. USPS 9214490427704400787566 awaiting item; shipping label created Dec 8, Hacienda Heights, CA. No ETA posted yet.",
+      "location": "US (import clearance completed)",
+      "eta": "",
+      "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
     },
     {
       "id": "amz-osram-h11",
@@ -66,39 +99,6 @@
       "location": "San Francisco, CA · Dec 12, 2:23 PM",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkoxptrklvpop&orderId=114-4704093-5845052"
-    },
-    {
-      "id": "fedex-body-pillow",
-      "title": "Body pillow",
-      "carrier": "FedEx",
-      "tracking": "386585831188",
-      "status": "in_transit",
-      "statusText": "On the way. Latest scan: In Transit, Texico, NM, Dec 13, 10:42 PM local scan time. FedEx Home Delivery, estimated delivery Fri, Dec 18.",
-      "location": "Texico, NM",
-      "eta": "2026-12-18",
-      "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
-    },
-    {
-      "id": "amz-okeeffes",
-      "title": "O'Keeffe's Working Hands",
-      "carrier": "Amazon",
-      "tracking": "TBA337594989302",
-      "status": "in_transit",
-      "statusText": "Now arriving today (Mon Dec 14); previously expected Dec 13. Shipped: package being processed at carrier facility. Shipped with Amazon, tracking TBA337594989302.",
-      "location": "",
-      "eta": "2026-12-14",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkowinnplssup&orderId=114-4469133-8535433"
-    },
-    {
-      "id": "jlcpcb-shade-pcb",
-      "title": "Shade controller PCBs (JLCPCB, x5)",
-      "carrier": "USPS",
-      "tracking": "YT2634000709497887",
-      "status": "in_transit",
-      "statusText": "YunExpress: clearance processing completed - Import (Dec 11, 12:56 local). Arrived at destination. USPS 9214490427704400787566 awaiting item; shipping label created Dec 8, Hacienda Heights, CA. No ETA posted yet.",
-      "location": "US (import clearance completed)",
-      "eta": "",
-      "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
     },
     {
       "id": "ali-antenna",
