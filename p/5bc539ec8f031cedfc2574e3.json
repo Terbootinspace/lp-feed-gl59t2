@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:09:54.529Z",
+  "updated": "2026-12-15T21:08:13.000Z",
   "packages": [
     {
       "id": "amz-kosker-ps5-battery",
@@ -7,7 +7,7 @@
       "carrier": "Amazon",
       "tracking": "TBA337644362128",
       "status": "out_for_delivery",
-      "statusText": "Out for delivery today (Tue Dec 15), 5 stops away as of 12:07 PM. Out for delivery at 11:55 AM, San Francisco. No delivery window shown. Tracking ID TBA337644362128.",
+      "statusText": "Out for delivery today (Tue Dec 15). You are the next stop as of 1:08 PM. Out for delivery at 11:55 AM, San Francisco. No delivery window shown. Tracking ID TBA337644362128.",
       "location": "San Francisco, US",
       "eta": "2026-12-15",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-3253619-9673034&shipmentId=Nfpfb4y1g&packageIndex=0&noPtRedirect=1"
