@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:25:53.000Z",
+  "updated": "2026-12-15T20:07:32.000Z",
   "packages": [
     {
       "id": "costco-narwal-flow",
@@ -28,8 +28,8 @@
       "title": "Kosker PS5 controller battery kit (2-pack)",
       "carrier": "Amazon",
       "tracking": "TBA337644362128",
-      "status": "in_transit",
-      "statusText": "Arriving today (Tue Dec 15). Package being processed at carrier facility, San Francisco, Dec 14, 11:52 PM. Shipped with Amazon, Tracking ID TBA337644362128.",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery today (Tue Dec 15), 5 stops away as of 12:07 PM. Out for delivery at 11:55 AM, San Francisco. No delivery window shown. Tracking ID TBA337644362128.",
       "location": "San Francisco, US",
       "eta": "2026-12-15",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-3253619-9673034&shipmentId=Nfpfb4y1g&packageIndex=0&noPtRedirect=1"
