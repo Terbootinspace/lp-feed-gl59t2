@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-15T14:15:00.512Z",
+  "updated": "2026-12-15T17:25:53.000Z",
   "packages": [
+    {
+      "id": "costco-narwal-flow",
+      "title": "Narwal Flow robot vacuum + mop (Costco)",
+      "carrier": "Costco",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "New. Costco order 1343910224 placed Dec 15, standard shipping. No tracking number yet. Estimated delivery Mon Dec 21.",
+      "location": "",
+      "eta": "2026-12-21",
+      "url": "https://www.costco.com/OrderStatusCmd"
+    },
     {
       "id": "amz-olive-oil-dispenser",
       "title": "Atlas Organic EVOO (1 L) + Olietta oil dispenser",
