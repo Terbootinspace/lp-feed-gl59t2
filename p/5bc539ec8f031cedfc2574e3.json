@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-15T20:07:32.000Z",
+  "updated": "2026-12-15T20:09:54.529Z",
   "packages": [
+    {
+      "id": "amz-kosker-ps5-battery",
+      "title": "Kosker PS5 controller battery kit (2-pack)",
+      "carrier": "Amazon",
+      "tracking": "TBA337644362128",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery today (Tue Dec 15), 5 stops away as of 12:07 PM. Out for delivery at 11:55 AM, San Francisco. No delivery window shown. Tracking ID TBA337644362128.",
+      "location": "San Francisco, US",
+      "eta": "2026-12-15",
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-3253619-9673034&shipmentId=Nfpfb4y1g&packageIndex=0&noPtRedirect=1"
+    },
     {
       "id": "costco-narwal-flow",
       "title": "Narwal Flow robot vacuum + mop (Costco)",
@@ -22,17 +33,6 @@
       "location": "",
       "eta": "2026-12-16",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=112-7697972-4119424&shipmentId=Nxw9LTzS5&packageIndex=0&noPtRedirect=1"
-    },
-    {
-      "id": "amz-kosker-ps5-battery",
-      "title": "Kosker PS5 controller battery kit (2-pack)",
-      "carrier": "Amazon",
-      "tracking": "TBA337644362128",
-      "status": "out_for_delivery",
-      "statusText": "Out for delivery today (Tue Dec 15), 5 stops away as of 12:07 PM. Out for delivery at 11:55 AM, San Francisco. No delivery window shown. Tracking ID TBA337644362128.",
-      "location": "San Francisco, US",
-      "eta": "2026-12-15",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-3253619-9673034&shipmentId=Nfpfb4y1g&packageIndex=0&noPtRedirect=1"
     },
     {
       "id": "fedex-body-pillow",
