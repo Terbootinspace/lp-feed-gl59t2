@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-15T06:37:56.000Z",
+  "updated": "2026-12-15T14:15:00.512Z",
   "packages": [
     {
       "id": "amz-olive-oil-dispenser",
       "title": "Atlas Organic EVOO (1 L) + Olietta oil dispenser",
       "carrier": "Amazon",
-      "tracking": "",
+      "tracking": "TBA337672457390",
       "status": "in_transit",
-      "statusText": "New. Ordered Dec 14, arriving Wed Dec 16. 2 items: Atlas Organic Extra Virgin Olive Oil (1 L) and Olietta 17 oz stainless oil dispenser.",
+      "statusText": "Shipped with Amazon. Arriving tomorrow (Wed Dec 16). Tracking ID TBA337672457390. 2 items: Atlas Organic Extra Virgin Olive Oil (1 L) and Olietta 17 oz stainless oil dispenser.",
       "location": "",
       "eta": "2026-12-16",
-      "url": "https://www.amazon.com/gp/your-account/order-details?orderID=112-7697972-4119424"
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=112-7697972-4119424&shipmentId=Nxw9LTzS5&packageIndex=0&noPtRedirect=1"
     },
     {
       "id": "amz-kosker-ps5-battery",
@@ -18,8 +18,8 @@
       "carrier": "Amazon",
       "tracking": "TBA337644362128",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon. Arriving tomorrow (Tue Dec 15). Tracking ID TBA337644362128.",
-      "location": "",
+      "statusText": "Arriving today (Tue Dec 15). Package being processed at carrier facility, San Francisco, Dec 14, 11:52 PM. Shipped with Amazon, Tracking ID TBA337644362128.",
+      "location": "San Francisco, US",
       "eta": "2026-12-15",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-3253619-9673034&shipmentId=Nfpfb4y1g&packageIndex=0&noPtRedirect=1"
     },
@@ -29,8 +29,8 @@
       "carrier": "FedEx",
       "tracking": "386585831188",
       "status": "in_transit",
-      "statusText": "On the way. Latest scan: In Transit, Flagstaff, AZ, Dec 14, 10:45 local scan time. FedEx Home Delivery, estimated delivery Fri, Dec 18.",
-      "location": "Flagstaff, AZ",
+      "statusText": "On the way. Latest scan: On the way, Bakersfield, CA, Dec 14, 10:02 PM local scan time. FedEx Home Delivery, estimated delivery Fri, Dec 18, 10:50 AM–2:50 PM.",
+      "location": "Bakersfield, CA",
       "eta": "2026-12-18",
       "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
     },
