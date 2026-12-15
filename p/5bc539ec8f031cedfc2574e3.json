@@ -1,24 +1,13 @@
 {
-  "updated": "2026-12-14T20:12:06.906Z",
+  "updated": "2026-12-15T02:04:50.933Z",
   "packages": [
-    {
-      "id": "amz-okeeffes",
-      "title": "O'Keeffe's Working Hands",
-      "carrier": "Amazon",
-      "tracking": "TBA337594989302",
-      "status": "delivered",
-      "statusText": "Delivered today (Mon Dec 14) at 2:35 PM, left in the mail room. Delivery facilitated by Amazon, tracking TBA337594989302.",
-      "location": "Mail room",
-      "eta": "2026-12-14",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkowinnplssup&orderId=114-4469133-8535433"
-    },
     {
       "id": "amz-kosker-ps5-battery",
       "title": "Kosker PS5 controller battery kit (2-pack)",
       "carrier": "Amazon",
-      "tracking": "",
+      "tracking": "TBA337644362128",
       "status": "in_transit",
-      "statusText": "Ordered, not shipped yet. Arriving tomorrow (Tue Dec 15).",
+      "statusText": "Shipped with Amazon. Arriving tomorrow (Tue Dec 15). Tracking ID TBA337644362128.",
       "location": "",
       "eta": "2026-12-15",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-3253619-9673034&shipmentId=Nfpfb4y1g&packageIndex=0&noPtRedirect=1"
@@ -40,10 +29,21 @@
       "carrier": "USPS",
       "tracking": "YT2634000709497887",
       "status": "in_transit",
-      "statusText": "YunExpress: clearance processing completed - Import (Dec 11, 12:56 local). Arrived at destination. USPS 9214490427704400787566 awaiting item; shipping label created Dec 8, Hacienda Heights, CA. No ETA posted yet.",
-      "location": "US (import clearance completed)",
+      "statusText": "YunExpress: In transit to destination (Dec 14, 12:57 local). Arrived at destination. USPS 9214490427704400787566 awaiting item; shipping label created Dec 8, Hacienda Heights, CA. No ETA posted yet.",
+      "location": "In transit to destination",
       "eta": "",
       "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
+    },
+    {
+      "id": "amz-okeeffes",
+      "title": "O'Keeffe's Working Hands",
+      "carrier": "Amazon",
+      "tracking": "TBA337594989302",
+      "status": "delivered",
+      "statusText": "Delivered today (Mon Dec 14) at 2:35 PM, left in the mail room. Delivery facilitated by Amazon, tracking TBA337594989302.",
+      "location": "Mail room",
+      "eta": "2026-12-14",
+      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkowinnplssup&orderId=114-4469133-8535433"
     },
     {
       "id": "amz-osram-h11",
