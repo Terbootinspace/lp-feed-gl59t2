@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-15T22:13:53.000Z",
+  "updated": "2026-12-15T22:16:07.000Z",
   "packages": [
-    {
-      "id": "amz-kosker-ps5-battery",
-      "title": "Kosker PS5 controller battery kit (2-pack)",
-      "carrier": "Amazon",
-      "tracking": "TBA337644362128",
-      "status": "out_for_delivery",
-      "statusText": "Out for delivery today (Tue Dec 15). You are the next stop as of 1:08 PM. Out for delivery at 11:55 AM, San Francisco. No delivery window shown. Tracking ID TBA337644362128.",
-      "location": "San Francisco, US",
-      "eta": "2026-12-15",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-3253619-9673034&shipmentId=Nfpfb4y1g&packageIndex=0&noPtRedirect=1"
-    },
     {
       "id": "amz-olive-oil-dispenser",
       "title": "Atlas Organic EVOO (1 L) + Olietta oil dispenser",
@@ -44,6 +33,17 @@
       "location": "In transit to destination",
       "eta": "",
       "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
+    },
+    {
+      "id": "amz-kosker-ps5-battery",
+      "title": "Kosker PS5 controller battery kit (2-pack)",
+      "carrier": "Amazon",
+      "tracking": "TBA337644362128",
+      "status": "delivered",
+      "statusText": "Delivered Dec 15, 1:32 PM, handed to reception. Tracking ID TBA337644362128.",
+      "location": "San Francisco, US",
+      "eta": "2026-12-15",
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-3253619-9673034&shipmentId=Nfpfb4y1g&packageIndex=0&noPtRedirect=1"
     },
     {
       "id": "amz-okeeffes",
