@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-15T02:04:50.933Z",
+  "updated": "2026-12-15T06:37:56.000Z",
   "packages": [
+    {
+      "id": "amz-olive-oil-dispenser",
+      "title": "Atlas Organic EVOO (1 L) + Olietta oil dispenser",
+      "carrier": "Amazon",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "New. Ordered Dec 14, arriving Wed Dec 16. 2 items: Atlas Organic Extra Virgin Olive Oil (1 L) and Olietta 17 oz stainless oil dispenser.",
+      "location": "",
+      "eta": "2026-12-16",
+      "url": "https://www.amazon.com/gp/your-account/order-details?orderID=112-7697972-4119424"
+    },
     {
       "id": "amz-kosker-ps5-battery",
       "title": "Kosker PS5 controller battery kit (2-pack)",
