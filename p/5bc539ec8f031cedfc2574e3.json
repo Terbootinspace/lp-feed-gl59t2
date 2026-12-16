@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:12:28.000Z",
+  "updated": "2026-12-16T20:08:41.114Z",
   "packages": [
     {
       "id": "fedex-body-pillow",
@@ -17,8 +17,8 @@
       "title": "Atlas Organic EVOO (1 L) + Olietta oil dispenser",
       "carrier": "Amazon",
       "tracking": "TBA337672457390",
-      "status": "in_transit",
-      "statusText": "Shipped with Amazon. Arriving today (Wed Dec 16), not out for delivery yet (checked 10:12 AM). Latest event Tue Dec 15, 11:07 PM, San Francisco: Package being processed at carrier facility. 2 items: Atlas Organic Extra Virgin Olive Oil (1 L) and Olietta 17 oz stainless oil dispenser.",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery today (Wed Dec 16). Latest event Wed Dec 16, 11:59 AM, San Francisco: Package is out for delivery. Delivery facilitated by Amazon, Tracking ID TBA337672457390. 2 items: Atlas Organic Extra Virgin Olive Oil (1 L) and Olietta 17 oz stainless oil dispenser.",
       "location": "San Francisco, US",
       "eta": "2026-12-16",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=112-7697972-4119424&shipmentId=Nxw9LTzS5&packageIndex=0&noPtRedirect=1"
