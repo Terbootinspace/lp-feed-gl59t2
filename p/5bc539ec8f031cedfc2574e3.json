@@ -1,28 +1,6 @@
 {
-  "updated": "2026-12-16T21:14:07.639Z",
+  "updated": "2026-12-16T23:30:18.122Z",
   "packages": [
-    {
-      "id": "fedex-body-pillow",
-      "title": "Body pillow",
-      "carrier": "FedEx",
-      "tracking": "386585831188",
-      "status": "out_for_delivery",
-      "statusText": "Out for delivery today (Wed Dec 16), driver on the way, currently in South San Francisco, CA. FedEx Home Delivery, estimated 10:50 AM–2:50 PM. Latest scan Dec 16, 3:02 AM: On FedEx vehicle for delivery.",
-      "location": "South San Francisco, CA",
-      "eta": "2026-12-16",
-      "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
-    },
-    {
-      "id": "amz-olive-oil-dispenser",
-      "title": "Atlas Organic EVOO (1 L) + Olietta oil dispenser",
-      "carrier": "Amazon",
-      "tracking": "TBA337672457390",
-      "status": "out_for_delivery",
-      "statusText": "Out for delivery today (Wed Dec 16), 6 stops away. Latest event Wed Dec 16, 11:59 AM, San Francisco: Package is out for delivery. Delivery facilitated by Amazon, Tracking ID TBA337672457390. 2 items: Atlas Organic Extra Virgin Olive Oil (1 L) and Olietta 17 oz stainless oil dispenser.",
-      "location": "San Francisco, US",
-      "eta": "2026-12-16",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=112-7697972-4119424&shipmentId=Nxw9LTzS5&packageIndex=0&noPtRedirect=1"
-    },
     {
       "id": "jlcpcb-shade-pcb",
       "title": "Shade controller PCBs (JLCPCB, x5)",
@@ -33,6 +11,28 @@
       "location": "Delivered to local carrier",
       "eta": "",
       "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
+    },
+    {
+      "id": "amz-olive-oil-dispenser",
+      "title": "Atlas Organic EVOO (1 L) + Olietta oil dispenser",
+      "carrier": "Amazon",
+      "tracking": "TBA337672457390",
+      "status": "delivered",
+      "statusText": "Delivered Dec 16, 2:55 PM, left in the mail room. Delivery facilitated by Amazon, Tracking ID TBA337672457390. 2 items: Atlas Organic Extra Virgin Olive Oil (1 L) and Olietta 17 oz stainless oil dispenser.",
+      "location": "Mail room · Dec 16, 2:55 PM",
+      "eta": "2026-12-16",
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=112-7697972-4119424&shipmentId=Nxw9LTzS5&packageIndex=0&noPtRedirect=1"
+    },
+    {
+      "id": "fedex-body-pillow",
+      "title": "Body pillow",
+      "carrier": "FedEx",
+      "tracking": "386585831188",
+      "status": "delivered",
+      "statusText": "Delivered Dec 16, 1:40 PM, left in lobby/vestibule. FedEx Home Delivery, tracking 386585831188.",
+      "location": "San Francisco, CA · Dec 16, 1:40 PM",
+      "eta": "2026-12-16",
+      "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
     },
     {
       "id": "amz-kosker-ps5-battery",
