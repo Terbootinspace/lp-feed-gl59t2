@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-16T02:07:27.000Z",
+  "updated": "2026-12-16T14:08:19.065Z",
   "packages": [
+    {
+      "id": "fedex-body-pillow",
+      "title": "Body pillow",
+      "carrier": "FedEx",
+      "tracking": "386585831188",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery today (Wed Dec 16), on the FedEx vehicle, South San Francisco, CA. Latest scan Dec 16, 3:02 AM: On FedEx vehicle for delivery. FedEx Home Delivery, estimated 10:50 AM–2:50 PM.",
+      "location": "South San Francisco, CA",
+      "eta": "2026-12-16",
+      "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
+    },
     {
       "id": "amz-olive-oil-dispenser",
       "title": "Atlas Organic EVOO (1 L) + Olietta oil dispenser",
       "carrier": "Amazon",
       "tracking": "TBA337672457390",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon. Arriving tomorrow (Wed Dec 16). Latest event Tue Dec 15: Package left the shipper facility. Tracking ID TBA337672457390. 2 items: Atlas Organic Extra Virgin Olive Oil (1 L) and Olietta 17 oz stainless oil dispenser.",
-      "location": "",
+      "statusText": "Shipped with Amazon. Arriving today (Wed Dec 16). Latest event Tue Dec 15, 11:07 PM, San Francisco: Package being processed at carrier facility. Tracking ID TBA337672457390. 2 items: Atlas Organic Extra Virgin Olive Oil (1 L) and Olietta 17 oz stainless oil dispenser.",
+      "location": "San Francisco, US",
       "eta": "2026-12-16",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=112-7697972-4119424&shipmentId=Nxw9LTzS5&packageIndex=0&noPtRedirect=1"
-    },
-    {
-      "id": "fedex-body-pillow",
-      "title": "Body pillow",
-      "carrier": "FedEx",
-      "tracking": "386585831188",
-      "status": "in_transit",
-      "statusText": "On the way. Latest scan: On the way, Stockton, CA, Dec 15, 2:14 PM local scan time. FedEx Home Delivery, estimated delivery Fri, Dec 18, 10:50 AM–2:50 PM.",
-      "location": "Stockton, CA",
-      "eta": "2026-12-18",
-      "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
     },
     {
       "id": "jlcpcb-shade-pcb",
@@ -29,8 +29,8 @@
       "carrier": "USPS",
       "tracking": "YT2634000709497887",
       "status": "in_transit",
-      "statusText": "YunExpress: In transit to destination (Dec 14, 12:57 local). Arrived at destination. USPS 9214490427704400787566 awaiting item; shipping label created Dec 8, Hacienda Heights, CA. No ETA posted yet.",
-      "location": "In transit to destination",
+      "statusText": "YunExpress: Delivered to local carrier (Dec 15, 2:30 PM local). Stage: Arrived at destination. USPS 9214490427704400787566 still awaiting item; shipping label created Dec 8, Hacienda Heights, CA. No ETA posted yet.",
+      "location": "Delivered to local carrier",
       "eta": "",
       "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
     },
@@ -132,28 +132,6 @@
       "location": "San Francisco, CA 94109 · Dec 9, 3:47 PM",
       "eta": "2026-12-09",
       "url": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9261290400236679927413"
-    },
-    {
-      "id": "jetech-replacement",
-      "title": "JETech warranty replacement (1776-SP)",
-      "carrier": "USPS",
-      "tracking": "9400150106151488280164",
-      "status": "delivered",
-      "statusText": "Delivered Dec 8, 2:36 PM, front desk/reception/mail room",
-      "location": "San Francisco, CA 94109 · Dec 8, 2:36 PM",
-      "eta": "2026-12-08",
-      "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9400150106151488280164"
-    },
-    {
-      "id": "amz-ptr-shampoo",
-      "title": "Peter Thomas Roth Mega-Rich Shampoo",
-      "carrier": "Amazon",
-      "tracking": "TBA337350279711",
-      "status": "delivered",
-      "statusText": "Delivered Dec 8, 1:24 PM, handed to reception",
-      "location": "San Francisco · Dec 8, 1:24 PM",
-      "eta": "2026-12-08",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnqjkwjsqllvuup&orderId=111-7275219-7533865"
     }
   ]
 }
