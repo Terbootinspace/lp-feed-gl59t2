@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T22:16:07.000Z",
+  "updated": "2026-12-16T02:07:27.000Z",
   "packages": [
     {
       "id": "amz-olive-oil-dispenser",
@@ -7,7 +7,7 @@
       "carrier": "Amazon",
       "tracking": "TBA337672457390",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon. Arriving tomorrow (Wed Dec 16). Tracking ID TBA337672457390. 2 items: Atlas Organic Extra Virgin Olive Oil (1 L) and Olietta 17 oz stainless oil dispenser.",
+      "statusText": "Shipped with Amazon. Arriving tomorrow (Wed Dec 16). Latest event Tue Dec 15: Package left the shipper facility. Tracking ID TBA337672457390. 2 items: Atlas Organic Extra Virgin Olive Oil (1 L) and Olietta 17 oz stainless oil dispenser.",
       "location": "",
       "eta": "2026-12-16",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=112-7697972-4119424&shipmentId=Nxw9LTzS5&packageIndex=0&noPtRedirect=1"
@@ -18,8 +18,8 @@
       "carrier": "FedEx",
       "tracking": "386585831188",
       "status": "in_transit",
-      "statusText": "On the way. Latest scan: On the way, Bakersfield, CA, Dec 14, 10:02 PM local scan time. FedEx Home Delivery, estimated delivery Fri, Dec 18, 10:50 AM–2:50 PM.",
-      "location": "Bakersfield, CA",
+      "statusText": "On the way. Latest scan: On the way, Stockton, CA, Dec 15, 2:14 PM local scan time. FedEx Home Delivery, estimated delivery Fri, Dec 18, 10:50 AM–2:50 PM.",
+      "location": "Stockton, CA",
       "eta": "2026-12-18",
       "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
     },
