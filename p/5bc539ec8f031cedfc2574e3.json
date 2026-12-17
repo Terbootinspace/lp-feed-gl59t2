@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:30:18.122Z",
+  "updated": "2026-12-17T02:10:47.709Z",
   "packages": [
     {
       "id": "jlcpcb-shade-pcb",
@@ -121,17 +121,6 @@
       "location": "San Francisco, CA 94109 · Dec 12, 11:37 AM",
       "eta": "2026-12-12",
       "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9214490411383604664126"
-    },
-    {
-      "id": "usps-underwear",
-      "title": "Underwear",
-      "carrier": "USPS",
-      "tracking": "9261290400236679927413",
-      "status": "delivered",
-      "statusText": "Delivered Dec 9, 3:47 PM, in/at mailbox",
-      "location": "San Francisco, CA 94109 · Dec 9, 3:47 PM",
-      "eta": "2026-12-09",
-      "url": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9261290400236679927413"
     }
   ]
 }
