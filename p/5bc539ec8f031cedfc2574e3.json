@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-17T02:10:47.709Z",
+  "updated": "2026-12-17T03:28:01.142Z",
   "packages": [
+    {
+      "id": "amz-philips-wall-tap",
+      "title": "Philips 6-Outlet Wall Tap (x2)",
+      "carrier": "Amazon",
+      "tracking": "114-7180733-0349039",
+      "status": "in_transit",
+      "statusText": "New · Ordered Dec 16, 2026 ($19.48). 2x Philips 6-Outlet Grounded Wall Tap (SPS1460WA/37, White). Expected Saturday, Dec 19.",
+      "location": "Ordered · Amazon US",
+      "eta": "2026-12-19",
+      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-7180733-0349039"
+    },
+    {
+      "id": "amz-eve-energy-plug",
+      "title": "Eve Energy (Matter) Smart Plug",
+      "carrier": "Amazon",
+      "tracking": "114-0194658-7842621",
+      "status": "in_transit",
+      "statusText": "New · Ordered Dec 16, 2026 ($32.94). Expected Monday, Dec 21.",
+      "location": "Ordered · Amazon US",
+      "eta": "2026-12-21",
+      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-0194658-7842621"
+    },
+    {
+      "id": "amz-vornado-evap40",
+      "title": "Vornado Evap40 Evaporative Humidifier",
+      "carrier": "Amazon",
+      "tracking": "114-0194658-7842621",
+      "status": "in_transit",
+      "statusText": "New · Ordered Dec 16, 2026 ($129.58). Expected Tuesday, Dec 22.",
+      "location": "Ordered · Amazon US",
+      "eta": "2026-12-22",
+      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-0194658-7842621"
+    },
     {
       "id": "jlcpcb-shade-pcb",
       "title": "Shade controller PCBs (JLCPCB, x5)",
