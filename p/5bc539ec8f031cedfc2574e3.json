@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:13:31.832Z",
+  "updated": "2026-12-17T20:06:27.863Z",
   "packages": [
     {
       "id": "amz-philips-wall-tap",
@@ -7,8 +7,8 @@
       "carrier": "Amazon",
       "tracking": "114-7180733-0349039",
       "status": "in_transit",
-      "statusText": "New · Ordered Dec 16, 2026 ($19.48). 2x Philips 6-Outlet Grounded Wall Tap (SPS1460WA/37, White). Expected Saturday, Dec 19.",
-      "location": "Ordered · Amazon US",
+      "statusText": "Shipped with Amazon. Tracking ID TBA337769605405. 2x Philips 6-Outlet Grounded Wall Tap (SPS1460WA/37, White). Arriving Saturday, Dec 19.",
+      "location": "Shipped · Amazon",
       "eta": "2026-12-19",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-7180733-0349039&shipmentId=NsdlLQQxq&packageIndex=0"
     },
