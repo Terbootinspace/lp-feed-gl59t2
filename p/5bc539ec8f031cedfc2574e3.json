@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:28:01.142Z",
+  "updated": "2026-12-17T14:13:31.832Z",
   "packages": [
     {
       "id": "amz-philips-wall-tap",
@@ -10,7 +10,7 @@
       "statusText": "New · Ordered Dec 16, 2026 ($19.48). 2x Philips 6-Outlet Grounded Wall Tap (SPS1460WA/37, White). Expected Saturday, Dec 19.",
       "location": "Ordered · Amazon US",
       "eta": "2026-12-19",
-      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-7180733-0349039"
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-7180733-0349039&shipmentId=NsdlLQQxq&packageIndex=0"
     },
     {
       "id": "amz-eve-energy-plug",
@@ -21,7 +21,7 @@
       "statusText": "New · Ordered Dec 16, 2026 ($32.94). Expected Monday, Dec 21.",
       "location": "Ordered · Amazon US",
       "eta": "2026-12-21",
-      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-0194658-7842621"
+      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsinxopnrlvrop&orderId=114-0194658-7842621"
     },
     {
       "id": "amz-vornado-evap40",
@@ -32,7 +32,7 @@
       "statusText": "New · Ordered Dec 16, 2026 ($129.58). Expected Tuesday, Dec 22.",
       "location": "Ordered · Amazon US",
       "eta": "2026-12-22",
-      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-0194658-7842621"
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-0194658-7842621&shipmentId=Nk5gMSW0q&packageIndex=0"
     },
     {
       "id": "jlcpcb-shade-pcb",
