@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:13:31.350Z",
+  "updated": "2026-12-18T20:12:56.485Z",
   "packages": [
     {
       "id": "amz-power-crunch-bars",
@@ -18,8 +18,8 @@
       "carrier": "Amazon",
       "tracking": "114-7180733-0349039",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon. Tracking ID TBA337769605405. Arrived at an Amazon facility in Newark, CA, Fri Dec 18, 12:32 AM. 2x Philips 6-Outlet Grounded Wall Tap (SPS1460WA/37, White). Arriving Saturday, Dec 19.",
-      "location": "Newark, CA · Dec 18, 12:32 AM",
+      "statusText": "Shipped with Amazon. Tracking ID TBA337769605405. Left an Amazon facility in Newark, CA, Fri Dec 18, 9:31 AM. 2x Philips 6-Outlet Grounded Wall Tap (SPS1460WA/37, White). Arriving Saturday, Dec 19.",
+      "location": "Newark, CA · Dec 18, 9:31 AM",
       "eta": "2026-12-19",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-7180733-0349039&shipmentId=NsdlLQQxq&packageIndex=0"
     },
@@ -40,8 +40,8 @@
       "carrier": "Amazon",
       "tracking": "114-0194658-7842621",
       "status": "in_transit",
-      "statusText": "Shipped with USPS. Tracking ID 9361289704071969902253. Vornado Evap40 Evaporative Humidifier. Arriving Tuesday, Dec 22.",
-      "location": "Shipped · USPS",
+      "statusText": "Shipped with USPS. Tracking ID 9361289704071969902253. Package left the shipper facility Fri Dec 18 (USPS: departed shipping partner facility 7:38 AM, Madison, AL). Arriving Tuesday, Dec 22.",
+      "location": "Madison, AL · Dec 18, 7:38 AM",
       "eta": "2026-12-22",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-0194658-7842621&shipmentId=Nk5gMSW0q&packageIndex=0"
     },
