@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:12:56.485Z",
+  "updated": "2026-12-19T02:10:06.744Z",
   "packages": [
     {
       "id": "amz-power-crunch-bars",
@@ -7,8 +7,8 @@
       "carrier": "Amazon",
       "tracking": "114-4191513-0053066",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon. Tracking ID TBA337808912955. Package left the shipper facility Fri Dec 18. Arriving Saturday, Dec 19.",
-      "location": "Shipped · Amazon",
+      "statusText": "Shipped with Amazon. Tracking ID TBA337808912955. Arrived at an Amazon facility in Oakley, CA, Fri Dec 18, 3:49 PM. Arriving Saturday, Dec 19.",
+      "location": "Oakley, CA · Dec 18, 3:49 PM",
       "eta": "2026-12-19",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsitsitrqqpqup&orderId=114-4191513-0053066"
     },
@@ -18,8 +18,8 @@
       "carrier": "Amazon",
       "tracking": "114-7180733-0349039",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon. Tracking ID TBA337769605405. Left an Amazon facility in Newark, CA, Fri Dec 18, 9:31 AM. 2x Philips 6-Outlet Grounded Wall Tap (SPS1460WA/37, White). Arriving Saturday, Dec 19.",
-      "location": "Newark, CA · Dec 18, 9:31 AM",
+      "statusText": "Shipped with Amazon. Tracking ID TBA337769605405. Left an Amazon facility in Oakley, CA, Fri Dec 18, 4:46 PM. 2x Philips 6-Outlet Grounded Wall Tap (SPS1460WA/37, White). Arriving Saturday, Dec 19.",
+      "location": "Oakley, CA · Dec 18, 4:46 PM",
       "eta": "2026-12-19",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-7180733-0349039&shipmentId=NsdlLQQxq&packageIndex=0"
     },
