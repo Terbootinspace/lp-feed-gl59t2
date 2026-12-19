@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-19T14:10:15.280Z",
+  "updated": "2026-12-19T20:07:13.058Z",
   "packages": [
     {
       "id": "amz-power-crunch-bars",
       "title": "Power Crunch Vanilla Cream Protein Bars (12 ct)",
       "carrier": "Amazon",
       "tracking": "114-4191513-0053066",
-      "status": "in_transit",
-      "statusText": "Shipped with Amazon. Tracking ID TBA337808912955. Being processed at a carrier facility in San Francisco, Sat Dec 19, 1:26 AM. Arriving today, Saturday, Dec 19.",
-      "location": "San Francisco · Dec 19, 1:26 AM",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery with Amazon. Tracking ID TBA337808912955. Package is out for delivery, San Francisco, Sat Dec 19, 11:55 AM. Arriving today.",
+      "location": "San Francisco · Dec 19, 11:55 AM",
       "eta": "2026-12-19",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsitsitrqqpqup&orderId=114-4191513-0053066"
     },
@@ -17,9 +17,9 @@
       "title": "Philips 6-Outlet Wall Tap (x2)",
       "carrier": "Amazon",
       "tracking": "114-7180733-0349039",
-      "status": "in_transit",
-      "statusText": "Shipped with Amazon. Tracking ID TBA337769605405. Being processed at a carrier facility in San Francisco, Fri Dec 18, 10:54 PM. 2x Philips 6-Outlet Grounded Wall Tap (SPS1460WA/37, White). Arriving today, Saturday, Dec 19.",
-      "location": "San Francisco · Dec 18, 10:54 PM",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery with Amazon. Tracking ID TBA337769605405. Package is out for delivery, San Francisco, Sat Dec 19, 11:55 AM. Arriving today.",
+      "location": "San Francisco · Dec 19, 11:55 AM",
       "eta": "2026-12-19",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-7180733-0349039&shipmentId=NsdlLQQxq&packageIndex=0"
     },
@@ -40,8 +40,8 @@
       "carrier": "Amazon",
       "tracking": "114-0194658-7842621",
       "status": "in_transit",
-      "statusText": "Shipped with USPS. Tracking ID 9361289704071969902253. Arrived at an Amazon facility at DFW Airport, TX, Sat Dec 19, 2:23 AM. Arriving Tuesday, Dec 22.",
-      "location": "DFW Airport, TX · Dec 19, 2:23 AM",
+      "statusText": "Shipped with USPS. Tracking ID 9361289704071969902253. Left an Amazon facility at DFW Airport, TX, Sat Dec 19, 12:51 PM. Arriving Tuesday, Dec 22.",
+      "location": "DFW Airport, TX · Dec 19, 12:51 PM",
       "eta": "2026-12-22",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-0194658-7842621&shipmentId=Nk5gMSW0q&packageIndex=0"
     },
@@ -154,17 +154,6 @@
       "location": "San Francisco, CA · Dec 12, 2:23 PM",
       "eta": "2026-12-12",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkoxptrklvpop&orderId=114-4704093-5845052"
-    },
-    {
-      "id": "ali-antenna",
-      "title": "Antenna (AliExpress)",
-      "carrier": "USPS",
-      "tracking": "9214490411383604664126",
-      "status": "delivered",
-      "statusText": "Delivered Dec 12, 11:37 AM, in/at mailbox",
-      "location": "San Francisco, CA 94109 · Dec 12, 11:37 AM",
-      "eta": "2026-12-12",
-      "url": "https://tools.usps.com/go/TrackConfirmAction.action?tLabels=9214490411383604664126"
     }
   ]
 }
