@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:10:06.744Z",
+  "updated": "2026-12-19T14:10:15.280Z",
   "packages": [
     {
       "id": "amz-power-crunch-bars",
@@ -7,8 +7,8 @@
       "carrier": "Amazon",
       "tracking": "114-4191513-0053066",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon. Tracking ID TBA337808912955. Arrived at an Amazon facility in Oakley, CA, Fri Dec 18, 3:49 PM. Arriving Saturday, Dec 19.",
-      "location": "Oakley, CA · Dec 18, 3:49 PM",
+      "statusText": "Shipped with Amazon. Tracking ID TBA337808912955. Being processed at a carrier facility in San Francisco, Sat Dec 19, 1:26 AM. Arriving today, Saturday, Dec 19.",
+      "location": "San Francisco · Dec 19, 1:26 AM",
       "eta": "2026-12-19",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsitsitrqqpqup&orderId=114-4191513-0053066"
     },
@@ -18,8 +18,8 @@
       "carrier": "Amazon",
       "tracking": "114-7180733-0349039",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon. Tracking ID TBA337769605405. Left an Amazon facility in Oakley, CA, Fri Dec 18, 4:46 PM. 2x Philips 6-Outlet Grounded Wall Tap (SPS1460WA/37, White). Arriving Saturday, Dec 19.",
-      "location": "Oakley, CA · Dec 18, 4:46 PM",
+      "statusText": "Shipped with Amazon. Tracking ID TBA337769605405. Being processed at a carrier facility in San Francisco, Fri Dec 18, 10:54 PM. 2x Philips 6-Outlet Grounded Wall Tap (SPS1460WA/37, White). Arriving today, Saturday, Dec 19.",
+      "location": "San Francisco · Dec 18, 10:54 PM",
       "eta": "2026-12-19",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-7180733-0349039&shipmentId=NsdlLQQxq&packageIndex=0"
     },
@@ -40,8 +40,8 @@
       "carrier": "Amazon",
       "tracking": "114-0194658-7842621",
       "status": "in_transit",
-      "statusText": "Shipped with USPS. Tracking ID 9361289704071969902253. Package left the shipper facility Fri Dec 18 (USPS: departed shipping partner facility 7:38 AM, Madison, AL). Arriving Tuesday, Dec 22.",
-      "location": "Madison, AL · Dec 18, 7:38 AM",
+      "statusText": "Shipped with USPS. Tracking ID 9361289704071969902253. Arrived at an Amazon facility at DFW Airport, TX, Sat Dec 19, 2:23 AM. Arriving Tuesday, Dec 22.",
+      "location": "DFW Airport, TX · Dec 19, 2:23 AM",
       "eta": "2026-12-22",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-0194658-7842621&shipmentId=Nk5gMSW0q&packageIndex=0"
     },
