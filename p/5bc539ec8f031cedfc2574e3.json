@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:07:13.058Z",
+  "updated": "2026-12-19T22:14:08.338Z",
   "packages": [
     {
       "id": "amz-power-crunch-bars",
@@ -7,7 +7,7 @@
       "carrier": "Amazon",
       "tracking": "114-4191513-0053066",
       "status": "out_for_delivery",
-      "statusText": "Out for delivery with Amazon. Tracking ID TBA337808912955. Package is out for delivery, San Francisco, Sat Dec 19, 11:55 AM. Arriving today.",
+      "statusText": "Out for delivery with Amazon (3 stops away). Tracking ID TBA337808912955. Package is out for delivery, San Francisco, Sat Dec 19, 11:55 AM. Arriving today.",
       "location": "San Francisco · Dec 19, 11:55 AM",
       "eta": "2026-12-19",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsitsitrqqpqup&orderId=114-4191513-0053066"
@@ -18,7 +18,7 @@
       "carrier": "Amazon",
       "tracking": "114-7180733-0349039",
       "status": "out_for_delivery",
-      "statusText": "Out for delivery with Amazon. Tracking ID TBA337769605405. Package is out for delivery, San Francisco, Sat Dec 19, 11:55 AM. Arriving today.",
+      "statusText": "Out for delivery with Amazon (3 stops away). Tracking ID TBA337769605405. Package is out for delivery, San Francisco, Sat Dec 19, 11:55 AM. Arriving today.",
       "location": "San Francisco · Dec 19, 11:55 AM",
       "eta": "2026-12-19",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-7180733-0349039&shipmentId=NsdlLQQxq&packageIndex=0"
