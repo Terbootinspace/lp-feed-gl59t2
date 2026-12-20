@@ -1,27 +1,16 @@
 {
-  "updated": "2026-12-20T20:09:48.827Z",
+  "updated": "2026-12-20T22:14:24.331Z",
   "packages": [
     {
-      "id": "amz-power-crunch-bars",
-      "title": "Power Crunch Vanilla Cream Protein Bars (12 ct)",
+      "id": "amz-timeskey-nfc-stickers",
+      "title": "Timeskey NFC NTAG215 Stickers (50 pcs)",
       "carrier": "Amazon",
-      "tracking": "TBA337808912955",
-      "status": "delivered",
-      "statusText": "Delivered Dec 19, 3:57 PM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA337808912955.",
-      "location": "Reception · Dec 19, 3:57 PM",
-      "eta": "2026-12-19",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsitsitrqqpqup&orderId=114-4191513-0053066"
-    },
-    {
-      "id": "amz-philips-wall-tap",
-      "title": "Philips 6-Outlet Wall Tap (x2)",
-      "carrier": "Amazon",
-      "tracking": "TBA337769605405",
-      "status": "delivered",
-      "statusText": "Delivered Dec 19, 3:57 PM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA337769605405.",
-      "location": "Reception · Dec 19, 3:57 PM",
-      "eta": "2026-12-19",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-7180733-0349039&shipmentId=NsdlLQQxq&packageIndex=0"
+      "tracking": "106-7744393-4409046",
+      "status": "in_transit",
+      "statusText": "New. Ordered Dec 20. Arriving tomorrow, Mon Dec 21.",
+      "location": "Ordered · Amazon",
+      "eta": "2026-12-21",
+      "url": "https://www.amazon.com/your-account/order-history"
     },
     {
       "id": "amz-eve-energy-plug",
@@ -55,6 +44,28 @@
       "location": "Delivered to local carrier",
       "eta": "",
       "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
+    },
+    {
+      "id": "amz-power-crunch-bars",
+      "title": "Power Crunch Vanilla Cream Protein Bars (12 ct)",
+      "carrier": "Amazon",
+      "tracking": "TBA337808912955",
+      "status": "delivered",
+      "statusText": "Delivered Dec 19, 3:57 PM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA337808912955.",
+      "location": "Reception · Dec 19, 3:57 PM",
+      "eta": "2026-12-19",
+      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsitsitrqqpqup&orderId=114-4191513-0053066"
+    },
+    {
+      "id": "amz-philips-wall-tap",
+      "title": "Philips 6-Outlet Wall Tap (x2)",
+      "carrier": "Amazon",
+      "tracking": "TBA337769605405",
+      "status": "delivered",
+      "statusText": "Delivered Dec 19, 3:57 PM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA337769605405.",
+      "location": "Reception · Dec 19, 3:57 PM",
+      "eta": "2026-12-19",
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-7180733-0349039&shipmentId=NsdlLQQxq&packageIndex=0"
     },
     {
       "id": "amz-olive-oil-dispenser",
