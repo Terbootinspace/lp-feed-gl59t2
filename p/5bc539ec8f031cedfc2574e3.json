@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T02:03:04.979Z",
+  "updated": "2026-12-20T20:09:48.827Z",
   "packages": [
     {
       "id": "amz-power-crunch-bars",
@@ -29,8 +29,8 @@
       "carrier": "Amazon",
       "tracking": "114-0194658-7842621",
       "status": "in_transit",
-      "statusText": "New · Ordered Dec 16, 2026 ($32.94). Expected Monday, Dec 21.",
-      "location": "Ordered · Amazon US",
+      "statusText": "Shipped. Arriving tomorrow, Mon Dec 21. Tracking ID TBA337915990157.",
+      "location": "Shipped · Amazon",
       "eta": "2026-12-21",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsinxopnrlvrop&orderId=114-0194658-7842621"
     },
@@ -40,8 +40,8 @@
       "carrier": "Amazon",
       "tracking": "114-0194658-7842621",
       "status": "in_transit",
-      "statusText": "Shipped with USPS. Tracking ID 9361289704071969902253. Left an Amazon facility at DFW Airport, TX, Sat Dec 19, 12:51 PM. Arriving Tuesday, Dec 22.",
-      "location": "DFW Airport, TX · Dec 19, 12:51 PM",
+      "statusText": "Shipped with USPS. Tracking ID 9361289704071969902253. Departed shipping partner facility, Madison, AL, Dec 18, 7:38 AM. Arriving Tuesday, Dec 22.",
+      "location": "Madison, AL · Dec 18, 7:38 AM",
       "eta": "2026-12-22",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-0194658-7842621&shipmentId=Nk5gMSW0q&packageIndex=0"
     },
