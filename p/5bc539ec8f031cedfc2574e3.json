@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-21T18:09:25.000Z",
+  "updated": "2026-12-21T20:05:31.000Z",
   "packages": [
+    {
+      "id": "amz-jetkong-kitchen-tweezers",
+      "title": "JETKONG 12-Inch Kitchen Tweezers (2 pcs, Silver)",
+      "carrier": "Amazon",
+      "tracking": "114-5515876-2167417",
+      "status": "in_transit",
+      "statusText": "New. Ordered Dec 21 (Free Standard Shipping, not yet shipped). Expected Sunday, Dec 27.",
+      "location": "Ordered · Amazon",
+      "eta": "2026-12-27",
+      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-5515876-2167417&ref=ppx_yo2ov_dt_b_fed_order_details"
+    },
     {
       "id": "amz-leiput-ear-cleaner",
       "title": "LEIPUT Ear Wax Removal ear cleaner with 1080P camera",
