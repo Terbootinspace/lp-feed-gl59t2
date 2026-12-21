@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:05:36.922Z",
+  "updated": "2026-12-21T21:12:21.000Z",
   "packages": [
     {
       "id": "amz-leiput-ear-cleaner",
@@ -7,8 +7,8 @@
       "carrier": "Amazon",
       "tracking": "TBA337940432248",
       "status": "out_for_delivery",
-      "statusText": "Out for delivery. Delivery facilitated by Amazon, Tracking ID TBA337940432248. Arriving today, Mon Dec 21.",
-      "location": "Carrier facility · Amazon",
+      "statusText": "Out for delivery (San Francisco, Dec 21, 12:03 PM). Delivery facilitated by Amazon, Tracking ID TBA337940432248. Arriving today, Mon Dec 21.",
+      "location": "San Francisco · Dec 21, 12:03 PM",
       "eta": "2026-12-21",
       "url": "https://www.amazon.com/gp/your-account/order-details?orderID=112-4820761-7762624"
     },
@@ -18,8 +18,8 @@
       "carrier": "Amazon",
       "tracking": "TBA337931367123",
       "status": "out_for_delivery",
-      "statusText": "Out for delivery. Delivery facilitated by Amazon, Tracking ID TBA337931367123. Arriving today, Mon Dec 21.",
-      "location": "San Francisco · Dec 21, 7:29 AM",
+      "statusText": "Out for delivery (San Francisco, Dec 21, 12:03 PM). Delivery facilitated by Amazon, Tracking ID TBA337931367123. Arriving today, Mon Dec 21.",
+      "location": "San Francisco · Dec 21, 12:03 PM",
       "eta": "2026-12-21",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-1332211-6649049&shipmentId=Nv0BbBcPj&packageIndex=0"
     },
@@ -29,8 +29,8 @@
       "carrier": "Amazon",
       "tracking": "114-0194658-7842621",
       "status": "out_for_delivery",
-      "statusText": "Out for delivery. Delivery facilitated by Amazon, Tracking ID TBA337915990157. Arriving today, Mon Dec 21.",
-      "location": "San Francisco · Dec 21, 5:46 AM",
+      "statusText": "Out for delivery (San Francisco, Dec 21, 12:03 PM). Delivery facilitated by Amazon, Tracking ID TBA337915990157. Arriving today, Mon Dec 21.",
+      "location": "San Francisco · Dec 21, 12:03 PM",
       "eta": "2026-12-21",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsinxopnrlvrop&orderId=114-0194658-7842621"
     },
@@ -74,8 +74,8 @@
       "tracking": "114-5515876-2167417",
       "status": "in_transit",
       "statusText": "New. Ordered Dec 21, not shipped yet. Arriving Sunday Dec 27.",
-      "location": "",
-      "eta": "",
+      "location": "Ordered · Amazon",
+      "eta": "2026-12-27",
       "url": "https://www.amazon.com/your-orders/order-details?orderID=114-5515876-2167417"
     },
     {
