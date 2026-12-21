@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-21T02:11:02.974Z",
+  "updated": "2026-12-21T06:49:42.295Z",
   "packages": [
+    {
+      "id": "macys-debuyer-fry-pan",
+      "title": "de Buyer Blue Carbon Steel 8\" Fry Pan (Macy's)",
+      "carrier": "Macy's",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "New. Macy's order 4850163051 placed Dec 20, Free Standard Shipping (ships direct from vendor). No tracking number yet. Expected in 3–6 business days (around Dec 24–29).",
+      "location": "Ordered · Macy's",
+      "eta": "",
+      "url": ""
+    },
     {
       "id": "amz-timeskey-nfc-stickers",
       "title": "Timeskey NFC NTAG215 Stickers (50 pcs)",
