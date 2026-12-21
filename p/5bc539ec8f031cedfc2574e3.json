@@ -1,39 +1,6 @@
 {
-  "updated": "2026-12-21T22:40:17.000Z",
+  "updated": "2026-12-21T23:06:27.000Z",
   "packages": [
-    {
-      "id": "amz-leiput-ear-cleaner",
-      "title": "LEIPUT Ear Wax Removal ear cleaner with 1080P camera",
-      "carrier": "Amazon",
-      "tracking": "TBA337940432248",
-      "status": "out_for_delivery",
-      "statusText": "Out for delivery (San Francisco, Dec 21, 12:03 PM). Delivery facilitated by Amazon, Tracking ID TBA337940432248. Arriving today, Mon Dec 21.",
-      "location": "San Francisco · Dec 21, 12:03 PM",
-      "eta": "2026-12-21",
-      "url": "https://www.amazon.com/gp/your-account/order-details?orderID=112-4820761-7762624"
-    },
-    {
-      "id": "amz-timeskey-nfc-stickers",
-      "title": "Timeskey NFC NTAG215 Stickers (50 pcs)",
-      "carrier": "Amazon",
-      "tracking": "TBA337931367123",
-      "status": "out_for_delivery",
-      "statusText": "Out for delivery (San Francisco, Dec 21, 12:03 PM). Delivery facilitated by Amazon, Tracking ID TBA337931367123. Arriving today, Mon Dec 21.",
-      "location": "San Francisco · Dec 21, 12:03 PM",
-      "eta": "2026-12-21",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-1332211-6649049&shipmentId=Nv0BbBcPj&packageIndex=0"
-    },
-    {
-      "id": "amz-eve-energy-plug",
-      "title": "Eve Energy (Matter) Smart Plug",
-      "carrier": "Amazon",
-      "tracking": "114-0194658-7842621",
-      "status": "out_for_delivery",
-      "statusText": "Out for delivery (San Francisco, Dec 21, 12:03 PM). Delivery facilitated by Amazon, Tracking ID TBA337915990157. Arriving today, Mon Dec 21.",
-      "location": "San Francisco · Dec 21, 12:03 PM",
-      "eta": "2026-12-21",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsinxopnrlvrop&orderId=114-0194658-7842621"
-    },
     {
       "id": "macys-debuyer-fry-pan",
       "title": "de Buyer Blue Carbon Steel 8\" Fry Pan (Macy's)",
@@ -77,6 +44,39 @@
       "location": "Ordered · Amazon",
       "eta": "2026-12-27",
       "url": "https://www.amazon.com/your-orders/order-details?orderID=114-5515876-2167417"
+    },
+    {
+      "id": "amz-leiput-ear-cleaner",
+      "title": "LEIPUT Ear Wax Removal ear cleaner with 1080P camera",
+      "carrier": "Amazon",
+      "tracking": "TBA337940432248",
+      "status": "delivered",
+      "statusText": "Delivered Dec 21, 2:44 PM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA337940432248.",
+      "location": "Reception · Dec 21, 2:44 PM",
+      "eta": "2026-12-21",
+      "url": "https://www.amazon.com/gp/your-account/order-details?orderID=112-4820761-7762624"
+    },
+    {
+      "id": "amz-timeskey-nfc-stickers",
+      "title": "Timeskey NFC NTAG215 Stickers (50 pcs)",
+      "carrier": "Amazon",
+      "tracking": "TBA337931367123",
+      "status": "delivered",
+      "statusText": "Delivered Dec 21, 2:44 PM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA337931367123.",
+      "location": "Reception · Dec 21, 2:44 PM",
+      "eta": "2026-12-21",
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-1332211-6649049&shipmentId=Nv0BbBcPj&packageIndex=0"
+    },
+    {
+      "id": "amz-eve-energy-plug",
+      "title": "Eve Energy (Matter) Smart Plug",
+      "carrier": "Amazon",
+      "tracking": "TBA337915990157",
+      "status": "delivered",
+      "statusText": "Delivered Dec 21, 2:44 PM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA337915990157.",
+      "location": "Reception · Dec 21, 2:44 PM",
+      "eta": "2026-12-21",
+      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsinxopnrlvrop&orderId=114-0194658-7842621"
     },
     {
       "id": "amz-power-crunch-bars",
