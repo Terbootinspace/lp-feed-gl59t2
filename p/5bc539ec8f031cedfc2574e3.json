@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:12:21.000Z",
+  "updated": "2026-12-21T22:40:17.000Z",
   "packages": [
     {
       "id": "amz-leiput-ear-cleaner",
@@ -37,13 +37,13 @@
     {
       "id": "macys-debuyer-fry-pan",
       "title": "de Buyer Blue Carbon Steel 8\" Fry Pan (Macy's)",
-      "carrier": "Macy's",
-      "tracking": "",
+      "carrier": "UPS",
+      "tracking": "1ZV524C10335496228",
       "status": "in_transit",
-      "statusText": "New. Macy's order 4850163051 placed Dec 20, Free Standard Shipping (ships direct from vendor). No tracking number yet. Expected in 3–6 business days (around Dec 24–29).",
-      "location": "Ordered · Macy's",
+      "statusText": "Shipped via UPS (Macy's order 4850163051). Tracking 1ZV524C10335496228. Expected in 3–6 business days.",
+      "location": "Shipped · UPS",
       "eta": "",
-      "url": ""
+      "url": "https://www.ups.com/track?tracknum=1ZV524C10335496228"
     },
     {
       "id": "amz-vornado-evap40",
