@@ -1,27 +1,38 @@
 {
-  "updated": "2026-12-21T20:05:31.000Z",
+  "updated": "2026-12-21T20:05:36.922Z",
   "packages": [
-    {
-      "id": "amz-jetkong-kitchen-tweezers",
-      "title": "JETKONG 12-Inch Kitchen Tweezers (2 pcs, Silver)",
-      "carrier": "Amazon",
-      "tracking": "114-5515876-2167417",
-      "status": "in_transit",
-      "statusText": "New. Ordered Dec 21 (Free Standard Shipping, not yet shipped). Expected Sunday, Dec 27.",
-      "location": "Ordered · Amazon",
-      "eta": "2026-12-27",
-      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-5515876-2167417&ref=ppx_yo2ov_dt_b_fed_order_details"
-    },
     {
       "id": "amz-leiput-ear-cleaner",
       "title": "LEIPUT Ear Wax Removal ear cleaner with 1080P camera",
       "carrier": "Amazon",
       "tracking": "TBA337940432248",
-      "status": "in_transit",
-      "statusText": "Shipped with Amazon. Package being processed at carrier facility. Arriving tomorrow, Tue Dec 22. Tracking ID TBA337940432248.",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery. Delivery facilitated by Amazon, Tracking ID TBA337940432248. Arriving today, Mon Dec 21.",
       "location": "Carrier facility · Amazon",
-      "eta": "2026-12-22",
+      "eta": "2026-12-21",
       "url": "https://www.amazon.com/gp/your-account/order-details?orderID=112-4820761-7762624"
+    },
+    {
+      "id": "amz-timeskey-nfc-stickers",
+      "title": "Timeskey NFC NTAG215 Stickers (50 pcs)",
+      "carrier": "Amazon",
+      "tracking": "TBA337931367123",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery. Delivery facilitated by Amazon, Tracking ID TBA337931367123. Arriving today, Mon Dec 21.",
+      "location": "San Francisco · Dec 21, 7:29 AM",
+      "eta": "2026-12-21",
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-1332211-6649049&shipmentId=Nv0BbBcPj&packageIndex=0"
+    },
+    {
+      "id": "amz-eve-energy-plug",
+      "title": "Eve Energy (Matter) Smart Plug",
+      "carrier": "Amazon",
+      "tracking": "114-0194658-7842621",
+      "status": "out_for_delivery",
+      "statusText": "Out for delivery. Delivery facilitated by Amazon, Tracking ID TBA337915990157. Arriving today, Mon Dec 21.",
+      "location": "San Francisco · Dec 21, 5:46 AM",
+      "eta": "2026-12-21",
+      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsinxopnrlvrop&orderId=114-0194658-7842621"
     },
     {
       "id": "macys-debuyer-fry-pan",
@@ -33,28 +44,6 @@
       "location": "Ordered · Macy's",
       "eta": "",
       "url": ""
-    },
-    {
-      "id": "amz-timeskey-nfc-stickers",
-      "title": "Timeskey NFC NTAG215 Stickers (50 pcs)",
-      "carrier": "Amazon",
-      "tracking": "TBA337931367123",
-      "status": "in_transit",
-      "statusText": "Shipped with Amazon. Package being processed at carrier facility (San Francisco, Dec 21, 7:29 AM). Arriving today, Mon Dec 21. Tracking ID TBA337931367123.",
-      "location": "San Francisco · Dec 21, 7:29 AM",
-      "eta": "2026-12-21",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-1332211-6649049&shipmentId=Nv0BbBcPj&packageIndex=0"
-    },
-    {
-      "id": "amz-eve-energy-plug",
-      "title": "Eve Energy (Matter) Smart Plug",
-      "carrier": "Amazon",
-      "tracking": "114-0194658-7842621",
-      "status": "in_transit",
-      "statusText": "Shipped with Amazon Logistics. Package being processed at carrier facility (San Francisco, Dec 21, 5:46 AM). Arriving today, Mon Dec 21. Tracking ID TBA337915990157.",
-      "location": "San Francisco · Dec 21, 5:46 AM",
-      "eta": "2026-12-21",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsinxopnrlvrop&orderId=114-0194658-7842621"
     },
     {
       "id": "amz-vornado-evap40",
@@ -77,6 +66,17 @@
       "location": "Delivered to local carrier",
       "eta": "",
       "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
+    },
+    {
+      "id": "amz-jetkong-tweezers",
+      "title": "JETKONG Kitchen Tweezers (2-pack)",
+      "carrier": "Amazon",
+      "tracking": "114-5515876-2167417",
+      "status": "in_transit",
+      "statusText": "New. Ordered Dec 21, not shipped yet. Arriving Sunday Dec 27.",
+      "location": "",
+      "eta": "",
+      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-5515876-2167417"
     },
     {
       "id": "amz-power-crunch-bars",
