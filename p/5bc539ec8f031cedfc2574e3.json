@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:15:01.274Z",
+  "updated": "2026-12-21T02:11:02.974Z",
   "packages": [
     {
       "id": "amz-timeskey-nfc-stickers",
@@ -7,10 +7,10 @@
       "carrier": "Amazon",
       "tracking": "114-1332211-6649049",
       "status": "in_transit",
-      "statusText": "New. Ordered Dec 20. Arriving tomorrow, Mon Dec 21.",
+      "statusText": "Ordered Dec 20 (not yet shipped). Arriving tomorrow, Mon Dec 21.",
       "location": "Ordered · Amazon",
       "eta": "2026-12-21",
-      "url": "https://www.amazon.com/gp/your-account/order-details?orderID=114-1332211-6649049"
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-1332211-6649049&shipmentId=Nv0BbBcPj&packageIndex=0"
     },
     {
       "id": "amz-eve-energy-plug",
@@ -18,8 +18,8 @@
       "carrier": "Amazon",
       "tracking": "114-0194658-7842621",
       "status": "in_transit",
-      "statusText": "Shipped. Arriving tomorrow, Mon Dec 21. Tracking ID TBA337915990157.",
-      "location": "Shipped · Amazon",
+      "statusText": "Shipped with Amazon Logistics. Package left the shipper facility. Arriving tomorrow, Mon Dec 21. Tracking ID TBA337915990157.",
+      "location": "Left shipper facility · Amazon",
       "eta": "2026-12-21",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsinxopnrlvrop&orderId=114-0194658-7842621"
     },
