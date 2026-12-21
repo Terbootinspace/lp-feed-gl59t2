@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-21T06:55:21.040Z",
+  "updated": "2026-12-21T14:09:13.000Z",
   "packages": [
     {
       "id": "amz-leiput-ear-cleaner",
       "title": "LEIPUT Ear Wax Removal ear cleaner with 1080P camera",
       "carrier": "Amazon",
-      "tracking": "112-4820761-7762624",
+      "tracking": "TBA337940432248",
       "status": "in_transit",
-      "statusText": "New. Ordered Dec 20. Expected Tuesday, Dec 22.",
-      "location": "Ordered · Amazon",
+      "statusText": "Shipped with Amazon. Package being processed at carrier facility. Arriving tomorrow, Tue Dec 22. Tracking ID TBA337940432248.",
+      "location": "Carrier facility · Amazon",
       "eta": "2026-12-22",
       "url": "https://www.amazon.com/gp/your-account/order-details?orderID=112-4820761-7762624"
     },
@@ -27,10 +27,10 @@
       "id": "amz-timeskey-nfc-stickers",
       "title": "Timeskey NFC NTAG215 Stickers (50 pcs)",
       "carrier": "Amazon",
-      "tracking": "114-1332211-6649049",
+      "tracking": "TBA337931367123",
       "status": "in_transit",
-      "statusText": "Ordered Dec 20 (not yet shipped). Arriving tomorrow, Mon Dec 21.",
-      "location": "Ordered · Amazon",
+      "statusText": "Shipped with Amazon. Package left the shipper facility. Arriving today, Mon Dec 21. Tracking ID TBA337931367123.",
+      "location": "Left shipper facility · Amazon",
       "eta": "2026-12-21",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-1332211-6649049&shipmentId=Nv0BbBcPj&packageIndex=0"
     },
@@ -40,7 +40,7 @@
       "carrier": "Amazon",
       "tracking": "114-0194658-7842621",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon Logistics. Package left the shipper facility. Arriving tomorrow, Mon Dec 21. Tracking ID TBA337915990157.",
+      "statusText": "Shipped with Amazon Logistics. Package left the shipper facility. Arriving today, Mon Dec 21. Tracking ID TBA337915990157.",
       "location": "Left shipper facility · Amazon",
       "eta": "2026-12-21",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsinxopnrlvrop&orderId=114-0194658-7842621"
@@ -51,7 +51,7 @@
       "carrier": "Amazon",
       "tracking": "114-0194658-7842621",
       "status": "in_transit",
-      "statusText": "Shipped with USPS. Tracking ID 9361289704071969902253. Departed shipping partner facility, Madison, AL, Dec 18, 7:38 AM. Arriving Tuesday, Dec 22.",
+      "statusText": "Shipped with USPS. Tracking ID 9361289704071969902253. Departed shipping partner facility, Madison, AL, Dec 18, 7:38 AM. Arriving tomorrow, Tue Dec 22.",
       "location": "Madison, AL · Dec 18, 7:38 AM",
       "eta": "2026-12-22",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-0194658-7842621&shipmentId=Nk5gMSW0q&packageIndex=0"
@@ -121,17 +121,6 @@
       "location": "San Francisco, US",
       "eta": "2026-12-15",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-3253619-9673034&shipmentId=Nfpfb4y1g&packageIndex=0&noPtRedirect=1"
-    },
-    {
-      "id": "amz-okeeffes",
-      "title": "O'Keeffe's Working Hands",
-      "carrier": "Amazon",
-      "tracking": "TBA337594989302",
-      "status": "delivered",
-      "statusText": "Delivered today (Mon Dec 14) at 2:35 PM, left in the mail room. Delivery facilitated by Amazon, tracking TBA337594989302.",
-      "location": "Mail room",
-      "eta": "2026-12-14",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnrkowinnplssup&orderId=114-4469133-8535433"
     }
   ]
 }
