@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-22T16:25:26.000Z",
+  "updated": "2026-12-22T18:05:05.000Z",
   "packages": [
+    {
+      "id": "amz-ruthex-heat-set-inserts",
+      "title": "ruthex M3 heat-set inserts (100 pcs) + ruthex 7X insert tips",
+      "carrier": "Amazon",
+      "tracking": "114-7644281-7534631",
+      "status": "in_transit",
+      "statusText": "New. Ordered Dec 22, arriving overnight tomorrow, Wed Dec 23, 7–10 AM.",
+      "location": "Ordered · Amazon",
+      "eta": "2026-12-23",
+      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-7644281-7534631"
+    },
     {
       "id": "amz-qualihome-drywall-anchors",
       "title": "Qualihome #6 Drywall Anchors & Screws (25-pack)",
