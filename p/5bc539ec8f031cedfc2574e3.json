@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-22T18:05:07.000Z",
+  "updated": "2026-12-22T20:07:52.000Z",
   "packages": [
+    {
+      "id": "amz-qualihome-drywall-anchors",
+      "title": "Qualihome #6 Drywall Anchors & Screws (25-pack)",
+      "carrier": "Amazon",
+      "tracking": "TBA337980370658",
+      "status": "out_for_delivery",
+      "statusText": "Arriving today. Out for delivery with Amazon, Tracking ID TBA337980370658. Package is out for delivery, Dec 22, 11:56 AM, San Francisco, US.",
+      "location": "San Francisco, US · Dec 22, 11:56 AM",
+      "eta": "2026-12-22",
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-7762893-3449012&shipmentId=NHcttdy7j&packageIndex=0"
+    },
     {
       "id": "amz-ruthex-heat-set-inserts",
       "title": "ruthex M3 heat-set inserts (100 pcs) + ruthex 7X insert tips",
@@ -13,17 +24,6 @@
       "url": "https://www.amazon.com/your-orders/order-details?orderID=114-7644281-7534631"
     },
     {
-      "id": "amz-qualihome-drywall-anchors",
-      "title": "Qualihome #6 Drywall Anchors & Screws (25-pack)",
-      "carrier": "Amazon",
-      "tracking": "TBA337980370658",
-      "status": "in_transit",
-      "statusText": "Arriving today. Shipped with Amazon, Tracking ID TBA337980370658. Package being processed at carrier facility (arrived 4:16 AM Dec 22).",
-      "location": "Carrier facility · Amazon",
-      "eta": "2026-12-22",
-      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-7762893-3449012"
-    },
-    {
       "id": "macys-debuyer-fry-pan",
       "title": "de Buyer Blue Carbon Steel 8\" Fry Pan (Macy's)",
       "carrier": "UPS",
@@ -33,17 +33,6 @@
       "location": "Monroe Township, NJ · Dec 22, 2:36 AM",
       "eta": "2026-12-30",
       "url": "https://www.ups.com/track?tracknum=1ZV524C10335496228"
-    },
-    {
-      "id": "amz-vornado-evap40",
-      "title": "Vornado Evap40 Evaporative Humidifier",
-      "carrier": "Amazon",
-      "tracking": "114-0194658-7842621",
-      "status": "delivered",
-      "statusText": "Delivered Dec 22, 9:47 AM, San Francisco, CA. USPS, Tracking ID 9361289704071969902253.",
-      "location": "San Francisco, CA · Dec 22, 9:47 AM",
-      "eta": "2026-12-22",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-0194658-7842621&shipmentId=Nk5gMSW0q&packageIndex=0"
     },
     {
       "id": "jlcpcb-shade-pcb",
@@ -66,6 +55,17 @@
       "location": "Ordered · Amazon",
       "eta": "2026-12-27",
       "url": "https://www.amazon.com/your-orders/order-details?orderID=114-5515876-2167417"
+    },
+    {
+      "id": "amz-vornado-evap40",
+      "title": "Vornado Evap40 Evaporative Humidifier",
+      "carrier": "Amazon",
+      "tracking": "114-0194658-7842621",
+      "status": "delivered",
+      "statusText": "Delivered Dec 22, 9:47 AM, San Francisco, CA. USPS, Tracking ID 9361289704071969902253.",
+      "location": "San Francisco, CA · Dec 22, 9:47 AM",
+      "eta": "2026-12-22",
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-0194658-7842621&shipmentId=Nk5gMSW0q&packageIndex=0"
     },
     {
       "id": "amz-leiput-ear-cleaner",
