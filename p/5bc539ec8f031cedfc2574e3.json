@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:05:05.000Z",
+  "updated": "2026-12-22T18:05:07.000Z",
   "packages": [
     {
       "id": "amz-ruthex-heat-set-inserts",
@@ -18,7 +18,7 @@
       "carrier": "Amazon",
       "tracking": "TBA337980370658",
       "status": "in_transit",
-      "statusText": "Arriving today. Shipped with Amazon, Tracking ID TBA337980370658. Package being processed at carrier facility.",
+      "statusText": "Arriving today. Shipped with Amazon, Tracking ID TBA337980370658. Package being processed at carrier facility (arrived 4:16 AM Dec 22).",
       "location": "Carrier facility · Amazon",
       "eta": "2026-12-22",
       "url": "https://www.amazon.com/your-orders/order-details?orderID=114-7762893-3449012"
@@ -39,9 +39,9 @@
       "title": "Vornado Evap40 Evaporative Humidifier",
       "carrier": "Amazon",
       "tracking": "114-0194658-7842621",
-      "status": "in_transit",
-      "statusText": "Out for delivery with USPS, Tracking ID 9361289704071969902253. Out for delivery Dec 22, 6:10 AM, San Francisco, CA 94109. Expected today, Tue Dec 22, by 7:25 PM.",
-      "location": "San Francisco, CA 94109 · Dec 22, 6:10 AM",
+      "status": "delivered",
+      "statusText": "Delivered Dec 22, 9:47 AM, San Francisco, CA. USPS, Tracking ID 9361289704071969902253.",
+      "location": "San Francisco, CA · Dec 22, 9:47 AM",
       "eta": "2026-12-22",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-0194658-7842621&shipmentId=Nk5gMSW0q&packageIndex=0"
     },
