@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-22T20:07:52.000Z",
+  "updated": "2026-12-22T22:02:01.570Z",
   "packages": [
-    {
-      "id": "amz-qualihome-drywall-anchors",
-      "title": "Qualihome #6 Drywall Anchors & Screws (25-pack)",
-      "carrier": "Amazon",
-      "tracking": "TBA337980370658",
-      "status": "out_for_delivery",
-      "statusText": "Arriving today. Out for delivery with Amazon, Tracking ID TBA337980370658. Package is out for delivery, Dec 22, 11:56 AM, San Francisco, US.",
-      "location": "San Francisco, US · Dec 22, 11:56 AM",
-      "eta": "2026-12-22",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-7762893-3449012&shipmentId=NHcttdy7j&packageIndex=0"
-    },
     {
       "id": "amz-ruthex-heat-set-inserts",
       "title": "ruthex M3 heat-set inserts (100 pcs) + ruthex 7X insert tips",
@@ -55,6 +44,17 @@
       "location": "Ordered · Amazon",
       "eta": "2026-12-27",
       "url": "https://www.amazon.com/your-orders/order-details?orderID=114-5515876-2167417"
+    },
+    {
+      "id": "amz-qualihome-drywall-anchors",
+      "title": "Qualihome #6 Drywall Anchors & Screws (25-pack)",
+      "carrier": "Amazon",
+      "tracking": "TBA337980370658",
+      "status": "delivered",
+      "statusText": "Delivered Dec 22, 1:10 PM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA337980370658.",
+      "location": "Reception · Dec 22, 1:10 PM",
+      "eta": "2026-12-22",
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-7762893-3449012&shipmentId=NHcttdy7j&packageIndex=0"
     },
     {
       "id": "amz-vornado-evap40",
