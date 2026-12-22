@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-22T03:32:18.000Z",
+  "updated": "2026-12-22T16:25:26.000Z",
   "packages": [
     {
       "id": "amz-qualihome-drywall-anchors",
       "title": "Qualihome #6 Drywall Anchors & Screws (25-pack)",
       "carrier": "Amazon",
-      "tracking": "114-7762893-3449012",
+      "tracking": "TBA337980370658",
       "status": "in_transit",
-      "statusText": "New. Ordered Dec 21, arriving tomorrow, Tue Dec 22.",
-      "location": "Ordered · Amazon",
+      "statusText": "Arriving today. Shipped with Amazon, Tracking ID TBA337980370658. Package being processed at carrier facility.",
+      "location": "Carrier facility · Amazon",
       "eta": "2026-12-22",
       "url": "https://www.amazon.com/your-orders/order-details?orderID=114-7762893-3449012"
     },
@@ -18,9 +18,9 @@
       "carrier": "UPS",
       "tracking": "1ZV524C10335496228",
       "status": "in_transit",
-      "statusText": "Shipped via UPS (Macy's order 4850163051). Tracking 1ZV524C10335496228. Expected in 3–6 business days.",
-      "location": "Shipped · UPS",
-      "eta": "",
+      "statusText": "On the Way via UPS Ground (Macy's order 4850163051). Departed facility, Monroe Township, NJ, Dec 22, 2:36 AM. Estimated delivery Wednesday, Dec 30, 10:45 AM–1:45 PM.",
+      "location": "Monroe Township, NJ · Dec 22, 2:36 AM",
+      "eta": "2026-12-30",
       "url": "https://www.ups.com/track?tracknum=1ZV524C10335496228"
     },
     {
@@ -29,8 +29,8 @@
       "carrier": "Amazon",
       "tracking": "114-0194658-7842621",
       "status": "in_transit",
-      "statusText": "Shipped with USPS. Tracking ID 9361289704071969902253. Departed shipping partner facility, Madison, AL, Dec 18, 7:38 AM. Arriving tomorrow, Tue Dec 22.",
-      "location": "Madison, AL · Dec 18, 7:38 AM",
+      "statusText": "Out for delivery with USPS, Tracking ID 9361289704071969902253. Out for delivery Dec 22, 6:10 AM, San Francisco, CA 94109. Expected today, Tue Dec 22, by 7:25 PM.",
+      "location": "San Francisco, CA 94109 · Dec 22, 6:10 AM",
       "eta": "2026-12-22",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-0194658-7842621&shipmentId=Nk5gMSW0q&packageIndex=0"
     },
@@ -40,9 +40,9 @@
       "carrier": "USPS",
       "tracking": "YT2634000709497887",
       "status": "in_transit",
-      "statusText": "YunExpress: Delivered to local carrier (Dec 15, 2:30 PM local). Stage: Arrived at destination. USPS 9214490427704400787566 still awaiting item; shipping label created Dec 8, Hacienda Heights, CA. No ETA posted yet.",
-      "location": "Delivered to local carrier",
-      "eta": "",
+      "statusText": "USPS On the Way, tracking 9214490427704400787566. Arrived at USPS Facility, Los Angeles CA Distribution Center, Dec 21, 2:18 PM. Expected Thursday, Dec 24, by 9:00 PM. YunExpress YT2634000709497887 handed to USPS.",
+      "location": "Los Angeles, CA · Dec 21, 2:18 PM",
+      "eta": "2026-12-24",
       "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
     },
     {
