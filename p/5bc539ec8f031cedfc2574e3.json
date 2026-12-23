@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:19:51.048Z",
+  "updated": "2026-12-23T17:51:08.000Z",
   "packages": [
     {
       "id": "jlcpcb-shade-pcb",
@@ -22,6 +22,17 @@
       "location": "Monroe Township, NJ · Dec 22, 2:36 AM",
       "eta": "2026-12-30",
       "url": "https://www.ups.com/track?tracknum=1ZV524C10335496228"
+    },
+    {
+      "id": "amz-earplugs-1223",
+      "title": "Amazon earplugs (2 Safety Gear items)",
+      "carrier": "Amazon",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "New. Ordered Dec 23, 2026. Amazon order 112-1548908-5599454, 2 Safety Gear items. Arriving Sunday, Dec 27. Not shipped yet; no carrier or tracking number.",
+      "location": "Ordered",
+      "eta": "2026-12-27",
+      "url": "https://www.amazon.com/your-orders/order-details?orderID=112-1548908-5599454"
     },
     {
       "id": "amz-ruthex-heat-set-inserts",
