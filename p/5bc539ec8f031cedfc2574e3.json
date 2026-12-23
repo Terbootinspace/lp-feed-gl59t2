@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-23T00:21:53.067Z",
+  "updated": "2026-12-23T16:19:51.048Z",
   "packages": [
     {
-      "id": "amz-ruthex-heat-set-inserts",
-      "title": "ruthex M3 heat-set inserts (100 pcs) + ruthex 7X insert tips",
-      "carrier": "Amazon",
-      "tracking": "114-7644281-7534631",
+      "id": "jlcpcb-shade-pcb",
+      "title": "Shade controller PCBs (JLCPCB, x5)",
+      "carrier": "USPS",
+      "tracking": "YT2634000709497887",
       "status": "in_transit",
-      "statusText": "New. Ordered Dec 22, arriving overnight tomorrow, Wed Dec 23, 7–10 AM.",
-      "location": "Ordered · Amazon",
-      "eta": "2026-12-23",
-      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-7644281-7534631"
+      "statusText": "USPS On the Way, tracking 9214490427704400787566. Departed USPS Facility, San Francisco CA Distribution Center, Dec 23, 5:58 AM. Expected Thursday, Dec 24, by 9:00 PM. YunExpress YT2634000709497887 handed to USPS.",
+      "location": "San Francisco, CA · Dec 23, 5:58 AM",
+      "eta": "2026-12-24",
+      "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
     },
     {
       "id": "macys-debuyer-fry-pan",
@@ -24,25 +24,25 @@
       "url": "https://www.ups.com/track?tracknum=1ZV524C10335496228"
     },
     {
-      "id": "jlcpcb-shade-pcb",
-      "title": "Shade controller PCBs (JLCPCB, x5)",
-      "carrier": "USPS",
-      "tracking": "YT2634000709497887",
-      "status": "in_transit",
-      "statusText": "USPS On the Way, tracking 9214490427704400787566. Departed USPS Facility, Los Angeles CA Distribution Center, Dec 22, 1:16 PM. Expected Thursday, Dec 24, by 9:00 PM. YunExpress YT2634000709497887 handed to USPS.",
-      "location": "Los Angeles, CA · Dec 22, 1:16 PM",
-      "eta": "2026-12-24",
-      "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
+      "id": "amz-ruthex-heat-set-inserts",
+      "title": "ruthex M3 heat-set inserts (100 pcs) + ruthex 7X insert tips",
+      "carrier": "Amazon",
+      "tracking": "TBA338025787420",
+      "status": "delivered",
+      "statusText": "Delivered Dec 23, 8:14 AM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA338025787420. This package held 2 orders.",
+      "location": "Reception · Dec 23, 8:14 AM",
+      "eta": "2026-12-23",
+      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-7644281-7534631"
     },
     {
       "id": "amz-jetkong-tweezers",
       "title": "JETKONG Kitchen Tweezers (2-pack)",
       "carrier": "Amazon",
-      "tracking": "114-5515876-2167417",
-      "status": "in_transit",
-      "statusText": "New. Ordered Dec 21, not shipped yet. Arriving Sunday Dec 27.",
-      "location": "Ordered · Amazon",
-      "eta": "2026-12-27",
+      "tracking": "TBA338025787420",
+      "status": "delivered",
+      "statusText": "Delivered Dec 23, 8:14 AM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA338025787420. This package held 2 orders.",
+      "location": "Reception · Dec 23, 8:14 AM",
+      "eta": "2026-12-23",
       "url": "https://www.amazon.com/your-orders/order-details?orderID=114-5515876-2167417"
     },
     {
@@ -143,17 +143,6 @@
       "location": "San Francisco, CA · Dec 16, 1:40 PM",
       "eta": "2026-12-16",
       "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
-    },
-    {
-      "id": "amz-kosker-ps5-battery",
-      "title": "Kosker PS5 controller battery kit (2-pack)",
-      "carrier": "Amazon",
-      "tracking": "TBA337644362128",
-      "status": "delivered",
-      "statusText": "Delivered Dec 15, 1:32 PM, handed to reception. Tracking ID TBA337644362128.",
-      "location": "San Francisco, US",
-      "eta": "2026-12-15",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-3253619-9673034&shipmentId=Nfpfb4y1g&packageIndex=0&noPtRedirect=1"
     }
   ]
 }
