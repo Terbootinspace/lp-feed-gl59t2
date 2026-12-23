@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:02:01.570Z",
+  "updated": "2026-12-23T00:21:53.067Z",
   "packages": [
     {
       "id": "amz-ruthex-heat-set-inserts",
@@ -29,8 +29,8 @@
       "carrier": "USPS",
       "tracking": "YT2634000709497887",
       "status": "in_transit",
-      "statusText": "USPS On the Way, tracking 9214490427704400787566. Arrived at USPS Facility, Los Angeles CA Distribution Center, Dec 21, 2:18 PM. Expected Thursday, Dec 24, by 9:00 PM. YunExpress YT2634000709497887 handed to USPS.",
-      "location": "Los Angeles, CA · Dec 21, 2:18 PM",
+      "statusText": "USPS On the Way, tracking 9214490427704400787566. Departed USPS Facility, Los Angeles CA Distribution Center, Dec 22, 1:16 PM. Expected Thursday, Dec 24, by 9:00 PM. YunExpress YT2634000709497887 handed to USPS.",
+      "location": "Los Angeles, CA · Dec 22, 1:16 PM",
       "eta": "2026-12-24",
       "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
     },
