@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-24T16:24:49.991Z",
+  "updated": "2026-12-24T18:08:51.000Z",
   "packages": [
-    {
-      "id": "jlcpcb-shade-pcb",
-      "title": "Shade controller PCBs (JLCPCB, x5)",
-      "carrier": "USPS",
-      "tracking": "YT2634000709497887",
-      "status": "in_transit",
-      "statusText": "USPS On the Way, tracking 9214490427704400787566. Arrived at USPS facility, San Francisco, CA 94109, Dec 24, 4:32 AM, and is in transit to the destination. Earlier departed San Francisco CA Distribution Center, Dec 24, 4:08 AM. Expected Thursday, Dec 24, by 9:00 PM. YunExpress YT2634000709497887 handed to USPS.",
-      "location": "San Francisco, CA 94109 · Dec 24, 4:32 AM",
-      "eta": "2026-12-24",
-      "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
-    },
     {
       "id": "macys-debuyer-fry-pan",
       "title": "de Buyer Blue Carbon Steel 8\" Fry Pan (Macy's)",
@@ -44,6 +33,17 @@
       "location": "Ordered",
       "eta": "",
       "url": "https://us.store.bambulab.com/account/orders/us812547195692675072"
+    },
+    {
+      "id": "jlcpcb-shade-pcb",
+      "title": "Shade controller PCBs (JLCPCB, x5)",
+      "carrier": "USPS",
+      "tracking": "YT2634000709497887",
+      "status": "delivered",
+      "statusText": "Delivered Dec 24, 9:58 AM, in or at the mailbox, San Francisco, CA 94109. USPS 9214490427704400787566.",
+      "location": "San Francisco, CA 94109 · Dec 24, 9:58 AM",
+      "eta": "2026-12-24",
+      "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
     },
     {
       "id": "amz-ruthex-heat-set-inserts",
