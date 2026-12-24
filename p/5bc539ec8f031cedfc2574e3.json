@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:20:12.000Z",
+  "updated": "2026-12-24T08:29:00.000Z",
   "packages": [
     {
       "id": "jlcpcb-shade-pcb",
@@ -33,6 +33,17 @@
       "location": "Ordered",
       "eta": "2026-12-27",
       "url": "https://www.amazon.com/your-orders/order-details?orderID=112-1548908-5599454"
+    },
+    {
+      "id": "bambu-petg-1224",
+      "title": "Bambu Lab PETG filament: Yellow refill + Reflex Blue with spool",
+      "carrier": "Bambu Lab",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "New. Ordered Dec 24, 2026, 12:25 AM PT. Bambu Lab US Store order us812547195692675072, Processing. PETG Basic Yellow (30402) refill 1kg x1, PETG Basic Reflex Blue (30603) filament with spool 1kg x1. Not shipped yet; no carrier or tracking number.",
+      "location": "Ordered",
+      "eta": "",
+      "url": "https://us.store.bambulab.com/account/orders/us812547195692675072"
     },
     {
       "id": "amz-ruthex-heat-set-inserts",
