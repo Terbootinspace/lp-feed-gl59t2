@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T08:29:00.000Z",
+  "updated": "2026-12-24T16:24:49.991Z",
   "packages": [
     {
       "id": "jlcpcb-shade-pcb",
@@ -7,8 +7,8 @@
       "carrier": "USPS",
       "tracking": "YT2634000709497887",
       "status": "in_transit",
-      "statusText": "USPS On the Way, tracking 9214490427704400787566. Departed USPS Facility, San Francisco CA Distribution Center, Dec 23, 5:58 AM. Expected Thursday, Dec 24, by 9:00 PM. YunExpress YT2634000709497887 handed to USPS.",
-      "location": "San Francisco, CA · Dec 23, 5:58 AM",
+      "statusText": "USPS On the Way, tracking 9214490427704400787566. Arrived at USPS facility, San Francisco, CA 94109, Dec 24, 4:32 AM, and is in transit to the destination. Earlier departed San Francisco CA Distribution Center, Dec 24, 4:08 AM. Expected Thursday, Dec 24, by 9:00 PM. YunExpress YT2634000709497887 handed to USPS.",
+      "location": "San Francisco, CA 94109 · Dec 24, 4:32 AM",
       "eta": "2026-12-24",
       "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
     },
