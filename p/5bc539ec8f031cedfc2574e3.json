@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:51:08.000Z",
+  "updated": "2026-12-24T00:20:12.000Z",
   "packages": [
     {
       "id": "jlcpcb-shade-pcb",
@@ -25,11 +25,11 @@
     },
     {
       "id": "amz-earplugs-1223",
-      "title": "Amazon earplugs (2 Safety Gear items)",
+      "title": "Etymotic ER20XS Earplugs (2)",
       "carrier": "Amazon",
       "tracking": "",
       "status": "in_transit",
-      "statusText": "New. Ordered Dec 23, 2026. Amazon order 112-1548908-5599454, 2 Safety Gear items. Arriving Sunday, Dec 27. Not shipped yet; no carrier or tracking number.",
+      "statusText": "New. Ordered Dec 23, 2026. Amazon order 112-1548908-5599454, 2× Etymotic ER20XS earplugs. Arriving Sunday, Dec 27. Not shipped yet; no carrier or tracking number.",
       "location": "Ordered",
       "eta": "2026-12-27",
       "url": "https://www.amazon.com/your-orders/order-details?orderID=112-1548908-5599454"
@@ -132,28 +132,6 @@
       "location": "Reception · Dec 19, 3:57 PM",
       "eta": "2026-12-19",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-7180733-0349039&shipmentId=NsdlLQQxq&packageIndex=0"
-    },
-    {
-      "id": "amz-olive-oil-dispenser",
-      "title": "Atlas Organic EVOO (1 L) + Olietta oil dispenser",
-      "carrier": "Amazon",
-      "tracking": "TBA337672457390",
-      "status": "delivered",
-      "statusText": "Delivered Dec 16, 2:55 PM, left in the mail room. Delivery facilitated by Amazon, Tracking ID TBA337672457390. 2 items: Atlas Organic Extra Virgin Olive Oil (1 L) and Olietta 17 oz stainless oil dispenser.",
-      "location": "Mail room · Dec 16, 2:55 PM",
-      "eta": "2026-12-16",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=112-7697972-4119424&shipmentId=Nxw9LTzS5&packageIndex=0&noPtRedirect=1"
-    },
-    {
-      "id": "fedex-body-pillow",
-      "title": "Body pillow",
-      "carrier": "FedEx",
-      "tracking": "386585831188",
-      "status": "delivered",
-      "statusText": "Delivered Dec 16, 1:40 PM, left in lobby/vestibule. FedEx Home Delivery, tracking 386585831188.",
-      "location": "San Francisco, CA · Dec 16, 1:40 PM",
-      "eta": "2026-12-16",
-      "url": "https://www.fedex.com/fedextrack/?trknbr=386585831188"
     }
   ]
 }
