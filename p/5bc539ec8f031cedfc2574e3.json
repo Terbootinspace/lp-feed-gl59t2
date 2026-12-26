@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:23:19.000Z",
+  "updated": "2026-12-26T16:27:27.000Z",
   "packages": [
     {
       "id": "macys-debuyer-fry-pan",
@@ -7,8 +7,8 @@
       "carrier": "UPS",
       "tracking": "1ZV524C10335496228",
       "status": "in_transit",
-      "statusText": "On the Way via UPS Ground (Macy's order 4850163051). Departed facility, Monroe Township, NJ, Dec 22, 2:36 AM. Estimated delivery Wednesday, Dec 30, 10:45 AM–1:45 PM.",
-      "location": "Monroe Township, NJ · Dec 22, 2:36 AM",
+      "statusText": "On the Way via UPS Ground (Macy's order 4850163051). Arrived at facility, San Pablo, CA, Dec 26, 4:15 AM. Estimated delivery Wednesday, Dec 30, 10:45 AM–1:45 PM.",
+      "location": "San Pablo, CA · Dec 26, 4:15 AM",
       "eta": "2026-12-30",
       "url": "https://www.ups.com/track?tracknum=1ZV524C10335496228"
     },
