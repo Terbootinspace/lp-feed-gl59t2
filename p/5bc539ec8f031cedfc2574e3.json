@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:27:27.000Z",
+  "updated": "2026-12-26T23:05:26.000Z",
   "packages": [
     {
       "id": "macys-debuyer-fry-pan",
@@ -44,6 +44,17 @@
       "location": "Ordered",
       "eta": "2027-01-02",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jojhptppsirupsp&orderId=113-6896249-2198662"
+    },
+    {
+      "id": "ali-mijia-thermo-1226",
+      "title": "Mijia Bluetooth Thermometer 2 (AliExpress)",
+      "carrier": "AliExpress",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "New. Ordered Dec 26, 2026. AliExpress order 8216866006687574, Mijia Bluetooth Thermometer 2, 1pc. Processing. Ships in 11 days. Estimated delivery Jan 9, 2027. No tracking number yet.",
+      "location": "Ordered",
+      "eta": "2027-01-09",
+      "url": ""
     },
     {
       "id": "jlcpcb-shade-pcb",
