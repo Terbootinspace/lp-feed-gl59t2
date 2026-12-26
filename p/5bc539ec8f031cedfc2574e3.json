@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:08:51.000Z",
+  "updated": "2026-12-26T00:23:19.000Z",
   "packages": [
     {
       "id": "macys-debuyer-fry-pan",
@@ -33,6 +33,17 @@
       "location": "Ordered",
       "eta": "",
       "url": "https://us.store.bambulab.com/account/orders/us812547195692675072"
+    },
+    {
+      "id": "amz-starfox-1225",
+      "title": "Star Fox - Nintendo Switch 2",
+      "carrier": "Amazon",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "New. Ordered Dec 25, 2026. Amazon order 113-6896249-2198662, Star Fox - Nintendo Switch 2. Arriving January 2. Not shipped yet; no carrier or tracking number.",
+      "location": "Ordered",
+      "eta": "2027-01-02",
+      "url": "https://www.amazon.com/progress-tracker/package?itemId=jojhptppsirupsp&orderId=113-6896249-2198662"
     },
     {
       "id": "jlcpcb-shade-pcb",
