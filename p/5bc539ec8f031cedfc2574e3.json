@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-27T20:00:39.000Z",
+  "updated": "2026-12-27T21:59:04.000Z",
   "packages": [
-    {
-      "id": "amz-earplugs-1223",
-      "title": "Etymotic ER20XS Earplugs (2)",
-      "carrier": "Amazon",
-      "tracking": "TBA338075106879",
-      "status": "out_for_delivery",
-      "statusText": "Out for delivery. Arriving today. Delivery facilitated by Amazon. Package is out for delivery, San Francisco, US, Dec 27, 11:57 AM. Tracking ID TBA338075106879. Amazon order 112-1548908-5599454.",
-      "location": "San Francisco, US · Dec 27, 11:57 AM",
-      "eta": "2026-12-27",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=112-1548908-5599454&shipmentId=NsZbWmvnf&packageIndex=0&noPtRedirect=1"
-    },
     {
       "id": "macys-debuyer-fry-pan",
       "title": "de Buyer Blue Carbon Steel 8\" Fry Pan (Macy's)",
@@ -55,6 +44,17 @@
       "location": "Ordered",
       "eta": "2027-01-09",
       "url": ""
+    },
+    {
+      "id": "amz-earplugs-1223",
+      "title": "Etymotic ER20XS Earplugs (2)",
+      "carrier": "Amazon",
+      "tracking": "TBA338075106879",
+      "status": "delivered",
+      "statusText": "Delivered Dec 27, 1:54 PM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA338075106879. Amazon order 112-1548908-5599454.",
+      "location": "San Francisco, US · Dec 27, 1:54 PM",
+      "eta": "2026-12-27",
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=112-1548908-5599454&shipmentId=NsZbWmvnf&packageIndex=0&noPtRedirect=1"
     },
     {
       "id": "jlcpcb-shade-pcb",
