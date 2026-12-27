@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:05:26.000Z",
+  "updated": "2026-12-27T00:19:38.000Z",
   "packages": [
     {
       "id": "macys-debuyer-fry-pan",
@@ -16,12 +16,12 @@
       "id": "amz-earplugs-1223",
       "title": "Etymotic ER20XS Earplugs (2)",
       "carrier": "Amazon",
-      "tracking": "",
+      "tracking": "TBA338075106879",
       "status": "in_transit",
-      "statusText": "New. Ordered Dec 23, 2026. Amazon order 112-1548908-5599454, 2× Etymotic ER20XS earplugs. Arriving Sunday, Dec 27. Not shipped yet; no carrier or tracking number.",
-      "location": "Ordered",
+      "statusText": "Shipped with Amazon. Package left the shipper facility Saturday, Dec 26. Tracking ID TBA338075106879. Arriving Sunday, Dec 27. Amazon order 112-1548908-5599454.",
+      "location": "Shipped",
       "eta": "2026-12-27",
-      "url": "https://www.amazon.com/your-orders/order-details?orderID=112-1548908-5599454"
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=112-1548908-5599454&shipmentId=NsZbWmvnf&packageIndex=0&noPtRedirect=1"
     },
     {
       "id": "bambu-petg-1224",
