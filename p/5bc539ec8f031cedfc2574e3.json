@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T21:59:04.000Z",
+  "updated": "2026-12-28T16:27:00.000Z",
   "packages": [
     {
       "id": "macys-debuyer-fry-pan",
@@ -29,7 +29,7 @@
       "carrier": "Amazon",
       "tracking": "",
       "status": "in_transit",
-      "statusText": "New. Ordered Dec 25, 2026. Amazon order 113-6896249-2198662, Star Fox - Nintendo Switch 2. Arriving January 2. Not shipped yet; no carrier or tracking number.",
+      "statusText": "Ordered Dec 25, 2026. Amazon order 113-6896249-2198662, Star Fox - Nintendo Switch 2. Arriving Saturday (January 2). Not shipped yet; no carrier or tracking number.",
       "location": "Ordered",
       "eta": "2027-01-02",
       "url": "https://www.amazon.com/progress-tracker/package?itemId=jojhptppsirupsp&orderId=113-6896249-2198662"
@@ -40,7 +40,7 @@
       "carrier": "AliExpress",
       "tracking": "",
       "status": "in_transit",
-      "statusText": "New. Ordered Dec 26, 2026. AliExpress order 8216866006687574, Mijia Bluetooth Thermometer 2, 1pc. Processing. Ships in 11 days. Estimated delivery Jan 9, 2027. No tracking number yet.",
+      "statusText": "Ordered Dec 26, 2026. AliExpress order 8216866006687574, Mijia Bluetooth Thermometer 2, 1pc. Processing. Order will ship in 10 days. Estimated delivery Jan 9, 2027. No tracking number yet.",
       "location": "Ordered",
       "eta": "2027-01-09",
       "url": ""
