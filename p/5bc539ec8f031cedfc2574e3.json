@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T16:27:00.000Z",
+  "updated": "2026-12-28T17:41:05.000Z",
   "packages": [
     {
       "id": "macys-debuyer-fry-pan",
@@ -11,17 +11,6 @@
       "location": "San Pablo, CA · Dec 26, 4:15 AM",
       "eta": "2026-12-30",
       "url": "https://www.ups.com/track?tracknum=1ZV524C10335496228"
-    },
-    {
-      "id": "bambu-petg-1224",
-      "title": "Bambu Lab PETG filament: Yellow refill + Reflex Blue with spool",
-      "carrier": "Bambu Lab",
-      "tracking": "",
-      "status": "in_transit",
-      "statusText": "New. Ordered Dec 24, 2026, 12:25 AM PT. Bambu Lab US Store order us812547195692675072, Processing. PETG Basic Yellow (30402) refill 1kg x1, PETG Basic Reflex Blue (30603) filament with spool 1kg x1. Not shipped yet; no carrier or tracking number.",
-      "location": "Ordered",
-      "eta": "",
-      "url": "https://us.store.bambulab.com/account/orders/us812547195692675072"
     },
     {
       "id": "amz-starfox-1225",
@@ -44,6 +33,17 @@
       "location": "Ordered",
       "eta": "2027-01-09",
       "url": ""
+    },
+    {
+      "id": "bambu-petg-1224",
+      "title": "Bambu Lab PETG filament: Yellow refill + Reflex Blue with spool",
+      "carrier": "Bambu Lab",
+      "tracking": "",
+      "status": "delivered",
+      "statusText": "Delivered Dec 28, 2026 (confirmed by Brett). Bambu Lab US Store order us812547195692675072: PETG Basic Yellow (30402) refill 1kg x1, PETG Basic Reflex Blue (30603) filament with spool 1kg x1.",
+      "location": "Delivered · Dec 28",
+      "eta": "2026-12-28",
+      "url": "https://us.store.bambulab.com/account/orders/us812547195692675072"
     },
     {
       "id": "amz-earplugs-1223",
