@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:41:05.000Z",
+  "updated": "2026-12-29T00:17:55.252Z",
   "packages": [
     {
       "id": "macys-debuyer-fry-pan",
@@ -7,21 +7,21 @@
       "carrier": "UPS",
       "tracking": "1ZV524C10335496228",
       "status": "in_transit",
-      "statusText": "On the Way via UPS Ground (Macy's order 4850163051). Arrived at facility, San Pablo, CA, Dec 26, 4:15 AM. Estimated delivery Wednesday, Dec 30, 10:45 AM–1:45 PM.",
+      "statusText": "On the Way via UPS Ground (Macy's order 4850163051). Arrived at facility, San Pablo, CA, Dec 26, 4:15 AM. Estimated delivery Tuesday, Dec 29, 10:45 AM–2:45 PM.",
       "location": "San Pablo, CA · Dec 26, 4:15 AM",
-      "eta": "2026-12-30",
+      "eta": "2026-12-29",
       "url": "https://www.ups.com/track?tracknum=1ZV524C10335496228"
     },
     {
       "id": "amz-starfox-1225",
       "title": "Star Fox - Nintendo Switch 2",
       "carrier": "Amazon",
-      "tracking": "",
+      "tracking": "TBA338157280421",
       "status": "in_transit",
-      "statusText": "Ordered Dec 25, 2026. Amazon order 113-6896249-2198662, Star Fox - Nintendo Switch 2. Arriving Saturday (January 2). Not shipped yet; no carrier or tracking number.",
-      "location": "Ordered",
+      "statusText": "Shipped with Amazon, Tracking ID TBA338157280421. Arriving Saturday (January 2). Amazon order 113-6896249-2198662, Star Fox - Nintendo Switch 2.",
+      "location": "Shipped",
       "eta": "2027-01-02",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jojhptppsirupsp&orderId=113-6896249-2198662"
+      "url": "https://www.amazon.com/progress-tracker/package?orderId=113-6896249-2198662&shipmentId=N7gnjnTPh&packageIndex=0"
     },
     {
       "id": "ali-mijia-thermo-1226",
@@ -29,7 +29,7 @@
       "carrier": "AliExpress",
       "tracking": "",
       "status": "in_transit",
-      "statusText": "Ordered Dec 26, 2026. AliExpress order 8216866006687574, Mijia Bluetooth Thermometer 2, 1pc. Processing. Order will ship in 10 days. Estimated delivery Jan 9, 2027. No tracking number yet.",
+      "statusText": "Ordered Dec 26, 2026. AliExpress order 8216866006687574, Mijia Bluetooth Thermometer 2, 1pc. Processing. Order will ship in 9 days. Estimated delivery Jan 9, 2027. No tracking number yet.",
       "location": "Ordered",
       "eta": "2027-01-09",
       "url": ""
@@ -110,39 +110,6 @@
       "location": "San Francisco, CA · Dec 22, 9:47 AM",
       "eta": "2026-12-22",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-0194658-7842621&shipmentId=Nk5gMSW0q&packageIndex=0"
-    },
-    {
-      "id": "amz-leiput-ear-cleaner",
-      "title": "LEIPUT Ear Wax Removal ear cleaner with 1080P camera",
-      "carrier": "Amazon",
-      "tracking": "TBA337940432248",
-      "status": "delivered",
-      "statusText": "Delivered Dec 21, 2:44 PM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA337940432248.",
-      "location": "Reception · Dec 21, 2:44 PM",
-      "eta": "2026-12-21",
-      "url": "https://www.amazon.com/gp/your-account/order-details?orderID=112-4820761-7762624"
-    },
-    {
-      "id": "amz-timeskey-nfc-stickers",
-      "title": "Timeskey NFC NTAG215 Stickers (50 pcs)",
-      "carrier": "Amazon",
-      "tracking": "TBA337931367123",
-      "status": "delivered",
-      "statusText": "Delivered Dec 21, 2:44 PM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA337931367123.",
-      "location": "Reception · Dec 21, 2:44 PM",
-      "eta": "2026-12-21",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-1332211-6649049&shipmentId=Nv0BbBcPj&packageIndex=0"
-    },
-    {
-      "id": "amz-eve-energy-plug",
-      "title": "Eve Energy (Matter) Smart Plug",
-      "carrier": "Amazon",
-      "tracking": "TBA337915990157",
-      "status": "delivered",
-      "statusText": "Delivered Dec 21, 2:44 PM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA337915990157.",
-      "location": "Reception · Dec 21, 2:44 PM",
-      "eta": "2026-12-21",
-      "url": "https://www.amazon.com/progress-tracker/package?itemId=jnsinxopnrlvrop&orderId=114-0194658-7842621"
     }
   ]
 }
