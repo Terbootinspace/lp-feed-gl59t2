@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-29T00:17:55.252Z",
+  "updated": "2026-12-29T16:17:44.513Z",
   "packages": [
     {
       "id": "macys-debuyer-fry-pan",
       "title": "de Buyer Blue Carbon Steel 8\" Fry Pan (Macy's)",
       "carrier": "UPS",
       "tracking": "1ZV524C10335496228",
-      "status": "in_transit",
-      "statusText": "On the Way via UPS Ground (Macy's order 4850163051). Arrived at facility, San Pablo, CA, Dec 26, 4:15 AM. Estimated delivery Tuesday, Dec 29, 10:45 AM–2:45 PM.",
-      "location": "San Pablo, CA · Dec 26, 4:15 AM",
+      "status": "out_for_delivery",
+      "statusText": "Loaded on Delivery Vehicle via UPS Ground (Macy's order 4850163051). San Francisco, CA, Dec 29, 4:12 AM. Estimated delivery Tuesday, Dec 29, 10:45 AM–2:45 PM.",
+      "location": "San Francisco, CA · Dec 29, 4:12 AM",
       "eta": "2026-12-29",
       "url": "https://www.ups.com/track?tracknum=1ZV524C10335496228"
     },
@@ -18,8 +18,8 @@
       "carrier": "Amazon",
       "tracking": "TBA338157280421",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon, Tracking ID TBA338157280421. Arriving Saturday (January 2). Amazon order 113-6896249-2198662, Star Fox - Nintendo Switch 2.",
-      "location": "Shipped",
+      "statusText": "Package left the shipper facility Dec 28. Shipped with Amazon, Tracking ID TBA338157280421. Arriving Saturday (January 2). Amazon order 113-6896249-2198662, Star Fox - Nintendo Switch 2.",
+      "location": "Left shipper facility · Dec 28",
       "eta": "2027-01-02",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=113-6896249-2198662&shipmentId=N7gnjnTPh&packageIndex=0"
     },
@@ -27,12 +27,12 @@
       "id": "ali-mijia-thermo-1226",
       "title": "Mijia Bluetooth Thermometer 2 (AliExpress)",
       "carrier": "AliExpress",
-      "tracking": "",
+      "tracking": "420941099219790427711000149850",
       "status": "in_transit",
-      "statusText": "Ordered Dec 26, 2026. AliExpress order 8216866006687574, Mijia Bluetooth Thermometer 2, 1pc. Processing. Order will ship in 9 days. Estimated delivery Jan 9, 2027. No tracking number yet.",
-      "location": "Ordered",
+      "statusText": "Ready for departure. Arrived at the origin airport, awaiting transit, Dec 28, 11:56 PM (as shown by AliExpress). AliExpress Selection Standard, tracking 420941099219790427711000149850. Estimated delivery Jan 4–9, 2027. AliExpress order 8216866006687574, Mijia Bluetooth Thermometer 2, 1pc.",
+      "location": "Origin airport · Dongguan, Guangdong · Dec 28, 11:56 PM",
       "eta": "2027-01-09",
-      "url": ""
+      "url": "https://www.aliexpress.com/p/tracking/index.html?tradeOrderId=8216866006687574"
     },
     {
       "id": "bambu-petg-1224",
