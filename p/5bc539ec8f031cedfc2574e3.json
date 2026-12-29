@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-29T20:03:29Z",
+  "updated": "2026-12-29T22:07:34Z",
   "packages": [
-    {
-      "id": "macys-debuyer-fry-pan",
-      "title": "de Buyer Blue Carbon Steel 8\" Fry Pan (Macy's)",
-      "carrier": "UPS",
-      "tracking": "1ZV524C10335496228",
-      "status": "out_for_delivery",
-      "statusText": "Out for Delivery via UPS Ground (Macy's order 4850163051). San Francisco, CA, Dec 29, 9:43 AM. Estimated delivery today, 10:45 AM–2:45 PM.",
-      "location": "San Francisco, CA · Dec 29, 4:12 AM",
-      "eta": "2026-12-29",
-      "url": "https://www.ups.com/track?tracknum=1ZV524C10335496228"
-    },
     {
       "id": "amz-starfox-1225",
       "title": "Star Fox - Nintendo Switch 2",
@@ -33,6 +22,17 @@
       "location": "Origin airport · Dongguan, Guangdong · Dec 28, 11:56 PM",
       "eta": "2027-01-09",
       "url": "https://www.aliexpress.com/p/tracking/index.html?tradeOrderId=8216866006687574"
+    },
+    {
+      "id": "macys-debuyer-fry-pan",
+      "title": "de Buyer Blue Carbon Steel 8\" Fry Pan (Macy's)",
+      "carrier": "UPS",
+      "tracking": "1ZV524C10335496228",
+      "status": "delivered",
+      "statusText": "Delivered Dec 29, 12:12 PM, left at front door (UPS Ground, Macy's order 4850163051).",
+      "location": "San Francisco, CA",
+      "eta": "2026-12-29",
+      "url": "https://www.ups.com/track?tracknum=1ZV524C10335496228"
     },
     {
       "id": "bambu-petg-1224",
