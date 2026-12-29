@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T16:17:44.513Z",
+  "updated": "2026-12-29T20:03:29Z",
   "packages": [
     {
       "id": "macys-debuyer-fry-pan",
@@ -7,7 +7,7 @@
       "carrier": "UPS",
       "tracking": "1ZV524C10335496228",
       "status": "out_for_delivery",
-      "statusText": "Loaded on Delivery Vehicle via UPS Ground (Macy's order 4850163051). San Francisco, CA, Dec 29, 4:12 AM. Estimated delivery Tuesday, Dec 29, 10:45 AM–2:45 PM.",
+      "statusText": "Out for Delivery via UPS Ground (Macy's order 4850163051). San Francisco, CA, Dec 29, 9:43 AM. Estimated delivery today, 10:45 AM–2:45 PM.",
       "location": "San Francisco, CA · Dec 29, 4:12 AM",
       "eta": "2026-12-29",
       "url": "https://www.ups.com/track?tracknum=1ZV524C10335496228"
