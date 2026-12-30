@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:18:51Z",
+  "updated": "2026-12-30T16:25:16Z",
   "packages": [
     {
       "id": "amz-starfox-1225",
@@ -18,8 +18,8 @@
       "carrier": "AliExpress",
       "tracking": "420941099219790427711000149850",
       "status": "in_transit",
-      "statusText": "Export customs clearance completed Dec 29, 2:53 PM (as shown by AliExpress). AliExpress Selection Standard, tracking 420941099219790427711000149850. Estimated delivery Jan 4–9, 2027. AliExpress order 8216866006687574, Mijia Bluetooth Thermometer 2, 1pc.",
-      "location": "Export customs clearance completed · Dec 29, 2:53 PM",
+      "statusText": "Awaiting flight Dec 30, 1:34 AM (as shown by AliExpress). AliExpress Selection Standard, tracking 420941099219790427711000149850. Estimated delivery Jan 4–9, 2027. AliExpress order 8216866006687574, Mijia Bluetooth Thermometer 2, 1pc.",
+      "location": "Awaiting flight · Dec 30, 1:34 AM",
       "eta": "2027-01-09",
       "url": "https://www.aliexpress.com/p/tracking/index.html?tradeOrderId=8216866006687574"
     },
@@ -66,50 +66,6 @@
       "location": "San Francisco, CA 94109 · Dec 24, 9:58 AM",
       "eta": "2026-12-24",
       "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
-    },
-    {
-      "id": "amz-ruthex-heat-set-inserts",
-      "title": "ruthex M3 heat-set inserts (100 pcs) + ruthex 7X insert tips",
-      "carrier": "Amazon",
-      "tracking": "TBA338025787420",
-      "status": "delivered",
-      "statusText": "Delivered Dec 23, 8:14 AM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA338025787420. This package held 2 orders.",
-      "location": "Reception · Dec 23, 8:14 AM",
-      "eta": "2026-12-23",
-      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-7644281-7534631"
-    },
-    {
-      "id": "amz-jetkong-tweezers",
-      "title": "JETKONG Kitchen Tweezers (2-pack)",
-      "carrier": "Amazon",
-      "tracking": "TBA338025787420",
-      "status": "delivered",
-      "statusText": "Delivered Dec 23, 8:14 AM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA338025787420. This package held 2 orders.",
-      "location": "Reception · Dec 23, 8:14 AM",
-      "eta": "2026-12-23",
-      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-5515876-2167417"
-    },
-    {
-      "id": "amz-qualihome-drywall-anchors",
-      "title": "Qualihome #6 Drywall Anchors & Screws (25-pack)",
-      "carrier": "Amazon",
-      "tracking": "TBA337980370658",
-      "status": "delivered",
-      "statusText": "Delivered Dec 22, 1:10 PM, handed to reception. Delivery facilitated by Amazon, Tracking ID TBA337980370658.",
-      "location": "Reception · Dec 22, 1:10 PM",
-      "eta": "2026-12-22",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-7762893-3449012&shipmentId=NHcttdy7j&packageIndex=0"
-    },
-    {
-      "id": "amz-vornado-evap40",
-      "title": "Vornado Evap40 Evaporative Humidifier",
-      "carrier": "Amazon",
-      "tracking": "114-0194658-7842621",
-      "status": "delivered",
-      "statusText": "Delivered Dec 22, 9:47 AM, San Francisco, CA. USPS, Tracking ID 9361289704071969902253.",
-      "location": "San Francisco, CA · Dec 22, 9:47 AM",
-      "eta": "2026-12-22",
-      "url": "https://www.amazon.com/progress-tracker/package?orderId=114-0194658-7842621&shipmentId=Nk5gMSW0q&packageIndex=0"
     }
   ]
 }
