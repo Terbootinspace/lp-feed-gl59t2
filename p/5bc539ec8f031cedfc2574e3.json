@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:25:16Z",
+  "updated": "2026-12-30T20:07:41Z",
   "packages": [
     {
       "id": "amz-starfox-1225",
@@ -22,6 +22,17 @@
       "location": "Awaiting flight · Dec 30, 1:34 AM",
       "eta": "2027-01-09",
       "url": "https://www.aliexpress.com/p/tracking/index.html?tradeOrderId=8216866006687574"
+    },
+    {
+      "id": "amz-viva-paper-towels-1230",
+      "title": "Viva Signature Cloth Paper Towels (3 Double Rolls)",
+      "carrier": "Amazon",
+      "tracking": "",
+      "status": "in_transit",
+      "statusText": "New. Ordered Dec 30, 2026. Amazon order 114-6511171-6922661, Viva Signature Cloth Paper Towels (3 Double Rolls), qty 1. Arriving Saturday, January 2. Not shipped yet; no tracking number.",
+      "location": "Ordered",
+      "eta": "2027-01-02",
+      "url": "https://www.amazon.com/your-orders/order-details?orderID=114-6511171-6922661"
     },
     {
       "id": "macys-debuyer-fry-pan",
