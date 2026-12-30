@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:07:34Z",
+  "updated": "2026-12-30T00:18:51Z",
   "packages": [
     {
       "id": "amz-starfox-1225",
@@ -18,8 +18,8 @@
       "carrier": "AliExpress",
       "tracking": "420941099219790427711000149850",
       "status": "in_transit",
-      "statusText": "Ready for departure. Arrived at the origin airport, awaiting transit, Dec 28, 11:56 PM (as shown by AliExpress). AliExpress Selection Standard, tracking 420941099219790427711000149850. Estimated delivery Jan 4–9, 2027. AliExpress order 8216866006687574, Mijia Bluetooth Thermometer 2, 1pc.",
-      "location": "Origin airport · Dongguan, Guangdong · Dec 28, 11:56 PM",
+      "statusText": "Export customs clearance completed Dec 29, 2:53 PM (as shown by AliExpress). AliExpress Selection Standard, tracking 420941099219790427711000149850. Estimated delivery Jan 4–9, 2027. AliExpress order 8216866006687574, Mijia Bluetooth Thermometer 2, 1pc.",
+      "location": "Export customs clearance completed · Dec 29, 2:53 PM",
       "eta": "2027-01-09",
       "url": "https://www.aliexpress.com/p/tracking/index.html?tradeOrderId=8216866006687574"
     },
