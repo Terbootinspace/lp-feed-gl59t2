@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:29:40Z",
+  "updated": "2027-01-01T00:17:02Z",
   "packages": [
     {
       "id": "amz-starfox-1225",
@@ -7,8 +7,8 @@
       "carrier": "Amazon",
       "tracking": "TBA338157280421",
       "status": "in_transit",
-      "statusText": "Package left an Amazon facility in Phoenix, AZ US on Dec 31, 3:06 AM (local time). Shipped with Amazon, Tracking ID TBA338157280421. Arriving Saturday (January 2). Amazon order 113-6896249-2198662, Star Fox - Nintendo Switch 2.",
-      "location": "Phoenix, AZ US · Dec 31",
+      "statusText": "Package arrived at an Amazon facility in Tracy, California US on Dec 31, 4:07 PM (local time). Shipped with Amazon, Tracking ID TBA338157280421. Arriving Saturday (January 2). Amazon order 113-6896249-2198662, Star Fox - Nintendo Switch 2.",
+      "location": "Tracy, California US · Dec 31, 4:07 PM",
       "eta": "2027-01-02",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=113-6896249-2198662&shipmentId=N7gnjnTPh&packageIndex=0"
     },
@@ -29,8 +29,8 @@
       "carrier": "Amazon",
       "tracking": "TBA338248197604",
       "status": "in_transit",
-      "statusText": "Shipped with Amazon, Tracking ID TBA338248197604. Arriving Saturday (January 2). Amazon order 114-6511171-6922661, Viva Signature Cloth Paper Towels (3 Double Rolls), qty 1.",
-      "location": "Shipped",
+      "statusText": "Package left the shipper facility on Dec 31. Shipped with Amazon, Tracking ID TBA338248197604. Arriving Saturday (January 2). Amazon order 114-6511171-6922661, Viva Signature Cloth Paper Towels (3 Double Rolls), qty 1.",
+      "location": "Left shipper facility · Dec 31",
       "eta": "2027-01-02",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-6511171-6922661&shipmentId=LWT4csCqR&packageIndex=0"
     },
@@ -66,17 +66,6 @@
       "location": "San Francisco, US · Dec 27, 1:54 PM",
       "eta": "2026-12-27",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=112-1548908-5599454&shipmentId=NsZbWmvnf&packageIndex=0&noPtRedirect=1"
-    },
-    {
-      "id": "jlcpcb-shade-pcb",
-      "title": "Shade controller PCBs (JLCPCB, x5)",
-      "carrier": "USPS",
-      "tracking": "YT2634000709497887",
-      "status": "delivered",
-      "statusText": "Delivered Dec 24, 9:58 AM, in or at the mailbox, San Francisco, CA 94109. USPS 9214490427704400787566.",
-      "location": "San Francisco, CA 94109 · Dec 24, 9:58 AM",
-      "eta": "2026-12-24",
-      "url": "https://www.yuntrack.com/parcelTracking?id=YT2634000709497887"
     }
   ]
 }
