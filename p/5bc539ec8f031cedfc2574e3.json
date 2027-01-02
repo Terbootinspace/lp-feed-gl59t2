@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T16:17:29Z",
+  "updated": "2027-01-02T18:08:35Z",
   "packages": [
     {
       "id": "amz-starfox-1225",
@@ -7,7 +7,7 @@
       "carrier": "Amazon",
       "tracking": "TBA338157280421",
       "status": "in_transit",
-      "statusText": "Package arrived at a carrier facility in San Francisco, US on Jan 2, 7:11 AM (local time). Shipped with Amazon, Tracking ID TBA338157280421. Arriving today (January 2). Amazon order 113-6896249-2198662, Star Fox - Nintendo Switch 2.",
+      "statusText": "Package being processed at carrier facility in San Francisco, US on Jan 2, 8:31 AM. Shipped with Amazon, Tracking ID TBA338157280421. Arriving today (January 2). Amazon order 113-6896249-2198662, Star Fox - Nintendo Switch 2.",
       "location": "San Francisco, US · Jan 2, 7:11 AM",
       "eta": "2027-01-02",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=113-6896249-2198662&shipmentId=N7gnjnTPh&packageIndex=0"
