@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:17:02Z",
+  "updated": "2027-01-02T16:17:29Z",
   "packages": [
     {
       "id": "amz-starfox-1225",
@@ -7,8 +7,8 @@
       "carrier": "Amazon",
       "tracking": "TBA338157280421",
       "status": "in_transit",
-      "statusText": "Package arrived at an Amazon facility in Tracy, California US on Dec 31, 4:07 PM (local time). Shipped with Amazon, Tracking ID TBA338157280421. Arriving Saturday (January 2). Amazon order 113-6896249-2198662, Star Fox - Nintendo Switch 2.",
-      "location": "Tracy, California US · Dec 31, 4:07 PM",
+      "statusText": "Package arrived at a carrier facility in San Francisco, US on Jan 2, 7:11 AM (local time). Shipped with Amazon, Tracking ID TBA338157280421. Arriving today (January 2). Amazon order 113-6896249-2198662, Star Fox - Nintendo Switch 2.",
+      "location": "San Francisco, US · Jan 2, 7:11 AM",
       "eta": "2027-01-02",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=113-6896249-2198662&shipmentId=N7gnjnTPh&packageIndex=0"
     },
@@ -18,8 +18,8 @@
       "carrier": "AliExpress",
       "tracking": "420941099219790427711000149850",
       "status": "in_transit",
-      "statusText": "Awaiting flight Dec 30, 1:34 AM (as shown by AliExpress). AliExpress Selection Standard, tracking 420941099219790427711000149850. Estimated delivery Jan 4–9, 2027. AliExpress order 8216866006687574, Mijia Bluetooth Thermometer 2, 1pc.",
-      "location": "Awaiting flight · Dec 30, 1:34 AM",
+      "statusText": "Flight departed Jan 1, 2:52 PM; package leaving origin country/region (as shown by AliExpress). AliExpress Selection Standard, tracking 420941099219790427711000149850. Estimated delivery Jan 4–9, 2027. AliExpress order 8216866006687574, Mijia Bluetooth Thermometer 2, 1pc.",
+      "location": "Flight departed · Jan 1, 2:52 PM",
       "eta": "2027-01-09",
       "url": "https://www.aliexpress.com/p/tracking/index.html?tradeOrderId=8216866006687574"
     },
@@ -29,8 +29,8 @@
       "carrier": "Amazon",
       "tracking": "TBA338248197604",
       "status": "in_transit",
-      "statusText": "Package left the shipper facility on Dec 31. Shipped with Amazon, Tracking ID TBA338248197604. Arriving Saturday (January 2). Amazon order 114-6511171-6922661, Viva Signature Cloth Paper Towels (3 Double Rolls), qty 1.",
-      "location": "Left shipper facility · Dec 31",
+      "statusText": "Package being processed at carrier facility in San Francisco, US on Jan 2, 4:15 AM. Shipped with Amazon, Tracking ID TBA338248197604. Arriving today (January 2). Amazon order 114-6511171-6922661, Viva Signature Cloth Paper Towels (3 Double Rolls), qty 1.",
+      "location": "San Francisco, US · Jan 2, 4:15 AM",
       "eta": "2027-01-02",
       "url": "https://www.amazon.com/progress-tracker/package?orderId=114-6511171-6922661&shipmentId=LWT4csCqR&packageIndex=0"
     },
